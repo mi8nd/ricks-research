@@ -134,6 +134,8 @@ def main() -> int:
     args = ap.parse_args()
 
     deadline = time.time() + args.max_runtime_minutes * 60
+    if shutil.which("ffmpeg") is None:
+        raise SystemExit("[gha] ffmpeg is not on PATH; the workflow must install it")
     order = video_order()
     if args.only:
         order = [v for v in order if v in set(args.only)]
