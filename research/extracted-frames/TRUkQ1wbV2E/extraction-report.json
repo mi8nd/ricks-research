@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "TRUkQ1wbV2E",
+  "source_file": "TRUkQ1wbV2E.mp4",
+  "source_bytes": 40558891,
+  "source_sha256": "eb2cdcb59bf1918443ee66d3914e5055b95100737bc64fd71104af0c3a7fc575",
+  "generated_at_utc": "2026-12-02T21:49:16Z",
+  "duration_s": 61.101,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "916000/30533",
+  "source_frame_count": 1832,
+  "timestamps_parsed": 1832,
+  "canonical_positions": 1833,
+  "canonical_sample_kinds": {
+    "exact": 611,
+    "nearest_source_frame": 827,
+    "reused_source_frame": 394,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1439,
+  "source_frames_never_used": 393,
+  "total_frame_bytes": 3053739912,
+  "bytes_per_frame_mean": 1666888.6,
+  "decode_seconds": 184.72,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

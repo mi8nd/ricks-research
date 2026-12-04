@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "video_id": "VKsamN3Fk4U",
+  "source_file": "VKsamN3Fk4U.mp4",
+  "source_bytes": 34813813,
+  "source_sha256": "bc160474f7cff69861b8ffe9fe9042a866f62698075fbf2359f6a25277795bea",
+  "generated_at_utc": "2026-12-02T21:27:06Z",
+  "duration_s": 57.761,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1732000/57733",
+  "source_frame_count": 1732,
+  "timestamps_parsed": 1732,
+  "canonical_positions": 1733,
+  "canonical_sample_kinds": {
+    "exact": 578,
+    "nearest_source_frame": 685,
+    "reused_source_frame": 470
+  },
+  "source_frames_used_by_canonical": 1263,
+  "source_frames_never_used": 469,
+  "total_frame_bytes": 1745615920,
+  "bytes_per_frame_mean": 1007861.4,
+  "decode_seconds": 117.51,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

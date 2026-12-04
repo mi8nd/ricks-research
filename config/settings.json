@@ -1,0 +1,99 @@
+{
+  "settings_version": "1.0.0",
+  "created_utc": "2026-11-25",
+  "authorization": {
+    "DEMO_AUTHORIZED": false,
+    "ANIMATION_PRODUCTION_UNLOCKED": false,
+    "PAID_SERVICES_AUTHORIZED": false,
+    "SOURCE_DOWNLOAD_AUTHORIZED": false,
+    "notes": "SOURCE_DOWNLOAD_AUTHORIZED stays false until the user explicitly decides PROJECT_MAP.md D1."
+  },
+  "paths": {
+    "project_root": "D:/web-design/YT_PROJECT/research-project",
+    "research": "research",
+    "knowledge_base": "knowledge-base",
+    "logs": "logs",
+    "reports": "reports",
+    "temp": "C:/Users/Win -11/AppData/Local/Temp/opencode/rc_research"
+  },
+  "binaries": {
+    "ffmpeg": "ffmpeg",
+    "ffprobe": "ffprobe",
+    "ytdlp": "D:/web-design/yt-dlp/yt-dlp.exe",
+    "python_venv": ".venv/Scripts/python.exe"
+  },
+  "resources": {
+    "max_decode_processes": 1,
+    "max_cv_workers": 2,
+    "cv2_threads": 1,
+    "omp_threads": 1,
+    "max_worker_rss_mib": 512,
+    "frame_stream_chunk": 24,
+    "jsonl_flush_every": 200,
+    "checkpoint_every_frames": 300
+  },
+  "canonical_timeline": {
+    "fps": 30,
+    "interval_seconds": 0.03333333333333333,
+    "duplicate_policy": "repeat-last-source-frame",
+    "interpolation": "forbidden",
+    "frames_per_contact_sheet": 60,
+    "contact_sheet_columns": 10,
+    "contact_sheet_rows": 6,
+    "contact_sheet_window_seconds": 2.0
+  },
+  "extraction": {
+    "frames_format": "png",
+    "frames_lossless": true,
+    "frames_include_duplicates_on_disk": false,
+    "duplicates_stored_as_references": true,
+    "audio_format": "flac",
+    "audio_sample_rate_strategy": "native",
+    "audio_keep_original_timing": true
+  },
+  "analysis": {
+    "color_histogram_bins": 64,
+    "dominant_colors_k": 5,
+    "sharpness_method": "laplacian_variance",
+    "edge_method": "canny",
+    "optical_flow": "farneback",
+    "flow_pyr_scale": 0.5,
+    "flow_levels": 3,
+    "flow_winsize": 15,
+    "scene_cut_threshold": 0.35,
+    "audio_window_seconds": 0.03333333333333333,
+    "audio_feature_window_seconds": 0.09287981858752166,
+    "audio_fft_size": 1024,
+    "audio_hop": 147,
+    "silence_rms_threshold": 0.01
+  },
+  "ai_interpretation": {
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "verified": true,
+    "verification_method": "live vision probe + burst test; free-tier key confirmed by provider error metric generate_content_free_tier_requests",
+    "verification_record": "logs/vision-capability/gemini-free-tier-proof.txt",
+    "cost_usd_per_request": 0,
+    "measured_seconds_per_request": 13.8,
+    "frames_per_request": 32,
+    "max_retries": 3,
+    "request_timeout_seconds": 600,
+    "require_provider_recorded": true,
+    "workers": 2,
+    "image_max_width": 720,
+    "jpeg_quality": 88,
+    "reported_estimate_usd_per_request": 0.0031,
+    "notes": "Direct generativelanguage REST call, one generateContent per batch. Free tier 15 req/min; paced at 10. No CLI agent overhead.",
+    "requests_per_minute": 10,
+    "transport": "rest",
+    "max_output_tokens": 32768
+  },
+  "quality_control": {
+    "require_all_videos": 20,
+    "require_every_frame_metrics": true,
+    "require_every_frame_interpretation": true,
+    "require_full_audio_coverage": true,
+    "allow_partial_labeling": false
+  },
+  "SOURCE_DOWNLOAD_AUTHORIZED": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "7xS87iActkU",
+  "source_file": "7xS87iActkU.mp4",
+  "source_bytes": 44105884,
+  "source_sha256": "56a6b0f7118ce7eeeb80bcc67f2ca7cfc540d440ebacfdd56f99c4d72d8e350a",
+  "generated_at_utc": "2026-12-02T20:34:17Z",
+  "duration_s": 65.181,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1955000/65167",
+  "source_frame_count": 1955,
+  "timestamps_parsed": 1955,
+  "canonical_positions": 1956,
+  "canonical_sample_kinds": {
+    "exact": 652,
+    "nearest_source_frame": 1054,
+    "reused_source_frame": 249,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1707,
+  "source_frames_never_used": 248,
+  "total_frame_bytes": 2740347618,
+  "bytes_per_frame_mean": 1401712.3,
+  "decode_seconds": 167.67,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

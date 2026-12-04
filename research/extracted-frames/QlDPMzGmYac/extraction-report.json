@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "QlDPMzGmYac",
+  "source_file": "QlDPMzGmYac.mp4",
+  "source_bytes": 42589074,
+  "source_sha256": "193addd631832146ed04bbd53fa5d33e69431f8f17728655d223bd91e420a5b2",
+  "generated_at_utc": "2026-12-02T21:17:37Z",
+  "duration_s": 63.181,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1895000/63167",
+  "source_frame_count": 1895,
+  "timestamps_parsed": 1895,
+  "canonical_positions": 1896,
+  "canonical_sample_kinds": {
+    "exact": 632,
+    "nearest_source_frame": 874,
+    "reused_source_frame": 389,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1507,
+  "source_frames_never_used": 388,
+  "total_frame_bytes": 2828392623,
+  "bytes_per_frame_mean": 1492555.5,
+  "decode_seconds": 159.49,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

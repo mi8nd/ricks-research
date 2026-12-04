@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "video_id": "aD73kaL_PtY",
+  "source_file": "aD73kaL_PtY.mp4",
+  "source_bytes": 39582394,
+  "source_sha256": "9b6939428d5826b8bf3aa38007628a56e2f2135fd30fc4fa093746e8012cd1cf",
+  "generated_at_utc": "2026-12-02T21:21:42Z",
+  "duration_s": 59.461,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1783000/59433",
+  "source_frame_count": 1783,
+  "timestamps_parsed": 1783,
+  "canonical_positions": 1784,
+  "canonical_sample_kinds": {
+    "exact": 595,
+    "nearest_source_frame": 763,
+    "reused_source_frame": 426
+  },
+  "source_frames_used_by_canonical": 1358,
+  "source_frames_never_used": 425,
+  "total_frame_bytes": 2180533348,
+  "bytes_per_frame_mean": 1222957.6,
+  "decode_seconds": 165.58,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

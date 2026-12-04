@@ -1,0 +1,766 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-02T20:13:23Z",
+  "overall_status": "incomplete",
+  "status_derivation": {
+    "hard_failures": 23,
+    "warnings": 0,
+    "complete_coverage": false,
+    "rule": "pass requires zero failures and complete frame/audio coverage; an unfinished run is 'incomplete', never 'pass'"
+  },
+  "coverage": {
+    "expected_frames": 1173,
+    "source_frames": 1172,
+    "extracted_frames": 1172,
+    "analyzed_frames": 1172,
+    "interpreted_frames": 464,
+    "audio_intervals_expected": 1173,
+    "audio_intervals_present": 1173,
+    "missing_frames": 0,
+    "missing_audio_intervals": 0,
+    "canonical_positions_resolved": 0
+  },
+  "per_video": [
+    {
+      "video_id": "VS1Z_Q-Klt8",
+      "rank": 1,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "7xS87iActkU",
+      "rank": 2,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "0m6G8pDtzNs",
+      "rank": 3,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "Mz72MuPgnGY",
+      "rank": 4,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "PL-Yro2meY4",
+      "rank": 5,
+      "coverage": {
+        "expected_frames": 1173,
+        "source_frames": 1172,
+        "extracted_frames": 1172,
+        "analyzed_frames": 1172,
+        "interpreted_frames": 464,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1173,
+        "audio_intervals_present": 1173,
+        "missing_audio_intervals": 0
+      },
+      "present": true,
+      "canonical_resolved": false,
+      "counts": {
+        "frames": 1172,
+        "canonical": 1173,
+        "metrics": 1172,
+        "interpretations": 464
+      }
+    },
+    {
+      "video_id": "eQR3pgMiUF0",
+      "rank": 6,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "LUGcyIwlcto",
+      "rank": 7,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "GM9UKnZ6JFw",
+      "rank": 8,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "QlDPMzGmYac",
+      "rank": 9,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "aD73kaL_PtY",
+      "rank": 10,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "HxqtHI62otM",
+      "rank": 11,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "VKsamN3Fk4U",
+      "rank": 12,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "nzbkkEZFM8g",
+      "rank": 13,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "lnYLIWP2l-I",
+      "rank": 14,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "LC8hYwUZ-kU",
+      "rank": 15,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "i4hYq1oSXTg",
+      "rank": 16,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "RVnC1DSfK30",
+      "rank": 17,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "TgyHSIttwdM",
+      "rank": 18,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "PLe2Gu3FDuA",
+      "rank": 19,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    },
+    {
+      "video_id": "TRUkQ1wbV2E",
+      "rank": 20,
+      "coverage": {
+        "expected_frames": 0,
+        "source_frames": 0,
+        "extracted_frames": 0,
+        "analyzed_frames": 0,
+        "interpreted_frames": 0,
+        "missing_frames": null,
+        "audio_intervals_expected": 0,
+        "audio_intervals_present": 0,
+        "missing_audio_intervals": null
+      },
+      "present": false,
+      "counts": null
+    }
+  ],
+  "checks_total": 46,
+  "checks_failed": 23,
+  "checks": [
+    {
+      "id": "ranking.selected_count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 20,
+      "actual": 20,
+      "details": null
+    },
+    {
+      "id": "ranking.distinct_ids",
+      "status": "pass",
+      "severity": "info",
+      "expected": 20,
+      "actual": 20,
+      "details": null
+    },
+    {
+      "id": "ranking.sorted_desc",
+      "status": "pass",
+      "severity": "info",
+      "expected": "descending view_count",
+      "actual": "descending",
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "7xS87iActkU.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "0m6G8pDtzNs.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "Mz72MuPgnGY.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "PL-Yro2meY4.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1172,
+      "actual": 1172,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1171",
+      "actual": "[0, 1, 2]...[1169, 1170, 1171]",
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1172",
+      "actual": "n=1173",
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "PL-Yro2meY4.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 391,
+        "nearest_source_frame": 480,
+        "reused_source_frame": 301,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1172,
+      "actual": 1172,
+      "details": []
+    },
+    {
+      "id": "PL-Yro2meY4.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "PL-Yro2meY4.interp.coverage_all_source_frames",
+      "status": "fail",
+      "severity": "error",
+      "expected": 1172,
+      "actual": 464,
+      "details": [
+        "PL-Yro2meY4_S000464",
+        "PL-Yro2meY4_S000465",
+        "PL-Yro2meY4_S000466",
+        "PL-Yro2meY4_S000467",
+        "PL-Yro2meY4_S000468"
+      ]
+    },
+    {
+      "id": "PL-Yro2meY4.interp.canonical_resolvable",
+      "status": "fail",
+      "severity": "error",
+      "expected": 872,
+      "actual": 310,
+      "details": [
+        "PL-Yro2meY4_S000968",
+        "PL-Yro2meY4_S000783",
+        "PL-Yro2meY4_S001006",
+        "PL-Yro2meY4_S000687",
+        "PL-Yro2meY4_S000669"
+      ]
+    },
+    {
+      "id": "PL-Yro2meY4.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "PL-Yro2meY4.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1173,
+      "actual": 1173,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "PL-Yro2meY4.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1171,
+      "actual": 1171,
+      "details": null
+    },
+    {
+      "id": "PL-Yro2meY4.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "LUGcyIwlcto.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "GM9UKnZ6JFw.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "QlDPMzGmYac.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "aD73kaL_PtY.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "HxqtHI62otM.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "VKsamN3Fk4U.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "nzbkkEZFM8g.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "lnYLIWP2l-I.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "LC8hYwUZ-kU.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "i4hYq1oSXTg.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "RVnC1DSfK30.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "TgyHSIttwdM.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "PLe2Gu3FDuA.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "TRUkQ1wbV2E.extraction",
+      "status": "fail",
+      "severity": "error",
+      "expected": "extraction-report.json",
+      "actual": "absent",
+      "details": "Stage 4b not run for this video"
+    },
+    {
+      "id": "kb.production_rules",
+      "status": "fail",
+      "severity": "error",
+      "expected": "master JSON",
+      "actual": "absent",
+      "details": null
+    },
+    {
+      "id": "kb.exists",
+      "status": "fail",
+      "severity": "error",
+      "expected": "ricks_clips_style_bible.json",
+      "actual": "absent",
+      "details": null
+    }
+  ],
+  "unresolved_uncertainties": [
+    "Camera-vs-object motion is indeterminate in flat 2D art when the whole frame translates coherently.",
+    "Luminance values are display-referred, not photometric.",
+    "Depth-of-field and foreground/background separation are low-confidence proxies.",
+    "No audience-retention data is available from public sources; no retention claim is made."
+  ]
+}

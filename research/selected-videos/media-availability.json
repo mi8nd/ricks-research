@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-12-02T19:00:00Z",
+  "note": "Availability of the 20 selected Shorts as served to an anonymous client. No geo, login or DRM bypass was attempted.",
+  "videos": {
+    "RVnC1DSfK30": {
+      "available": false,
+      "title": "The Sword of Lies",
+      "reason": "YouTube reports 'Video unavailable' for both /shorts/ and /watch?v= URLs via yt-dlp on 2026-12-02. The video is deleted, private, or otherwise not publicly served. It is excluded from frame analysis; no substitute or synthetic data is used.",
+      "attempted_at_utc": "2026-12-02T18:09:52Z",
+      "evidence": "logs/stage4-download.log"
+    }
+  }
+}

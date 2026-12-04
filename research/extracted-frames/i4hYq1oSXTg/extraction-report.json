@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "video_id": "i4hYq1oSXTg",
+  "source_file": "i4hYq1oSXTg.mp4",
+  "source_bytes": 45276057,
+  "source_sha256": "a9040c5bdd68e04c695aada4a22a954437cfe733b99a6310967c0459af35eaa0",
+  "generated_at_utc": "2026-12-02T21:40:20Z",
+  "duration_s": 66.861,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "2005000/66833",
+  "source_frame_count": 2005,
+  "timestamps_parsed": 2005,
+  "canonical_positions": 2006,
+  "canonical_sample_kinds": {
+    "exact": 669,
+    "nearest_source_frame": 810,
+    "reused_source_frame": 527
+  },
+  "source_frames_used_by_canonical": 1479,
+  "source_frames_never_used": 526,
+  "total_frame_bytes": 3687592050,
+  "bytes_per_frame_mean": 1839198.0,
+  "decode_seconds": 196.98,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

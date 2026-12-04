@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "Mz72MuPgnGY",
+  "source_file": "Mz72MuPgnGY.mp4",
+  "source_bytes": 42567180,
+  "source_sha256": "d2092ac7afd3d882e99382b8664177832fc4add0fcde98b6b43621a586d94291",
+  "generated_at_utc": "2026-12-02T20:40:00Z",
+  "duration_s": 64.601,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "968500/32283",
+  "source_frame_count": 1937,
+  "timestamps_parsed": 1937,
+  "canonical_positions": 1938,
+  "canonical_sample_kinds": {
+    "exact": 646,
+    "nearest_source_frame": 885,
+    "reused_source_frame": 406,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1532,
+  "source_frames_never_used": 405,
+  "total_frame_bytes": 2011773029,
+  "bytes_per_frame_mean": 1038602.5,
+  "decode_seconds": 141.16,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

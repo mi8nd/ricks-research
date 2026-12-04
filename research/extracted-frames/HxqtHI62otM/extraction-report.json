@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "video_id": "HxqtHI62otM",
+  "source_file": "HxqtHI62otM.mp4",
+  "source_bytes": 42689003,
+  "source_sha256": "3dc06b3659d03778082a7b746f27a239db9ab397c72bd3974d068b531c032e5a",
+  "generated_at_utc": "2026-12-02T21:24:26Z",
+  "duration_s": 65.261,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1957000/65233",
+  "source_frame_count": 1957,
+  "timestamps_parsed": 1957,
+  "canonical_positions": 1958,
+  "canonical_sample_kinds": {
+    "exact": 653,
+    "nearest_source_frame": 686,
+    "reused_source_frame": 619
+  },
+  "source_frames_used_by_canonical": 1339,
+  "source_frames_never_used": 618,
+  "total_frame_bytes": 1637935051,
+  "bytes_per_frame_mean": 836962.2,
+  "decode_seconds": 121.32,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

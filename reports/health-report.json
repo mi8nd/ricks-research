@@ -1,0 +1,653 @@
+{
+  "generated_at_utc": "2026-12-04T08:43:14Z",
+  "healthy": true,
+  "complete": false,
+  "active": true,
+  "checks": [
+    {
+      "id": "selection.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "20 videos selected (expected 20)"
+    },
+    {
+      "id": "selection.distinct",
+      "status": "pass",
+      "severity": "info",
+      "details": "20 distinct ids"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1945 frames"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,945 frames"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,945 frames"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,946 intervals"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,944 pairs"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,946 positions"
+    },
+    {
+      "id": "7xS87iActkU.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1955 frames"
+    },
+    {
+      "id": "7xS87iActkU.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,955 frames"
+    },
+    {
+      "id": "7xS87iActkU.interp",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,955 frames"
+    },
+    {
+      "id": "7xS87iActkU.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,956 intervals"
+    },
+    {
+      "id": "7xS87iActkU.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,954 pairs"
+    },
+    {
+      "id": "7xS87iActkU.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,956 positions"
+    },
+    {
+      "id": "0m6G8pDtzNs.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1815 frames"
+    },
+    {
+      "id": "0m6G8pDtzNs.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,815 frames"
+    },
+    {
+      "id": "0m6G8pDtzNs.interp",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,815 frames"
+    },
+    {
+      "id": "0m6G8pDtzNs.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,816 intervals"
+    },
+    {
+      "id": "0m6G8pDtzNs.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,814 pairs"
+    },
+    {
+      "id": "0m6G8pDtzNs.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,816 positions"
+    },
+    {
+      "id": "Mz72MuPgnGY.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1937 frames"
+    },
+    {
+      "id": "Mz72MuPgnGY.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,937 frames"
+    },
+    {
+      "id": "Mz72MuPgnGY.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,938 intervals"
+    },
+    {
+      "id": "Mz72MuPgnGY.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,936 pairs"
+    },
+    {
+      "id": "Mz72MuPgnGY.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,938 positions"
+    },
+    {
+      "id": "PL-Yro2meY4.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1172 frames"
+    },
+    {
+      "id": "PL-Yro2meY4.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,172 frames"
+    },
+    {
+      "id": "PL-Yro2meY4.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,173 intervals"
+    },
+    {
+      "id": "PL-Yro2meY4.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,171 pairs"
+    },
+    {
+      "id": "PL-Yro2meY4.story",
+      "status": "pass",
+      "severity": "info",
+      "details": "structure complete"
+    },
+    {
+      "id": "PL-Yro2meY4.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,173 positions"
+    },
+    {
+      "id": "eQR3pgMiUF0.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1351 frames"
+    },
+    {
+      "id": "eQR3pgMiUF0.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,351 frames"
+    },
+    {
+      "id": "eQR3pgMiUF0.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,352 intervals"
+    },
+    {
+      "id": "eQR3pgMiUF0.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,350 pairs"
+    },
+    {
+      "id": "eQR3pgMiUF0.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,352 positions"
+    },
+    {
+      "id": "LUGcyIwlcto.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "6024 frames"
+    },
+    {
+      "id": "LUGcyIwlcto.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "6,024 frames"
+    },
+    {
+      "id": "LUGcyIwlcto.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "3,014 intervals"
+    },
+    {
+      "id": "LUGcyIwlcto.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "6,023 pairs"
+    },
+    {
+      "id": "LUGcyIwlcto.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "3,013 positions"
+    },
+    {
+      "id": "GM9UKnZ6JFw.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1785 frames"
+    },
+    {
+      "id": "GM9UKnZ6JFw.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,785 frames"
+    },
+    {
+      "id": "GM9UKnZ6JFw.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,787 intervals"
+    },
+    {
+      "id": "GM9UKnZ6JFw.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,784 pairs"
+    },
+    {
+      "id": "GM9UKnZ6JFw.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,786 positions"
+    },
+    {
+      "id": "QlDPMzGmYac.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1895 frames"
+    },
+    {
+      "id": "QlDPMzGmYac.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,895 frames"
+    },
+    {
+      "id": "QlDPMzGmYac.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,896 intervals"
+    },
+    {
+      "id": "QlDPMzGmYac.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,894 pairs"
+    },
+    {
+      "id": "QlDPMzGmYac.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,896 positions"
+    },
+    {
+      "id": "aD73kaL_PtY.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1783 frames"
+    },
+    {
+      "id": "aD73kaL_PtY.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,783 frames"
+    },
+    {
+      "id": "aD73kaL_PtY.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,784 intervals"
+    },
+    {
+      "id": "aD73kaL_PtY.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,782 pairs"
+    },
+    {
+      "id": "aD73kaL_PtY.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,784 positions"
+    },
+    {
+      "id": "HxqtHI62otM.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1957 frames"
+    },
+    {
+      "id": "HxqtHI62otM.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,957 frames"
+    },
+    {
+      "id": "HxqtHI62otM.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,958 intervals"
+    },
+    {
+      "id": "HxqtHI62otM.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,956 pairs"
+    },
+    {
+      "id": "HxqtHI62otM.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,958 positions"
+    },
+    {
+      "id": "VKsamN3Fk4U.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1732 frames"
+    },
+    {
+      "id": "VKsamN3Fk4U.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,732 frames"
+    },
+    {
+      "id": "VKsamN3Fk4U.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,733 intervals"
+    },
+    {
+      "id": "VKsamN3Fk4U.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,731 pairs"
+    },
+    {
+      "id": "VKsamN3Fk4U.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,733 positions"
+    },
+    {
+      "id": "nzbkkEZFM8g.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1751 frames"
+    },
+    {
+      "id": "nzbkkEZFM8g.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,751 frames"
+    },
+    {
+      "id": "nzbkkEZFM8g.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,752 intervals"
+    },
+    {
+      "id": "nzbkkEZFM8g.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,750 pairs"
+    },
+    {
+      "id": "nzbkkEZFM8g.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,752 positions"
+    },
+    {
+      "id": "lnYLIWP2l-I.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1905 frames"
+    },
+    {
+      "id": "lnYLIWP2l-I.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,905 frames"
+    },
+    {
+      "id": "lnYLIWP2l-I.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,906 intervals"
+    },
+    {
+      "id": "lnYLIWP2l-I.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,904 pairs"
+    },
+    {
+      "id": "lnYLIWP2l-I.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,906 positions"
+    },
+    {
+      "id": "LC8hYwUZ-kU.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1682 frames"
+    },
+    {
+      "id": "LC8hYwUZ-kU.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,682 frames"
+    },
+    {
+      "id": "LC8hYwUZ-kU.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,683 intervals"
+    },
+    {
+      "id": "LC8hYwUZ-kU.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,681 pairs"
+    },
+    {
+      "id": "LC8hYwUZ-kU.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,683 positions"
+    },
+    {
+      "id": "i4hYq1oSXTg.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "2005 frames"
+    },
+    {
+      "id": "i4hYq1oSXTg.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "2,005 frames"
+    },
+    {
+      "id": "i4hYq1oSXTg.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "2,006 intervals"
+    },
+    {
+      "id": "i4hYq1oSXTg.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "2,004 pairs"
+    },
+    {
+      "id": "i4hYq1oSXTg.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "2,006 positions"
+    },
+    {
+      "id": "TgyHSIttwdM.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1413 frames"
+    },
+    {
+      "id": "TgyHSIttwdM.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,413 frames"
+    },
+    {
+      "id": "TgyHSIttwdM.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,414 intervals"
+    },
+    {
+      "id": "TgyHSIttwdM.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,412 pairs"
+    },
+    {
+      "id": "TgyHSIttwdM.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,414 positions"
+    },
+    {
+      "id": "PLe2Gu3FDuA.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1350 frames"
+    },
+    {
+      "id": "PLe2Gu3FDuA.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,350 frames"
+    },
+    {
+      "id": "PLe2Gu3FDuA.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,351 intervals"
+    },
+    {
+      "id": "PLe2Gu3FDuA.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,349 pairs"
+    },
+    {
+      "id": "PLe2Gu3FDuA.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,351 positions"
+    },
+    {
+      "id": "TRUkQ1wbV2E.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1832 frames"
+    },
+    {
+      "id": "TRUkQ1wbV2E.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,832 frames"
+    },
+    {
+      "id": "TRUkQ1wbV2E.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,833 intervals"
+    },
+    {
+      "id": "TRUkQ1wbV2E.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,831 pairs"
+    },
+    {
+      "id": "TRUkQ1wbV2E.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,833 positions"
+    },
+    {
+      "id": "WbRdDyaPuAU.frames.count",
+      "status": "pass",
+      "severity": "info",
+      "details": "1623 frames"
+    },
+    {
+      "id": "WbRdDyaPuAU.metrics",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,623 frames"
+    },
+    {
+      "id": "WbRdDyaPuAU.audio",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,624 intervals"
+    },
+    {
+      "id": "WbRdDyaPuAU.motion",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,622 pairs"
+    },
+    {
+      "id": "WbRdDyaPuAU.sheets",
+      "status": "pass",
+      "severity": "info",
+      "details": "1,624 positions"
+    },
+    {
+      "id": "disk.free",
+      "status": "pass",
+      "severity": "info",
+      "details": "171.7 GiB free"
+    }
+  ],
+  "checks_total": 107,
+  "failures": [],
+  "warnings": []
+}

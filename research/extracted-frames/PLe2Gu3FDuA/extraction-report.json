@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "PLe2Gu3FDuA",
+  "source_file": "PLe2Gu3FDuA.mp4",
+  "source_bytes": 27237393,
+  "source_sha256": "c9e6efb86bbe1af550a668ede4a13a626562577ed4f4cdef1095b2a549c6ece3",
+  "generated_at_utc": "2026-12-02T21:44:58Z",
+  "duration_s": 45.021,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1350000/44999",
+  "source_frame_count": 1350,
+  "timestamps_parsed": 1350,
+  "canonical_positions": 1351,
+  "canonical_sample_kinds": {
+    "exact": 450,
+    "nearest_source_frame": 550,
+    "reused_source_frame": 350,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1001,
+  "source_frames_never_used": 349,
+  "total_frame_bytes": 1434581996,
+  "bytes_per_frame_mean": 1062653.3,
+  "decode_seconds": 100.49,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

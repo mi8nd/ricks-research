@@ -1,0 +1,205 @@
+{
+  "generated_from": "local Windows extraction",
+  "videos": [
+    {
+      "video_id": "0m6G8pDtzNs",
+      "source_file": "0m6G8pDtzNs.mp4",
+      "source_sha256": "83a225b8e81ab9375ec191bfad11a0f57d0152c5115d300bc3634d93d122d1cb",
+      "source_frame_count": 1815,
+      "manifest_lines": 1815,
+      "canonical_positions": 1816,
+      "duration_s": 60.521,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "7xS87iActkU",
+      "source_file": "7xS87iActkU.mp4",
+      "source_sha256": "56a6b0f7118ce7eeeb80bcc67f2ca7cfc540d440ebacfdd56f99c4d72d8e350a",
+      "source_frame_count": 1955,
+      "manifest_lines": 1955,
+      "canonical_positions": 1956,
+      "duration_s": 65.181,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "aD73kaL_PtY",
+      "source_file": "aD73kaL_PtY.mp4",
+      "source_sha256": "9b6939428d5826b8bf3aa38007628a56e2f2135fd30fc4fa093746e8012cd1cf",
+      "source_frame_count": 1783,
+      "manifest_lines": 1783,
+      "canonical_positions": 1784,
+      "duration_s": 59.461,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "eQR3pgMiUF0",
+      "source_file": "eQR3pgMiUF0.mp4",
+      "source_sha256": "2f4b0fc18ebc92a4b4038aefe4e90a1763c374735afe79366d075ca81deb8394",
+      "source_frame_count": 1351,
+      "manifest_lines": 1351,
+      "canonical_positions": 1352,
+      "duration_s": 45.061,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "GM9UKnZ6JFw",
+      "source_file": "GM9UKnZ6JFw.mp4",
+      "source_sha256": "0eec29664539b59f2f97f14b8fde925f0a0434f05d66cb1a9e24ffefe4c2bbd6",
+      "source_frame_count": 1785,
+      "manifest_lines": 1785,
+      "canonical_positions": 1786,
+      "duration_s": 59.541,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "HxqtHI62otM",
+      "source_file": "HxqtHI62otM.mp4",
+      "source_sha256": "3dc06b3659d03778082a7b746f27a239db9ab397c72bd3974d068b531c032e5a",
+      "source_frame_count": 1957,
+      "manifest_lines": 1957,
+      "canonical_positions": 1958,
+      "duration_s": 65.261,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "i4hYq1oSXTg",
+      "source_file": "i4hYq1oSXTg.mp4",
+      "source_sha256": "a9040c5bdd68e04c695aada4a22a954437cfe733b99a6310967c0459af35eaa0",
+      "source_frame_count": 2005,
+      "manifest_lines": 2005,
+      "canonical_positions": 2006,
+      "duration_s": 66.861,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "LC8hYwUZ-kU",
+      "source_file": "LC8hYwUZ-kU.mp4",
+      "source_sha256": "980d01dec71e405443add511b4c7e2518b887c7f75d8eb1a965e0812722fc377",
+      "source_frame_count": 1682,
+      "manifest_lines": 1682,
+      "canonical_positions": 1683,
+      "duration_s": 56.101,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "lnYLIWP2l-I",
+      "source_file": "lnYLIWP2l-I.mp4",
+      "source_sha256": "cd2cfaadf7da97eb47140d10d69f7a3b33c307e43930c3c9ca0f06b40e7bc60e",
+      "source_frame_count": 1905,
+      "manifest_lines": 1905,
+      "canonical_positions": 1906,
+      "duration_s": 63.521,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "LUGcyIwlcto",
+      "source_file": "LUGcyIwlcto.mp4",
+      "source_sha256": "9e53cb7d1fd4b55c746c1b93800d972617da973e17ca049dfcb756e68b7086bf",
+      "source_frame_count": 6024,
+      "manifest_lines": 6024,
+      "canonical_positions": 3013,
+      "duration_s": 100.441,
+      "resolution": "2160x3840"
+    },
+    {
+      "video_id": "Mz72MuPgnGY",
+      "source_file": "Mz72MuPgnGY.mp4",
+      "source_sha256": "d2092ac7afd3d882e99382b8664177832fc4add0fcde98b6b43621a586d94291",
+      "source_frame_count": 1937,
+      "manifest_lines": 1937,
+      "canonical_positions": 1938,
+      "duration_s": 64.601,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "nzbkkEZFM8g",
+      "source_file": "nzbkkEZFM8g.mp4",
+      "source_sha256": "5b46db52dd18b29c842e9b1af6b4e9bc374334ef0439d873f559dc0cf06dbdf7",
+      "source_frame_count": 1751,
+      "manifest_lines": 1751,
+      "canonical_positions": 1752,
+      "duration_s": 58.381,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "PL-Yro2meY4",
+      "source_file": "PL-Yro2meY4.mp4",
+      "source_sha256": "1b70c433b425011c579e01b0d725d1c4321c92b0294a7ee3f72a5e9027849985",
+      "source_frame_count": 1172,
+      "manifest_lines": 1172,
+      "canonical_positions": 1173,
+      "duration_s": 39.101,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "PLe2Gu3FDuA",
+      "source_file": "PLe2Gu3FDuA.mp4",
+      "source_sha256": "c9e6efb86bbe1af550a668ede4a13a626562577ed4f4cdef1095b2a549c6ece3",
+      "source_frame_count": 1350,
+      "manifest_lines": 1350,
+      "canonical_positions": 1351,
+      "duration_s": 45.021,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "QlDPMzGmYac",
+      "source_file": "QlDPMzGmYac.mp4",
+      "source_sha256": "193addd631832146ed04bbd53fa5d33e69431f8f17728655d223bd91e420a5b2",
+      "source_frame_count": 1895,
+      "manifest_lines": 1895,
+      "canonical_positions": 1896,
+      "duration_s": 63.181,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "TgyHSIttwdM",
+      "source_file": "TgyHSIttwdM.mp4",
+      "source_sha256": "7ce25a4eb8d0bf3edb731ac3c35a5caa3845f7b68438981468239ebaa5423157",
+      "source_frame_count": 1413,
+      "manifest_lines": 1413,
+      "canonical_positions": 1414,
+      "duration_s": 47.121,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "TRUkQ1wbV2E",
+      "source_file": "TRUkQ1wbV2E.mp4",
+      "source_sha256": "eb2cdcb59bf1918443ee66d3914e5055b95100737bc64fd71104af0c3a7fc575",
+      "source_frame_count": 1832,
+      "manifest_lines": 1832,
+      "canonical_positions": 1833,
+      "duration_s": 61.101,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "VKsamN3Fk4U",
+      "source_file": "VKsamN3Fk4U.mp4",
+      "source_sha256": "bc160474f7cff69861b8ffe9fe9042a866f62698075fbf2359f6a25277795bea",
+      "source_frame_count": 1732,
+      "manifest_lines": 1732,
+      "canonical_positions": 1733,
+      "duration_s": 57.761,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "VS1Z_Q-Klt8",
+      "source_file": "VS1Z_Q-Klt8.mp4",
+      "source_sha256": "091f1c0c93f900d05b5ab5033b60958c6541efe37ae3db66907e98564f5f9a2e",
+      "source_frame_count": 1945,
+      "manifest_lines": 1945,
+      "canonical_positions": 1946,
+      "duration_s": 64.861,
+      "resolution": "1080x1920"
+    },
+    {
+      "video_id": "WbRdDyaPuAU",
+      "source_file": "WbRdDyaPuAU.mp4",
+      "source_sha256": "5605474397b14a0d810c83eeb980490ddd5fa6e85fb9df2825476ddf917ae731",
+      "source_frame_count": 1623,
+      "manifest_lines": 1623,
+      "canonical_positions": 1624,
+      "duration_s": 54.121,
+      "resolution": "1080x1920"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "lnYLIWP2l-I",
+  "source_file": "lnYLIWP2l-I.mp4",
+  "source_bytes": 40796426,
+  "source_sha256": "cd2cfaadf7da97eb47140d10d69f7a3b33c307e43930c3c9ca0f06b40e7bc60e",
+  "generated_at_utc": "2026-12-02T21:32:47Z",
+  "duration_s": 63.521,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "30/1",
+  "source_frame_count": 1905,
+  "timestamps_parsed": 1905,
+  "canonical_positions": 1906,
+  "canonical_sample_kinds": {
+    "exact": 635,
+    "nearest_source_frame": 635,
+    "reused_source_frame": 635,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1271,
+  "source_frames_never_used": 634,
+  "total_frame_bytes": 1916443665,
+  "bytes_per_frame_mean": 1006007.2,
+  "decode_seconds": 130.6,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

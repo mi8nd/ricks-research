@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "PL-Yro2meY4",
+  "source_file": "PL-Yro2meY4.mp4",
+  "source_bytes": 17200035,
+  "source_sha256": "1b70c433b425011c579e01b0d725d1c4321c92b0294a7ee3f72a5e9027849985",
+  "generated_at_utc": "2026-12-02T19:07:58Z",
+  "duration_s": 39.101,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "586000/19533",
+  "source_frame_count": 1172,
+  "timestamps_parsed": 1172,
+  "canonical_positions": 1173,
+  "canonical_sample_kinds": {
+    "exact": 391,
+    "nearest_source_frame": 480,
+    "reused_source_frame": 301,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 872,
+  "source_frames_never_used": 300,
+  "total_frame_bytes": 835375892,
+  "bytes_per_frame_mean": 712778.1,
+  "decode_seconds": 93.92,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

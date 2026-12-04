@@ -1,0 +1,36 @@
+# Local runtime
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs and scratch
+logs/
+temp/
+*.tar
+*.tar.gz
+
+# Large research artifacts. The AI runner only needs the canonical manifests
+# (frames.manifest.jsonl, canonical-timeline.jsonl) and the interpretations;
+# the full-resolution archive, sheets, metrics and media stay on the laptop.
+research/original-media/
+research/extracted-frames/*/frames/
+research/contact-sheets/
+research/frame-metrics/
+research/motion-analysis/
+research/extracted-audio/
+research/ai-input-cache/
+research/metadata/
+research/inspection/
+research/channel-inventory/
+research/frame-interpretations/_duplicates/
+.opencode/
+
+# Ephemeral AI state that must not be committed across quota windows
+research/frame-interpretations/QUOTA_EXHAUSTED.json
+research/frame-interpretations/*.failures.jsonl
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

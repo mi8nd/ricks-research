@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "video_id": "LUGcyIwlcto",
+  "source_file": "LUGcyIwlcto.mp4",
+  "source_bytes": 154299900,
+  "source_sha256": "9e53cb7d1fd4b55c746c1b93800d972617da973e17ca049dfcb756e68b7086bf",
+  "generated_at_utc": "2026-12-02T21:10:58Z",
+  "duration_s": 100.441,
+  "resolution": "2160x3840",
+  "source_codec": "av1",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "60/1",
+  "source_frame_count": 6024,
+  "timestamps_parsed": 6024,
+  "canonical_positions": 3013,
+  "canonical_sample_kinds": {
+    "exact": 2008,
+    "nearest_source_frame": 1004,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 3013,
+  "source_frames_never_used": 3011,
+  "total_frame_bytes": 15118873279,
+  "bytes_per_frame_mean": 2509773.1,
+  "decode_seconds": 1380.06,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

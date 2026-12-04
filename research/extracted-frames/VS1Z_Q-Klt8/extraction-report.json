@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "video_id": "VS1Z_Q-Klt8",
+  "source_file": "VS1Z_Q-Klt8.mp4",
+  "source_bytes": 43437490,
+  "source_sha256": "091f1c0c93f900d05b5ab5033b60958c6541efe37ae3db66907e98564f5f9a2e",
+  "generated_at_utc": "2026-12-02T20:30:16Z",
+  "duration_s": 64.861,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "1945000/64833",
+  "source_frame_count": 1945,
+  "timestamps_parsed": 1945,
+  "canonical_positions": 1946,
+  "canonical_sample_kinds": {
+    "exact": 649,
+    "nearest_source_frame": 862,
+    "reused_source_frame": 435
+  },
+  "source_frames_used_by_canonical": 1511,
+  "source_frames_never_used": 434,
+  "total_frame_bytes": 2577826864,
+  "bytes_per_frame_mean": 1325360.9,
+  "decode_seconds": 158.55,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

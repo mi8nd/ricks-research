@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "video_id": "WbRdDyaPuAU",
+  "source_file": "WbRdDyaPuAU.mp4",
+  "source_bytes": 23327898,
+  "source_sha256": "5605474397b14a0d810c83eeb980490ddd5fa6e85fb9df2825476ddf917ae731",
+  "generated_at_utc": "2026-12-02T21:52:03Z",
+  "duration_s": 54.121,
+  "resolution": "1080x1920",
+  "source_codec": "vp9",
+  "source_pix_fmt": "yuv420p",
+  "declared_avg_frame_rate": "30/1",
+  "source_frame_count": 1623,
+  "timestamps_parsed": 1623,
+  "canonical_positions": 1624,
+  "canonical_sample_kinds": {
+    "exact": 541,
+    "nearest_source_frame": 666,
+    "reused_source_frame": 416,
+    "held_last_frame": 1
+  },
+  "source_frames_used_by_canonical": 1208,
+  "source_frames_never_used": 415,
+  "total_frame_bytes": 951743137,
+  "bytes_per_frame_mean": 586409.8,
+  "decode_seconds": 101.58,
+  "problems": [],
+  "method": "single ffmpeg decode with -fps_mode passthrough and showinfo; PNG rgb24 lossless"
+}

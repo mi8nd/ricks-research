@@ -1,0 +1,53 @@
+{
+  "channel": {
+    "handle": "@RicksClips3000",
+    "url": "https://www.youtube.com/@RicksClips3000",
+    "shorts_url": "https://www.youtube.com/@RicksClips3000/shorts",
+    "channel_id": null,
+    "channel_id_note": "Resolved during Stage 3 inventory and written to research/channel-inventory/channel-info.json.",
+    "content_type": "vertical short-form 2D animated comedy shorts"
+  },
+  "selection": {
+    "target_count": 20,
+    "eligibility": {
+      "format": "short",
+      "max_duration_seconds": 180,
+      "exclude_members_only": true,
+      "exclude_removed_or_private": true,
+      "exclude_duplicate_ids": true
+    },
+    "ranking": {
+      "metric": "view_count",
+      "scope": "lifetime public view count",
+      "order": "descending",
+      "tie_breakers": [
+        "like_count",
+        "published_at_ascending"
+      ],
+      "recency_bias": "none"
+    },
+    "snapshot_policy": {
+      "record_collection_date": true,
+      "record_tool_version": true,
+      "record_per_video_fields": [
+        "view_count",
+        "like_count",
+        "comment_count",
+        "published_at",
+        "duration_seconds",
+        "title",
+        "description"
+      ]
+    }
+  },
+  "access": {
+    "metadata_method": "yt-dlp public metadata extraction",
+    "metadata_permitted": true,
+    "media_method": "user-authorized yt-dlp download of the 20 selected Shorts (authorized 2026-12-02)",
+    "media_permitted": true,
+    "drm_bypass": "never",
+    "geo_bypass": "never",
+    "login_bypass": "never",
+    "authorization_note": "Explicit user authorization recorded 2026-12-02. No DRM, geo, login or paywall bypass is performed."
+  }
+}
