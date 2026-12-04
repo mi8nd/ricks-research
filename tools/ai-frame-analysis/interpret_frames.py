@@ -135,7 +135,11 @@ Frame IDs in order: {ids}
 write_lock = threading.Lock()
 gate_lock = threading.Lock()
 gate_state = {"cooldown_until": 0.0, "consecutive_infra": 0}
-MAX_INFRA_RETRIES = 6
+# A provider-wide 503 spike can last tens of minutes. Abandoning a batch during one
+# only moves the same outage to the next video (and burns an extraction), so a batch
+# keeps retrying until the run-level guard below or the deadline stops it. This
+# counter is only a last-resort safety net for a single pathologically bad batch.
+MAX_INFRA_RETRIES = 1000
 
 # Run-level circuit breaker. A recoverable outage is retried a bounded number of times; a
 # non-recoverable condition (quota exhausted, bad credentials, unknown model) or too many
@@ -144,7 +148,11 @@ MAX_INFRA_RETRIES = 6
 ABORT = threading.Event()
 ABORT_REASON = {"text": ""}
 RUN_INFRA_FAILURES = {"n": 0}
-MAX_RUN_INFRA_FAILURES = 12
+LAST_SUCCESS = {"t": time.time()}
+# Fail-stop without giving up on a transient outage: abort only after no request has
+# succeeded for this long. A shorter limit killed a GitHub run after 22 minutes of
+# 503s; the 310-minute deadline is the other hard stop.
+OUTAGE_ABORT_SECONDS = 45 * 60
 
 # Graceful time limit. GitHub-hosted jobs are killed after 6 hours, so the runner
 # asks for a deadline and the interpreter stops scheduling new batches in time to
@@ -215,8 +223,9 @@ def note_infra_failure(retry_after: float | None = None) -> float:
 def note_success() -> None:
     with gate_lock:
         gate_state["consecutive_infra"] = 0
-        # A success proves the provider is alive, so the run-level outage counter resets.
+        # A success proves the provider is alive, so the run-level outage clock resets.
         RUN_INFRA_FAILURES["n"] = 0
+        LAST_SUCCESS["t"] = time.time()
 
 
 def now_utc() -> str:
@@ -592,11 +601,13 @@ def interpret_with_split(frames: list[dict]) -> list[tuple[list[dict], float | N
             infra_failures += 1
             RUN_INFRA_FAILURES["n"] += 1
             backoff = note_infra_failure(parse_retry_seconds(err))
+            down = int(time.time() - LAST_SUCCESS["t"])
             print(f"    provider unavailable ({err[:90]}); cooling down {backoff:.0f}s "
                   f"[batch {infra_failures}/{MAX_INFRA_RETRIES}, "
-                  f"run {RUN_INFRA_FAILURES['n']}/{MAX_RUN_INFRA_FAILURES}]")
-            if RUN_INFRA_FAILURES["n"] >= MAX_RUN_INFRA_FAILURES:
-                set_abort(f"provider failed {RUN_INFRA_FAILURES['n']} times without a success: {err[:300]}")
+                  f"run {RUN_INFRA_FAILURES['n']}, no success for {down}s]")
+            if down >= OUTAGE_ABORT_SECONDS:
+                set_abort(f"provider failed for {OUTAGE_ABORT_SECONDS // 60} min "
+                          f"without a success: {err[:300]}")
                 return []
             if infra_failures >= MAX_INFRA_RETRIES:
                 print(f"    batch gave up after {infra_failures} attempts; these frame ids "

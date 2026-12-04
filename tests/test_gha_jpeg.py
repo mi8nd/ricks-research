@@ -68,5 +68,37 @@ class GhJpegTests(unittest.TestCase):
         self.assertEqual(out.read_bytes(), src.read_bytes())
 
 
+class OutageGuardTests(unittest.TestCase):
+    """A provider outage must be ridden out, not converted into an early exit.
+
+    The first GitHub run died after 22 minutes of HTTP 503 because the breaker
+    counted 12 failures instead of measuring how long the provider had been
+    down. These tests pin the replacement rule: keep retrying, abort only when
+    nothing has succeeded for the outage window, and reset that clock on success.
+    """
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.mod = load_module(self.root)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+        os.environ.pop("RESEARCH_DATA_ROOT", None)
+
+    def test_outage_window_is_forty_five_minutes(self):
+        self.assertEqual(self.mod.OUTAGE_ABORT_SECONDS, 45 * 60)
+
+    def test_a_success_resets_the_outage_clock(self):
+        import time
+
+        self.mod.LAST_SUCCESS["t"] = time.time() - 3600
+        self.mod.note_success()
+        self.assertLess(time.time() - self.mod.LAST_SUCCESS["t"], 5)
+
+    def test_no_count_based_run_breaker_remains(self):
+        self.assertFalse(hasattr(self.mod, "MAX_RUN_INFRA_FAILURES"))
+
+
 if __name__ == "__main__":
     unittest.main()
