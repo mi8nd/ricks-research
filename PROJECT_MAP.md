@@ -301,7 +301,7 @@ their measurements are recorded in §13 below as they are made.
 | 4 Media inspection + frame/audio extraction | **COMPLETE** | 20/20 inspected; 38,912 source frames; 35,920 canonical positions; 20/20 audio tracks extracted |
 | 5 Contact sheets | **COMPLETE** | 35,920/35,920 canonical positions |
 | 6 Computer-vision metrics | **COMPLETE** | 38,912/38,912 source frames |
-| 7 AI interpretation | **RUNNING** | resumed 2026-12-04T08:32Z after the daily reset; live count in `reports/progress.md`; ~33,380 frames remain (~2.1 API-days at 16,000/day) |
+| 7 AI interpretation | **RUNNING (GitHub Actions)** | 9,460/38,912 (24.3%) at 2026-12-04T09:40Z; private repo `mi8nd/ricks-research`, schedule 08:10/14:30 UTC; local runner stopped |
 | 8 Audio analysis | **COMPLETE** | 20/20 videos |
 | 9 Motion analysis | **COMPLETE** | 20/20 videos |
 | 10 Storytelling analysis | PENDING | — |
@@ -320,13 +320,13 @@ their measurements are recorded in §13 below as they are made.
 - L4: Camera-vs-object motion separation is unreliable for 2D flat animation with
   uniform translation; uncertainty must be stored rather than guessed.
 - L5: The free tier allows 500 requests/day (~16,000 frames/day at 32 frames/request).
-  After the 2026-12-04 reset, ~33,380 AI frames remain, about 2.1 API-days before retries;
-  the dashboard ETA includes the pause and this daily ceiling.
-- L7: A cloud VM cannot recreate the 862 MB of source media on its own; the media must be
-  uploaded from this laptop while it is on (re-downloading it from YouTube is not
-  byte-identical and can change frame counts). If the laptop leaves before that upload,
-  the only path to finish by 2026-12-06 is to leave the laptop on with the overnight
-  runner. See `cloud/README.md`.
+  At the 2026-12-04 handover 29,452 frames remained (~1.84 API-days before retries).
+  The GitHub workflow and the laptop share this ceiling; only one may run at a time.
+- L7: A cloud host cannot recreate the 862 MB of source media on its own; the media must
+  be uploaded from this laptop while it is on. The GitHub path solves this with a
+  `media-v1` release asset (789 MB) and extracts 720 px JPEGs on the runner; the canonical
+  full-resolution PNG archive stays local. The runner refuses a video whose extracted
+  frame count differs from the committed manifest. See `cloud/gha/README.md`.
 - L6: Two concurrent `run_all` instances once interpreted the same video at the same time,
   producing 624 duplicate records. A single-instance lock now blocks that; health fails on
   duplicate frame ids; the repair is documented in `reports/incident-2026-12-03.md`.
@@ -343,6 +343,7 @@ their measurements are recorded in §13 below as they are made.
 | 2026-12-03 | Added the overnight runner (`overnight.ps1` → `tools/quality-control/overnight.py`): waits for the active run, sleeps locally to the quota reset with zero requests, resumes `run_all -From interpret`, repeats on fresh 429s (max cycles), then continues the offline stages. 34 tests pass; `read_text_auto` now tolerates a log file being appended mid-read. |
 | 2026-12-04 | Motion/audio completed overnight (20/20 each, health 106/0/0 after a mid-night power cut). D4 resolved: free tier only. AI batch raised 16 → 32 frames/request with output ceiling 32k and 600 s timeout; revised AI ETA ~2.1–2.5 days, finish ~2026-12-06. |
 | 2026-12-04 | Relaunched the overnight runner after the 09:59:58 local reset (the previous runner had died during the night); interpret resumed at 08:32Z. Made the driver POSIX-portable (`run_pipeline.py` venv/interpreter fallback, `build_master.py` portable tool paths) and added `cloud/` (Oracle Always Free runbook, `bootstrap.sh`, `sync.ps1`, `overnight_linux.py`, `verify_frames.py`, `status.sh`, `expected-frames.json`). Added an idempotency guard so `run_all -From interpret` does not overwrite completed audio analyses; 36 tests pass. |
+| 2026-12-04 | Cardless handover: Oracle/GCP rejected the prepaid card, so the AI stage moved to GitHub Actions. Created private repo `mi8nd/ricks-research`, uploaded the 20 MP4s as the `media-v1` release (789 MB), added `.github/workflows/interpret.yml` + `cloud/gha/run_interpret.py`. The runner extracts one video at 720 px JPEG, reuses the canonical manifest via a `.jpg` fallback, copies the JPEG without re-encoding, and commits interpretations each run. Added a 310-minute internal deadline (`--max-runtime-minutes`, exit 6) under GitHub's 6-hour cap, a `GOOGLE_API_KEY` env path, and `tests/test_gha_jpeg.py`. 46 tests pass. Local runner stopped at 09:40Z; 9,460/38,912 interpreted. |
 
 ---
 
@@ -363,8 +364,11 @@ their measurements are recorded in §13 below as they are made.
   (heavy parse failures, self-correcting splits) ≈ the old 4.2-day pace, expected ≈ 2.1–2.5
   days. Batch 64 was rejected: 33,380 frames need 522 requests > 500/day, so one day is
   arithmetically impossible, and 33k-token requests gamble the free-tier TPM limit.
-- **D5 - Execution host while away (OPEN).** A free-cloud path is prepared in `cloud/`.
-  Oracle Always Free is the realistic host (GCP's trial rejects prepaid/virtual cards and
-  its credit cannot pay for Gemini). It requires the 862 MB of media to be uploaded from
-  this laptop while it is on. If that upload cannot happen, leaving the laptop plugged in
-  with `overnight.ps1` is the only way to finish by 2026-12-06.
+- **D5 - Execution host while away (RESOLVED 2026-12-04: GitHub Actions).** Oracle and GCP
+  both rejected the available prepaid/virtual card, so the cardless path is a private
+  GitHub repo (`mi8nd/ricks-research`) plus a GitHub-hosted `ubuntu-latest` runner. The
+  20 MP4s are a `media-v1` release asset (789 MB, not git); the runner extracts one video
+  at a time at 720 px JPEG, interprets the missing frames, deletes the frames, and commits
+  the interpretations. Schedule 08:10/14:30 UTC; 6 h/job, 2,000 min/month private-repo
+  limit. The Oracle bundle remains as a fallback but needs a card Oracle accepts. The
+  laptop runner was stopped at 2026-12-04T09:40Z to avoid sharing the 500/day quota.

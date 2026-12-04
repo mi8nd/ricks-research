@@ -24,7 +24,7 @@ the code is wrong.
 | 4 Media inspection + frame/audio extraction | **complete** (20/20; 38,912 source frames) |
 | 5 Contact sheets | **complete** (35,920 canonical positions) |
 | 6 Computer-vision metrics | **complete** (38,912 frames) |
-| 7 AI frame interpretation | **running** — resumed 2026-12-04 after the daily reset; ~33,380 frames left |
+| 7 AI frame interpretation | **running on GitHub Actions** (cardless) — 9,460/38,912 (24.3%) at handover 2026-12-04T09:40Z; local runner stopped |
 | 8 Audio analysis | **complete** (20/20) |
 | 9 Motion analysis | **complete** (20/20) |
 | 10–13 Story / cross / master / validate | pending AI completion |
@@ -167,29 +167,35 @@ Stop cleanly at any time: `New-Item logs\overnight.stop -ItemType File`.
 Transcript: `logs\overnight.log`. It asks Windows not to sleep while it works; keep the
 laptop plugged in anyway.
 
-### Cloud continuation (free VM)
+### Cloud continuation (GitHub Actions)
 
-If the laptop must be off, `cloud/` carries the same runner to a free Linux VM
-(Oracle Always Free Ampere A1). See `cloud/README.md` for the full runbook. Short version,
-from this project root while the laptop is still on:
+Oracle and GCP both reject the available prepaid card, so the AI stage runs on a
+cardless GitHub-hosted runner. The laptop pipeline is stopped; the runner does the
+network work and commits interpretations back to `main`.
 
-```powershell
-.\cloud\sync.ps1 -Vm ubuntu@<PUBLIC_IP> -Key "$HOME\.ssh\oracle_rsa" -UploadKey
-```
+- Repo: `https://github.com/mi8nd/ricks-research` (private)
+- Workflow: `.github/workflows/interpret.yml` — scheduled 08:10 and 14:30 UTC
+- Media: release `media-v1` (789 MB of MP4s; not in git)
+- Driver: `cloud/gha/run_interpret.py` — extracts one video at 720 px JPEG,
+  interprets the missing frames, deletes the frames
+- Runbook: `cloud/gha/README.md`
 
-then on the VM:
+Monitor from a phone:
 
 ```bash
-cd ~/ricks
-GOOGLE_API_KEY='...' bash cloud/bootstrap.sh        # or rely on -UploadKey
-nohup python3 cloud/overnight_linux.py --prepare >> logs/overnight.log 2>&1 &
-bash cloud/status.sh                                # monitor from the phone
+gh run list  --repo mi8nd/ricks-research --limit 5
+gh run watch --repo mi8nd/ricks-research
 ```
 
-The VM re-extracts frames from the uploaded media and `cloud/verify_frames.py` proves
-the decode matches this laptop before interpreting. The one hard dependency: the
-862 MB of media must be uploaded while this laptop is on. Do not run the laptop and the
-VM at the same time - they share the same 500-requests/day project quota.
+Manual start (only while the laptop pipeline is stopped):
+
+```bash
+gh workflow run interpret.yml --repo mi8nd/ricks-research
+```
+
+The workflow and the laptop share the same 500-requests/day project quota; never run
+both. The older Oracle Always Free VM bundle is still in `cloud/` as a fallback, but
+it requires a card Oracle accepts and an 862 MB upload while the laptop is on.
 
 ## Progress dashboard
 
