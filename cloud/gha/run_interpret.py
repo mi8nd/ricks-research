@@ -88,6 +88,42 @@ def find_media(vid: str) -> Path:
     raise SystemExit(f"[gha] media for {vid} not found in {MEDIA}")
 
 
+def commit_progress(vid: str) -> bool:
+    """Commit what this video wrote, so a killed job never loses hours of work.
+
+    The workflow's final commit step is still the backstop, but it only runs if
+    the job is allowed to finish. A runner that dies, or a job cancelled at the
+    6-hour cap, would otherwise throw away every interpretation written since
+    the previous push. Returns True when a commit was pushed.
+    """
+    def run(*cmd: str) -> subprocess.CompletedProcess:
+        return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+
+    if run("git", "add", "-A", "research/frame-interpretations").returncode != 0:
+        print("[gha] warning: could not stage interpretations", flush=True)
+        return False
+    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+        return False
+
+    stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    if run("git", "commit", "-m", f"interpret: {vid} progress {stamp}").returncode != 0:
+        print("[gha] warning: could not commit interpretations", flush=True)
+        return False
+    pull = run("git", "pull", "--rebase", "--autostash", "origin", "main")
+    if pull.returncode != 0:
+        # Leave the working tree usable for the final commit step.
+        run("git", "rebase", "--abort")
+        print(f"[gha] warning: could not rebase before push: {pull.stderr[-300:]}", flush=True)
+        return False
+    push = run("git", "push", "origin", "HEAD:main")
+    if push.returncode != 0:
+        print(f"[gha] warning: push failed, final step will retry: {push.stderr[-300:]}",
+              flush=True)
+        return False
+    print(f"[gha] committed progress for {vid}", flush=True)
+    return True
+
+
 def extract(vid: str, expected: int) -> None:
     fdir = FRAMES / vid / "frames"
     if fdir.exists():
@@ -168,6 +204,7 @@ def main() -> int:
             shutil.rmtree(CACHE / vid, ignore_errors=True)
 
         processed += 1
+        commit_progress(vid)
         if rc == 0:
             continue
         if rc == 3:

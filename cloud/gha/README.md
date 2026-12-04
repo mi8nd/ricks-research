@@ -28,6 +28,9 @@ GitHub release `media-v1`  ──►  ubuntu-latest job
   the same stem with `.jpg`, and `prepare_input` copies it without re-encoding.
   Each record's `image_sent` says so (`encoder: ffmpeg mjpeg -q:v 2`,
   `quality: null`), so no claim is made that the model saw a PNG.
+- **Durability:** the driver commits and pushes after every video, so a cancelled
+  job or a dead runner loses at most one video's interpretations. The workflow's
+  final commit step is a second backstop.
 - **Disk:** one video at a time, deleted afterwards. The 4K `LUGcyIwlcto`
   (6,024 frames) peaks around 1 GB, far under the runner's ~14 GB.
 - **Time:** a job stops scheduling new batches after 310 minutes, leaving
@@ -91,7 +94,7 @@ git pull
 | 500 requests/day | 429, interpreter exits 2 | next scheduled window |
 | 2,000 min/month (private repo) | jobs blocked when exhausted | ~4 h/day of real work; monitor `gh run list` |
 | ~14 GB disk | extraction fails | JPEG at 720 px, one video at a time |
-| 503 "model busy" | bounded retries, then abort | next scheduled run resumes |
+| 503 "model busy" | retried with capped backoff; run aborts only after 45 min with no success | per-video commits keep everything written; next run resumes |
 | frame-count mismatch | driver aborts that video | refuses to interpret misaligned frames |
 
 If the private-repo minutes run out, the fallback is to make the repo public
