@@ -1,7 +1,11 @@
-# Cloud continuation (Oracle Always Free)
+# Cloud continuation
 
-This folder lets the research finish on a **free** Linux VM while the laptop is off.
-It is the POSIX counterpart of `overnight.ps1` / `run_all.ps1`.
+Two paths exist. **GitHub Actions is the primary one now** (cardless, no VM, no
+card): see `cloud/gha/README.md`. The Oracle Always Free VM described below is
+the fallback for when a card Oracle accepts is available.
+
+This folder's Oracle bundle lets the research finish on a **free** Linux VM while
+the laptop is off. It is the POSIX counterpart of `overnight.ps1` / `run_all.ps1`.
 
 Nothing here changes the research rules: no sampling, no demos, no paid services,
 no invented measurements. The VM resumes the same per-frame interpretation and then
