@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-05T14:06:27Z",
-  "done": 16199,
+  "updated_at_utc": "2026-12-05T17:09:20Z",
+  "done": 26535,
   "total": 38912,
-  "percent": 41.6,
-  "remaining_frames": 22713,
-  "remaining_requests_at_32_per_request": 710,
+  "percent": 68.2,
+  "remaining_frames": 12377,
+  "remaining_requests_at_32_per_request": 387,
   "complete": false,
-  "run_id": "",
-  "run_url": "",
+  "run_id": "47545959479",
+  "run_url": "https://github.com/mi8nd/ricks-research/actions/runs/47545959479",
   "videos": [
     {
       "video_id": "VS1Z_Q-Klt8",
@@ -53,37 +53,37 @@
     },
     {
       "video_id": "GM9UKnZ6JFw",
-      "done": 0,
+      "done": 1785,
       "total": 1785,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "QlDPMzGmYac",
-      "done": 0,
+      "done": 1895,
       "total": 1895,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "aD73kaL_PtY",
-      "done": 0,
+      "done": 1783,
       "total": 1783,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "HxqtHI62otM",
-      "done": 0,
+      "done": 1957,
       "total": 1957,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "VKsamN3Fk4U",
-      "done": 0,
+      "done": 1732,
       "total": 1732,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "nzbkkEZFM8g",
-      "done": 0,
+      "done": 1184,
       "total": 1751,
       "complete": false
     },
