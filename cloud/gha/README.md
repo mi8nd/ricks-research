@@ -49,6 +49,24 @@ GitHub release `media-v1`  ──►  ubuntu-latest job
   the 14:30 one fired 7.5 h late), so extra slots are cheap insurance. A run
   that finds the quota already spent exits in a few minutes.
 
+## Is there work left? (read this from a phone)
+
+Open `reports/cloud-status.json` in the repo:
+
+```
+done / total / percent / remaining_frames / complete
+```
+
+Tap **Run workflow** only when **all three** are true:
+
+1. `"complete": false`
+2. no run is yellow (in progress)
+3. `updated_at_utc` is more than ~3 hours old
+
+One tap is enough — a second tap just queues a duplicate behind the concurrency
+group. If `"complete": true`, the AI stage is done; go to the laptop and run
+`run_all.ps1 -From story`.
+
 ## Monitor from a phone
 
 ```bash
@@ -111,5 +129,6 @@ stages do not need cloud minutes.
 |---|---|
 | `.github/workflows/interpret.yml` | schedule/dispatch, media download, run, commit |
 | `cloud/gha/run_interpret.py` | per-video extract → interpret → delete loop |
+| `cloud/gha/write_status.py` | writes `reports/cloud-status.json` after every run |
 | `cloud/gha/original-media.tar` | local-only tarball uploaded to the `media-v1` release |
 | `cloud/gha/README.md` | this file |

@@ -65,14 +65,19 @@ jobs:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
         run: python cloud/gha/run_interpret.py --max-runtime-minutes 310
 
+      - name: Record progress
+        if: always()
+        run: python cloud/gha/write_status.py
+
       - name: Commit interpretations
         if: always()
         run: |
-          git add -A research/frame-interpretations
+          git add -A research/frame-interpretations reports/cloud-status.json
           if git diff --cached --quiet; then
-            echo "no new interpretations"
+            echo "nothing to commit"
             exit 0
           fi
-          git commit -m "interpret: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          summary=$(python -c "import json;d=json.load(open('reports/cloud-status.json'));print(f\"{d['done']}/{d['total']} ({d['percent']}%)\")")
+          git commit -m "interpret: $summary $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git pull --rebase --autostash origin main
           git push origin HEAD:main

@@ -96,19 +96,37 @@ def commit_progress(vid: str) -> bool:
     The workflow's final commit step is still the backstop, but it only runs if
     the job is allowed to finish. A runner that dies, or a job cancelled at the
     6-hour cap, would otherwise throw away every interpretation written since
-    the previous push. Returns True when a commit was pushed.
+    the previous push. The phone-readable `reports/cloud-status.json` is
+    refreshed in the same commit, so the progress file is never one run stale.
+    Returns True when a commit was pushed.
     """
     def run(*cmd: str) -> subprocess.CompletedProcess:
         return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
 
-    if run("git", "add", "-A", "research/frame-interpretations").returncode != 0:
+    status_py = ROOT / "cloud" / "gha" / "write_status.py"
+    if status_py.exists():
+        subprocess.run([sys.executable, str(status_py), "--root", str(ROOT)],
+                       cwd=ROOT, capture_output=True, text=True)
+    status_json = ROOT / "reports" / "cloud-status.json"
+    paths = ["research/frame-interpretations"]
+    if status_json.exists():
+        paths.append("reports/cloud-status.json")
+    if run("git", "add", "-A", *paths).returncode != 0:
         print("[gha] warning: could not stage interpretations", flush=True)
         return False
     if run("git", "diff", "--cached", "--quiet").returncode == 0:
         return False
 
+    summary = ""
+    try:
+        doc = json.loads(status_json.read_text(encoding="utf-8"))
+        summary = f"{doc['done']}/{doc['total']} ({doc['percent']}%) "
+    except (OSError, ValueError, KeyError):
+        pass
+
     stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    if run("git", "commit", "-m", f"interpret: {vid} progress {stamp}").returncode != 0:
+    if run("git", "commit", "-m",
+           f"interpret: {summary}{vid} progress {stamp}").returncode != 0:
         print("[gha] warning: could not commit interpretations", flush=True)
         return False
     pull = run("git", "pull", "--rebase", "--autostash", "origin", "main")
