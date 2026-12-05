@@ -411,7 +411,32 @@ def balanced_json(text: str):
     return None
 
 
-def parse_response(text: str, ids: list[str]) -> tuple[list[dict] | None, str]:
+def item_error(item: dict, fid: str) -> str | None:
+    """Return why one record is unusable, or None if it is valid."""
+    absent = [k for k in REQUIRED_KEYS if k not in item]
+    if absent:
+        return f"{fid}: missing keys {absent}"
+    try:
+        c = float(item["confidence"])
+    except (TypeError, ValueError):
+        return f"{fid}: non-numeric confidence"
+    if not 0.0 <= c <= 1.0:
+        return f"{fid}: confidence out of range ({c})"
+    if len(str(item.get("scene_description", "")).strip()) < 20:
+        return f"{fid}: degenerate scene_description"
+    return None
+
+
+def parse_response(text: str, ids: list[str]) -> tuple[dict[str, dict], list[str], str]:
+    """Return (valid_by_id, missing_ids, hard_error).
+
+    A malformed or absent record for one frame no longer fails the whole batch:
+    it is reported in `missing_ids`, and the caller re-requests only those. This
+    matters because a single bad frame used to split a 32-frame batch all the way
+    down to individual requests (up to 63 requests to isolate 32 frames).
+    `hard_error` is set only when the envelope itself is unusable (no JSON, not
+    an array, or no valid record at all).
+    """
     text = text.strip()
     text = re.sub(r"^```(?:json)?", "", text).strip()
     text = re.sub(r"```$", "", text).strip()
@@ -421,7 +446,7 @@ def parse_response(text: str, ids: list[str]) -> tuple[list[dict] | None, str]:
     except json.JSONDecodeError:
         doc = balanced_json(text)
     if doc is None:
-        return None, f"no JSON found in response (first 120 chars: {text[:120]!r})"
+        return {}, list(ids), f"no JSON found in response (first 120 chars: {text[:120]!r})"
     if isinstance(doc, dict):
         for key in ("frames", "results", "data", "analysis"):
             if isinstance(doc.get(key), list):
@@ -430,35 +455,28 @@ def parse_response(text: str, ids: list[str]) -> tuple[list[dict] | None, str]:
         else:
             doc = [doc]
     if not isinstance(doc, list):
-        return None, "response JSON is not an array"
+        return {}, list(ids), "response JSON is not an array"
 
-    by_id = {}
+    wanted = set(ids)
+    by_id: dict[str, dict] = {}
+    reasons: list[str] = []
     for item in doc:
         if not isinstance(item, dict):
             continue
         fid = str(item.get("frame_id", "")).strip()
-        if fid:
-            by_id[fid] = item
-    missing = [i for i in ids if i not in by_id]
-    if missing:
-        return None, f"response missing {len(missing)} of {len(ids)} frame ids (e.g. {missing[0]})"
+        if fid not in wanted:
+            continue
+        why = item_error(item, fid)
+        if why:
+            reasons.append(why)
+            continue
+        by_id[fid] = item
 
-    out = []
-    for fid in ids:
-        item = by_id[fid]
-        absent = [k for k in REQUIRED_KEYS if k not in item]
-        if absent:
-            return None, f"{fid}: missing keys {absent}"
-        try:
-            c = float(item["confidence"])
-        except (TypeError, ValueError):
-            return None, f"{fid}: non-numeric confidence"
-        if not 0.0 <= c <= 1.0:
-            return None, f"{fid}: confidence out of range ({c})"
-        if len(str(item.get("scene_description", "")).strip()) < 20:
-            return None, f"{fid}: degenerate scene_description"
-        out.append(item)
-    return out, ""
+    missing = [i for i in ids if i not in by_id]
+    if by_id:
+        return by_id, missing, ""
+    detail = "; ".join(reasons[:3]) or f"no record matching {len(ids)} requested ids"
+    return {}, list(ids), detail
 
 
 PACE_SECONDS = 60.0 / float(AI.get("requests_per_minute", 6))
@@ -553,10 +571,14 @@ def call_provider(frames: list[dict]) -> tuple[list[dict] | None, str, float | N
                 text += part["text"]
     if not text.strip():
         return None, f"empty text (finishReason={finish})", 0.0, "infra", usage
-    parsed, err = parse_response(text, ids)
-    if parsed is None:
+    parsed, missing, err = parse_response(text, ids)
+    if not parsed:
         return None, f"{err} (finishReason={finish})", 0.0, "parse", usage
-    return parsed, "", 0.0, "ok", usage
+    if missing:
+        return (list(parsed.values()),
+                f"partial: {len(missing)} of {len(ids)} records unusable", 0.0,
+                "partial", usage)
+    return [parsed[i] for i in ids], "", 0.0, "ok", usage
 
 
 def interpret_with_split(frames: list[dict]) -> list[tuple[list[dict], float | None, dict | None]]:
@@ -564,8 +586,9 @@ def interpret_with_split(frames: list[dict]) -> list[tuple[list[dict], float | N
 
     Infrastructure failures (provider down, rate limited, empty response) trigger a shared
     exponential cooldown and are retried; they never cause a batch to be split, because
-    splitting would multiply requests against an unavailable service. Only malformed
-    responses are retried then split.
+    splitting would multiply requests against an unavailable service. A malformed
+    response is retried; if some records are usable, they are kept and only the missing
+    frames are re-requested, so one bad frame no longer costs a full recursive split.
     """
     if not frames:
         return []
@@ -588,6 +611,21 @@ def interpret_with_split(frames: list[dict]) -> list[tuple[list[dict], float | N
         if kind == "ok" and parsed:
             note_success()
             return [(list(zip(frames, parsed)), cost, usage)]
+
+        if kind == "partial" and parsed:
+            # Keep the good records and re-request only the unusable ones. The
+            # provider is alive, so this also resets the outage clock.
+            note_success()
+            by_id = {str(item.get("frame_id", "")): item for item in parsed}
+            pairs = [(f, by_id[f["source_frame_id"]]) for f in frames
+                     if f["source_frame_id"] in by_id]
+            rest = [f for f in frames if f["source_frame_id"] not in by_id]
+            print(f"    partial response: kept {len(pairs)}/{len(frames)}, "
+                  f"re-requesting {len(rest)}", flush=True)
+            results = [(pairs, cost, usage)] if pairs else []
+            if rest:
+                results += interpret_with_split(rest)
+            return results
 
         last = err
         if kind == "fatal":
