@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-05T21:53:25Z",
+  "updated_at_utc": "2026-12-05T23:15:26Z",
   "done": 26631,
   "total": 38912,
   "percent": 68.4,
   "remaining_frames": 12281,
   "remaining_requests_at_32_per_request": 384,
   "complete": false,
-  "run_id": "47573540643",
-  "run_url": "https://github.com/mi8nd/ricks-research/actions/runs/47573540643",
+  "run_id": "47581350390",
+  "run_url": "https://github.com/mi8nd/ricks-research/actions/runs/47581350390",
   "videos": [
     {
       "video_id": "VS1Z_Q-Klt8",
