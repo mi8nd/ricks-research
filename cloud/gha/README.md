@@ -41,10 +41,13 @@ GitHub release `media-v1`  ──►  ubuntu-latest job
 - The Gemini free tier is **500 requests per project per Pacific day**, shared
   by every machine. Never run the laptop pipeline and the workflow at the same
   time; they will 429 each other.
-- A daily 429 writes `QUOTA_EXHAUSTED.json` and the interpreter exits. The file
+- A daily 429 writes `QUOTA_EXHAUSTED.json` and the interpreter exits 3. The file
   is git-ignored on purpose, so the next scheduled run starts a fresh window.
-- Two schedules: `08:10 UTC` (ten minutes after the reset) and `14:30 UTC`
-  (continuation if the first job hit the 6-hour cap before the request cap).
+  The driver treats that as a planned stop (exit 0, green), not a failure.
+- Five schedules: `08:10, 11:10, 14:10, 17:10, 20:10 UTC`. GitHub's scheduler
+  sometimes delays or drops a run (on 2026-12-05 the 08:10 run never fired and
+  the 14:30 one fired 7.5 h late), so extra slots are cheap insurance. A run
+  that finds the quota already spent exits in a few minutes.
 
 ## Monitor from a phone
 
@@ -91,15 +94,16 @@ git pull
 | Limit | Effect | Mitigation |
 |---|---|---|
 | 6 h per job | job killed | internal 310-minute deadline |
-| 500 requests/day | 429, interpreter exits 2 | next scheduled window |
-| 2,000 min/month (private repo) | jobs blocked when exhausted | ~4 h/day of real work; monitor `gh run list` |
+| 500 requests/day | 429, interpreter exits 3 | driver exits green; next scheduled window resumes |
+| GitHub scheduler delay | a run starts hours late or not at all | five daily slots (08:10–20:10 UTC) |
 | ~14 GB disk | extraction fails | JPEG at 720 px, one video at a time |
 | 503 "model busy" | retried with capped backoff; run aborts only after 45 min with no success | per-video commits keep everything written; next run resumes |
 | frame-count mismatch | driver aborts that video | refuses to interpret misaligned frames |
 
-If the private-repo minutes run out, the fallback is to make the repo public
-(unlimited standard runners) — but that also publishes the media release, so
-ask before doing it.
+The repo is **public**, so standard runners are unmetered and the former
+2,000-minute private-repo ceiling does not apply. Flip it back to private once
+the AI stage is done if the style bible should not stay public; the offline
+stages do not need cloud minutes.
 
 ## Files
 

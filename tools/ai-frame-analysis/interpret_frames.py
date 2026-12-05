@@ -803,6 +803,9 @@ def main() -> None:
     if ABORT.is_set():
         print(f"[ai] ABORTED after {ok_frames} frames: {ABORT_REASON['text']}")
         print("[ai] completed records are saved; fix the cause and re-run, it resumes by id.")
+        if quota_path.exists():
+            print("[ai] daily quota exhausted; the next window resumes from these records")
+            return 3
         return 2
     if STOP.is_set():
         print(f"[ai] {vid}: runtime limit reached after {ok_frames} frames; "

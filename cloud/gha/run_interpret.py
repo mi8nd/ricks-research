@@ -21,8 +21,10 @@ interpreter already turns a daily 429 into a `QUOTA_EXHAUSTED.json` marker and
 exits; this driver stops on that exit code and leaves the rest for the next
 scheduled run. Do not run the laptop pipeline at the same time.
 
-Exit codes follow `interpret_frames.py`: 0 ok, 2 aborted, 3 quota paused,
-6 runtime limit. Any non-zero code stops the video loop.
+Exit codes come from `interpret_frames.py` (0 ok, 2 aborted, 3 quota paused,
+6 runtime limit). The driver treats a daily quota stop and a runtime-limit stop
+as planned ends of the window (exit 0) so the Actions page only goes red for a
+real problem; an outage abort (2) stays red. Any stop ends the video loop.
 """
 
 from __future__ import annotations
@@ -208,15 +210,19 @@ def main() -> int:
         if rc == 0:
             continue
         if rc == 3:
-            print("[gha] quota marker is active; stopping", flush=True)
-        elif rc == 2:
-            print("[gha] interpreter aborted; stopping", flush=True)
-        elif rc == 6:
-            print("[gha] runtime limit reached; stopping", flush=True)
-        else:
-            print(f"[gha] interpreter exited rc={rc}; stopping", flush=True)
-            return 1
-        return rc
+            # A daily 429 is the expected end of a quota window, not a failure:
+            # exit green so the Actions page only goes red for real problems.
+            print("[gha] daily quota exhausted; stopping cleanly (next window resumes)",
+                  flush=True)
+            return 0
+        if rc == 2:
+            print("[gha] interpreter aborted after a provider outage; stopping", flush=True)
+            return 2
+        if rc == 6:
+            print("[gha] runtime limit reached; stopping cleanly (next run resumes)", flush=True)
+            return 0
+        print(f"[gha] interpreter exited rc={rc}; stopping", flush=True)
+        return 1
 
     print(f"[gha] done: {processed} video(s) processed this run", flush=True)
     return 0

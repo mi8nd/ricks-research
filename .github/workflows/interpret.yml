@@ -1,12 +1,16 @@
 name: interpret
 
 # The Gemini free tier resets at midnight Pacific (08:00 UTC in December).
-# 08:10 UTC starts a fresh quota window; 14:30 UTC is a second window for a run
-# that hit GitHub's 6-hour job cap before the 500-request cap.
+# Five windows per day: GitHub's scheduler sometimes delays or drops a run
+# (the 2026-12-05 08:10 run never fired), so each slot is a chance to catch the
+# window. Runs that find the quota already spent exit in a few minutes.
 on:
   schedule:
     - cron: "10 8 * * *"
-    - cron: "30 14 * * *"
+    - cron: "10 11 * * *"
+    - cron: "10 14 * * *"
+    - cron: "10 17 * * *"
+    - cron: "10 20 * * *"
   workflow_dispatch:
 
 concurrency:
