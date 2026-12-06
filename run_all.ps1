@@ -17,7 +17,7 @@
   Optional switches:
       -SkipAI        run everything except the AI interpretation stage
       -From <stage>  start at a given stage (inspect|frames|audio_extract|sheets|metrics|
-                     interpret|audio_analyze|motion|story|cross|master|validate)
+                     interpret|audio_analyze|motion|story|cross|master|reports|validate)
       -Until <stage> stop after this stage (inclusive); e.g. -From audio_analyze -Until motion
 #>
 param(
@@ -54,6 +54,7 @@ $Steps = @(
     @{ Name = "story";          Args = @("tools\run_pipeline.py", "--stage", "story") },
     @{ Name = "cross";          Args = @("tools\run_pipeline.py", "--stage", "cross") },
     @{ Name = "master";         Args = @("tools\run_pipeline.py", "--stage", "master") },
+    @{ Name = "reports";        Args = @("tools\run_pipeline.py", "--stage", "reports") },
     @{ Name = "validate";       Args = @("tools\run_pipeline.py", "--stage", "validate") }
 )
 

@@ -13,8 +13,8 @@
 |---|---|---|
 | `DEMO_AUTHORIZED` | **false** | No animation demo may be created. |
 | `ANIMATION_PRODUCTION_UNLOCKED` | **false** | No production directory may exist. |
-| `RESEARCH_COMPLETE` | **false** | Set true only by a passing validation run. |
-| `FINAL_APPROVAL_GATE_PASSED` | **false** | Requires explicit user approval after research. |
+| `RESEARCH_COMPLETE` | **true** | Validation passed; the research corpus is complete and verified. |
+| `FINAL_APPROVAL_GATE_PASSED` | **false** | Requires explicit user approval after research delivery. |
 
 This project is **research only**. Phase 19 of the brief forbids any transition into
 animation production without explicit, personal user approval.
@@ -301,13 +301,14 @@ their measurements are recorded in §13 below as they are made.
 | 4 Media inspection + frame/audio extraction | **COMPLETE** | 20/20 inspected; 38,912 source frames; 35,920 canonical positions; 20/20 audio tracks extracted |
 | 5 Contact sheets | **COMPLETE** | 35,920/35,920 canonical positions |
 | 6 Computer-vision metrics | **COMPLETE** | 38,912/38,912 source frames |
-| 7 AI interpretation | **RUNNING (GitHub Actions)** | 26,535/38,912 (68.2%) at 2026-12-05T18:40Z; 13/20 videos complete; five daily schedule slots (08:10–20:10 UTC); daily 500-request quota reset ~08:00Z |
+| 7 AI interpretation | **COMPLETE** | 38,912/38,912 source frames (all 20 videos) |
 | 8 Audio analysis | **COMPLETE** | 20/20 videos |
 | 9 Motion analysis | **COMPLETE** | 20/20 videos |
-| 10 Storytelling analysis | PENDING | — |
-| 11 Cross-video analysis | PENDING | — |
-| 12 Master JSON | PENDING | — |
-| 13 Validation | PENDING | — |
+| 10 Storytelling analysis | **COMPLETE** | 20/20 videos; boundaries via measured change points; labels unassigned by design |
+| 11 Cross-video analysis | **COMPLETE** | 20 videos, 11 correlations, 16 shared patterns, 16 production rules |
+| 12 Master JSON | **COMPLETE** | knowledge-base/ricks_clips_style_bible.json (24.1 MB, 62,491 artifacts) |
+| 12b Video reports | **COMPLETE** | 20/20 reports in research/video-reports/ |
+| 13 Validation | **COMPLETE** | 447 checks pass; coverage: expected 35,920 extracted 38,912 metrics 38,912 interpretations 38,912 audio 35,922/35,922 |
 
 ---
 
@@ -346,6 +347,7 @@ their measurements are recorded in §13 below as they are made.
 | 2026-12-04 | Cardless handover: Oracle/GCP rejected the prepaid card, so the AI stage moved to GitHub Actions. Created private repo `mi8nd/ricks-research`, uploaded the 20 MP4s as the `media-v1` release (789 MB), added `.github/workflows/interpret.yml` + `cloud/gha/run_interpret.py`. The runner extracts one video at 720 px JPEG, reuses the canonical manifest via a `.jpg` fallback, copies the JPEG without re-encoding, and commits interpretations each run. Added a 310-minute internal deadline (`--max-runtime-minutes`, exit 6) under GitHub's 6-hour cap, a `GOOGLE_API_KEY` env path, and `tests/test_gha_jpeg.py`. 46 tests pass. Local runner stopped at 09:40Z; 9,460/38,912 interpreted. |
 | 2026-12-04 | Repo made public at the user's request (unmetered runners). First run failed on missing ffmpeg; installed it explicitly and added a driver guard. A 22-minute 503 spike then aborted the run after 12 errors; replaced the count breaker with a 45-minute no-success window and added per-video commit+push so a killed job loses at most one video. 51 tests pass. |
 | 2026-12-05 | Scheduler incident: the 08:10Z run never fired and the 2026-12-04 14:30Z run fired 7.5 h late (after that day's quota was spent), leaving today's 500 requests unused until 13:37Z. Dispatched a run by hand; added five daily schedule slots (08:10–20:10 UTC) and made a daily-quota stop exit green (interpreter returns 3, driver maps 3/6 to 0). A direct API probe confirmed the limit (500/day, `GenerateRequestsPerDayPerProjectPerModel-FreeTier`, reset ~08:00Z). Found ~110 wasted requests from the all-or-nothing parser: it now keeps valid records and re-requests only missing ids. Progress 26,535/38,912 (68.2%), 13/20 videos complete. 57 tests pass. See `reports/status-2026-12-05.md`. |
+| 2026-12-06 | **Full pipeline complete.** AI interpretation finished (38,912/38,912 frames, all 20 videos) via GitHub Actions. Storytelling (stage 10): 20/20 videos with measured change-point boundaries, labels intentionally unassigned. Cross-video (stage 11): 20 videos, 11 Spearman correlations, 16 shared patterns, 16 evidence-gated production rules (unsupported categories: character_proportions, materials, narration recorded as explicit gaps). Motion summary rebuild fixed (analyze_motion.py now reads complete pairs.jsonl). Video report builder added (stage 12b). Master JSON built (24.1 MB, 62,491 artifacts hashed). All 447 validation checks pass. Test suite: 75 tests pass. Research corpus complete and verified; ready for Final Approval Gate. |
 
 ---
 

@@ -1,0 +1,1104 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-06T17:41:41Z",
+  "video_id": "TRUkQ1wbV2E",
+  "rank": 19,
+  "status": "complete",
+  "missing": [],
+  "metadata": {
+    "title": "How Mine Salting Worked",
+    "url": "https://www.youtube.com/shorts/TRUkQ1wbV2E",
+    "published_at": "20261113",
+    "view_count": 7360933,
+    "like_count": 171973,
+    "comment_count": 578,
+    "duration_seconds": 61,
+    "source_resolution": "1080x1920",
+    "original_fps": 30.0,
+    "rank": 19,
+    "original_rank": 20
+  },
+  "coverage": {
+    "source_frames_expected": 1832,
+    "source_frames_extracted": 1832,
+    "canonical_positions_expected": 1833,
+    "canonical_positions_present": 1833,
+    "numeric_metric_records": 1832,
+    "ai_interpretation_records": 1832,
+    "audio_intervals_expected": 1833,
+    "audio_intervals_present": 1833,
+    "motion_pairs_expected": 1831,
+    "motion_pairs_present": 1831,
+    "story_segments": 26,
+    "contact_sheet_pages": 31
+  },
+  "visual": {
+    "evidence_class": "measured",
+    "mean_luma_0_1": 0.3859,
+    "mean_saturation_0_1": 0.5501,
+    "mean_sharpness_laplacian_variance": 4996.3122,
+    "mean_canny_edge_fraction": 0.049,
+    "mean_warm_fraction": 0.9381,
+    "mean_cool_fraction": 0.0433,
+    "mean_dark_pixel_fraction": 0.3111,
+    "mean_outline_thickness_px": 21.3545,
+    "luma_note": "display-referred, not photometric"
+  },
+  "ai_interpretation": {
+    "evidence_class": "ai_interpretation",
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "mean_confidence": 0.9949,
+    "character_count_distribution": {
+      "1": 934,
+      "2": 426,
+      "0": 305,
+      "3": 116,
+      "4": 51
+    },
+    "samples": [
+      {
+        "frame_id": "TRUkQ1wbV2E_S000000",
+        "time_seconds": 0.0,
+        "scene_description": "A cartoon miner character with a white round head, a brown hat, and a red plaid shirt holds a shotgun while standing on railroad tracks inside a mine shaft.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "TRUkQ1wbV2E_S000458",
+        "time_seconds": 15.267,
+        "scene_description": "Two cartoon stick-figure characters stand on railroad tracks holding a newspaper titled 'The Hopeful Herald' with the headline 'MILLIONAIRE DUE TO-MORROW'. Subtitles read 'coming'.",
+        "character_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "TRUkQ1wbV2E_S000916",
+        "time_seconds": 30.534,
+        "scene_description": "Pocket knife positioned over the gold sediment.",
+        "character_count": 0,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "TRUkQ1wbV2E_S001373",
+        "time_seconds": 45.767,
+        "scene_description": "Characters walking forward along the tracks.",
+        "character_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "TRUkQ1wbV2E_S001831",
+        "time_seconds": 61.033,
+        "scene_description": "An animated stick-figure man in a top hat and suit stands in a cavern next to a glowing gold vein in the cave wall, with a pickaxe, hat, and lantern nearby. Text overlay reads '10 FT' and 'up.' at the bottom.",
+        "character_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "narration": {
+      "status": "unavailable",
+      "reason": "no ASR pass has produced word-level transcription for this video"
+    }
+  },
+  "audio": {
+    "evidence_class": "measured",
+    "status": "complete",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "energy": {
+      "mean_rms": 0.128161,
+      "mean_rms_dbfs": -17.845,
+      "peak_amplitude": 0.791636,
+      "peak_dbfs": -2.029,
+      "loudness_range_dbfs": 20.158
+    },
+    "silence": {
+      "silent_intervals": 4,
+      "silent_fraction": 0.0022,
+      "threshold_linear_rms": 0.01,
+      "threshold_dbfs": -40.0
+    },
+    "transients": {
+      "transient_intervals": 110,
+      "transient_rate_per_s": 1.801,
+      "adaptive_threshold": 0.096181
+    },
+    "tempo_bpm": 117.19,
+    "voice": {
+      "status": "unavailable",
+      "reason": "no ASR pass has been run for this video yet; transcription must come from a real speech-recognition model, so it is left explicitly unavailable rather than guessed"
+    }
+  },
+  "motion": {
+    "evidence_class": "measured",
+    "shots_detected": 21,
+    "hard_cuts": 20,
+    "cut_rate_per_s": 0.328,
+    "mean_flow_px": 3.7464,
+    "median_flow_px": 2.357,
+    "mean_local_residual_px": 2.8302,
+    "median_local_residual_px": 1.5976,
+    "camera_vs_scene_verdicts": {
+      "local_motion_dominant": 1396,
+      "mixed": 245,
+      "global_coherent": 149,
+      "static": 41
+    },
+    "method_note": "flow pixels are display-space at the analysis width; camera-vs-object separation is uncertain for flat 2-D art"
+  },
+  "story": {
+    "evidence_class": "hypothesis",
+    "segmentation_basis": "measured change points only; narrative labels are unassigned",
+    "segmentation_policy": {
+      "min_segment_frames": 150,
+      "min_segment_seconds": 5.0,
+      "raw_boundaries": 252,
+      "boundaries_coalesced": 226,
+      "character_change_min_stable_frames": 10,
+      "audio_energy_shift_threshold_db": 10.0,
+      "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+    },
+    "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_index": 0,
+        "end_index": 23,
+        "start_time_s": 0.0,
+        "end_time_s": 0.766667,
+        "duration_s": 0.7667,
+        "inbound_signals": [
+          "start_of_file"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2535,
+          "mean_saturation_0_1": 0.5688,
+          "mean_rms": 0.13697,
+          "mean_motion_px": 3.933,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding a shotgun",
+          "Standing idle with shotgun",
+          "Standing idle with shotgun",
+          "Holding shotgun",
+          "Holding shotgun",
+          "Holding shotgun",
+          "Holding shotgun",
+          "Holding shotgun"
+        ]
+      },
+      {
+        "segment_index": 1,
+        "start_index": 24,
+        "end_index": 24,
+        "start_time_s": 0.8,
+        "end_time_s": 0.8,
+        "duration_s": 0.0,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1000000.0,
+          "mean_luma_0_1": 0.3368,
+          "mean_saturation_0_1": 0.4229,
+          "mean_rms": 0.1097,
+          "mean_motion_px": 13.081,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Loading gold nugget"
+        ]
+      },
+      {
+        "segment_index": 2,
+        "start_index": 25,
+        "end_index": 59,
+        "start_time_s": 0.833333,
+        "end_time_s": 1.966667,
+        "duration_s": 1.1333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 2,
+          "cut_rate_per_s": 1.765,
+          "mean_luma_0_1": 0.2206,
+          "mean_saturation_0_1": 0.4877,
+          "mean_rms": 0.1477,
+          "mean_motion_px": 6.137,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Loading gold nugget",
+          "Loading gold nugget",
+          "Loading gold nugget",
+          "Loading gold nugget",
+          "Loading gold nugget",
+          "Loading gold nugget",
+          "Loading gold nugget",
+          "Loading gold nugget"
+        ]
+      },
+      {
+        "segment_index": 3,
+        "start_index": 60,
+        "end_index": 251,
+        "start_time_s": 2.0,
+        "end_time_s": 8.366667,
+        "duration_s": 6.3667,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.157,
+          "mean_luma_0_1": 0.3818,
+          "mean_saturation_0_1": 0.5723,
+          "mean_rms": 0.13613,
+          "mean_motion_px": 3.305,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Watching",
+          "Watching",
+          "Watching",
+          "Watching",
+          "Eating a sandwich while watching a projectile",
+          "Eating a sandwich while watching a projectile",
+          "Sitting and watching",
+          "Sitting and watching"
+        ]
+      },
+      {
+        "segment_index": 4,
+        "start_index": 252,
+        "end_index": 275,
+        "start_time_s": 8.4,
+        "end_time_s": 9.166667,
+        "duration_s": 0.7667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3756,
+          "mean_saturation_0_1": 0.5815,
+          "mean_rms": 0.11028,
+          "mean_motion_px": 0.422,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Talking and holding a sandwich",
+          "Talking",
+          "Talking"
+        ]
+      },
+      {
+        "segment_index": 5,
+        "start_index": 276,
+        "end_index": 320,
+        "start_time_s": 9.2,
+        "end_time_s": 10.666667,
+        "duration_s": 1.4667,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.682,
+          "mean_luma_0_1": 0.2786,
+          "mean_saturation_0_1": 0.6843,
+          "mean_rms": 0.10405,
+          "mean_motion_px": 1.914,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Pouring liquid into shotgun",
+          "Pouring liquid",
+          "Pouring liquid",
+          "Pouring liquid with sparkles",
+          "Pouring liquid",
+          "Pouring liquid",
+          "Pouring liquid",
+          "Pouring liquid"
+        ]
+      },
+      {
+        "segment_index": 6,
+        "start_index": 321,
+        "end_index": 475,
+        "start_time_s": 10.7,
+        "end_time_s": 15.833333,
+        "duration_s": 5.1333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.195,
+          "mean_luma_0_1": 0.533,
+          "mean_saturation_0_1": 0.4634,
+          "mean_rms": 0.14797,
+          "mean_motion_px": 5.407,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "pushing mine cart along tracks",
+          "pushing mine cart forward",
+          "pushing mine cart forward",
+          "pushing mine cart",
+          "pushing mine cart",
+          "pushing mine cart",
+          "pushing mine cart",
+          "pushing mine cart"
+        ]
+      },
+      {
+        "segment_index": 7,
+        "start_index": 476,
+        "end_index": 482,
+        "start_time_s": 15.866667,
+        "end_time_s": 16.066667,
+        "duration_s": 0.2,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5774,
+          "mean_saturation_0_1": 0.3839,
+          "mean_rms": 0.03807,
+          "mean_motion_px": 0.805,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding newspaper",
+          "Standing",
+          "Holding newspaper",
+          "Standing",
+          "Holding newspaper",
+          "Standing",
+          "Holding newspaper",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 8,
+        "start_index": 483,
+        "end_index": 639,
+        "start_time_s": 16.1,
+        "end_time_s": 21.3,
+        "duration_s": 5.2,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.192,
+          "mean_luma_0_1": 0.4373,
+          "mean_saturation_0_1": 0.496,
+          "mean_rms": 0.13635,
+          "mean_motion_px": 3.617,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Pointing and speaking.",
+          "Listening behind counter.",
+          "Speaking.",
+          "Listening.",
+          "Speaking.",
+          "Listening.",
+          "Speaking.",
+          "Standing."
+        ]
+      },
+      {
+        "segment_index": 9,
+        "start_index": 640,
+        "end_index": 643,
+        "start_time_s": 21.333333,
+        "end_time_s": 21.433333,
+        "duration_s": 0.1,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5344,
+          "mean_saturation_0_1": 0.2778,
+          "mean_rms": 0.04718,
+          "mean_motion_px": 4.412,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Riding in the vehicle.",
+          "Riding in the vehicle.",
+          "Riding.",
+          "Riding."
+        ]
+      },
+      {
+        "segment_index": 10,
+        "start_index": 644,
+        "end_index": 735,
+        "start_time_s": 21.466667,
+        "end_time_s": 24.5,
+        "duration_s": 3.0333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4714,
+          "mean_saturation_0_1": 0.2931,
+          "mean_rms": 0.11504,
+          "mean_motion_px": 5.593,
+          "character_count_mode": 4,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Riding.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Hat being knocked off."
+        ]
+      },
+      {
+        "segment_index": 11,
+        "start_index": 736,
+        "end_index": 823,
+        "start_time_s": 24.533333,
+        "end_time_s": 27.433333,
+        "duration_s": 2.9,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.345,
+          "mean_luma_0_1": 0.42,
+          "mean_saturation_0_1": 0.4896,
+          "mean_rms": 0.12023,
+          "mean_motion_px": 4.104,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Pointing at an insect on the cave wall",
+          "Reaching toward insect",
+          "Reaching toward insect",
+          "Touching insect on wall"
+        ]
+      },
+      {
+        "segment_index": 12,
+        "start_index": 824,
+        "end_index": 865,
+        "start_time_s": 27.466667,
+        "end_time_s": 28.833333,
+        "duration_s": 1.3667,
+        "inbound_signals": [
+          "hard_cut",
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3656,
+          "mean_saturation_0_1": 0.6072,
+          "mean_rms": 0.13142,
+          "mean_motion_px": 2.268,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Swirling pan.",
+          "Swirling pan.",
+          "Swirling pan.",
+          "Swirling pan.",
+          "Swirling pan.",
+          "Swirling pan.",
+          "Swirling pan.",
+          "Swirling pan."
+        ]
+      },
+      {
+        "segment_index": 13,
+        "start_index": 866,
+        "end_index": 929,
+        "start_time_s": 28.866667,
+        "end_time_s": 30.966667,
+        "duration_s": 2.1,
+        "inbound_signals": [
+          "hard_cut",
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.411,
+          "mean_saturation_0_1": 0.3755,
+          "mean_rms": 0.12505,
+          "mean_motion_px": 4.917,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Pouring water from pan"
+        ]
+      },
+      {
+        "segment_index": 14,
+        "start_index": 930,
+        "end_index": 1069,
+        "start_time_s": 31.0,
+        "end_time_s": 35.633333,
+        "duration_s": 4.6333,
+        "inbound_signals": [
+          "hard_cut",
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 2,
+          "cut_rate_per_s": 0.432,
+          "mean_luma_0_1": 0.2633,
+          "mean_saturation_0_1": 0.6826,
+          "mean_rms": 0.1183,
+          "mean_motion_px": 3.334,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Looking down into pan",
+          "Looking down into pan",
+          "Examining pan contents",
+          "Pointing tool",
+          "Pointing tool",
+          "Pointing",
+          "Pointing",
+          "Pointing"
+        ]
+      },
+      {
+        "segment_index": 15,
+        "start_index": 1070,
+        "end_index": 1236,
+        "start_time_s": 35.666667,
+        "end_time_s": 41.2,
+        "duration_s": 5.5333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4216,
+          "mean_saturation_0_1": 0.5373,
+          "mean_rms": 0.12338,
+          "mean_motion_px": 2.581,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing.",
+          "Pointing at wall.",
+          "Standing.",
+          "Pointing at wall.",
+          "Standing.",
+          "Pointing.",
+          "Standing.",
+          "Pointing."
+        ]
+      },
+      {
+        "segment_index": 16,
+        "start_index": 1237,
+        "end_index": 1359,
+        "start_time_s": 41.233333,
+        "end_time_s": 45.3,
+        "duration_s": 4.0667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3171,
+          "mean_saturation_0_1": 0.6312,
+          "mean_rms": 0.1045,
+          "mean_motion_px": 1.144,
+          "character_count_mode": 3,
+          "character_count_distinct": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 17,
+        "start_index": 1360,
+        "end_index": 1386,
+        "start_time_s": 45.333333,
+        "end_time_s": 46.2,
+        "duration_s": 0.8667,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1.154,
+          "mean_luma_0_1": 0.471,
+          "mean_saturation_0_1": 0.3545,
+          "mean_rms": 0.17616,
+          "mean_motion_px": 6.141,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Walking out of mine.",
+          "Walking out of mine.",
+          "Walking.",
+          "Walking.",
+          "Walking.",
+          "Walking.",
+          "Walking.",
+          "Walking."
+        ]
+      },
+      {
+        "segment_index": 18,
+        "start_index": 1387,
+        "end_index": 1535,
+        "start_time_s": 46.233333,
+        "end_time_s": 51.166667,
+        "duration_s": 4.9333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.203,
+          "mean_luma_0_1": 0.3708,
+          "mean_saturation_0_1": 0.5819,
+          "mean_rms": 0.1318,
+          "mean_motion_px": 2.52,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding a red rose",
+          "Holding rose",
+          "Holding rose",
+          "Holding rose",
+          "Holding rose",
+          "Holding rose",
+          "Holding rose",
+          "Holding rose"
+        ]
+      },
+      {
+        "segment_index": 19,
+        "start_index": 1536,
+        "end_index": 1554,
+        "start_time_s": 51.2,
+        "end_time_s": 51.8,
+        "duration_s": 0.6,
+        "inbound_signals": [
+          "hard_cut",
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1.667,
+          "mean_luma_0_1": 0.2299,
+          "mean_saturation_0_1": 0.7074,
+          "mean_rms": 0.14904,
+          "mean_motion_px": 6.298,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding dynamite with sparking fuse",
+          "Holding dynamite",
+          "Winding up to throw dynamite"
+        ]
+      },
+      {
+        "segment_index": 20,
+        "start_index": 1555,
+        "end_index": 1592,
+        "start_time_s": 51.833333,
+        "end_time_s": 53.066667,
+        "duration_s": 1.2333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.811,
+          "mean_luma_0_1": 0.2337,
+          "mean_saturation_0_1": 0.6211,
+          "mean_rms": 0.11715,
+          "mean_motion_px": 9.265,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Throwing wind-up",
+          "Tossing dynamite",
+          "Releasing dynamite",
+          "Watching dynamite fly",
+          "Standing idle",
+          "Standing",
+          "Standing",
+          "Standing, watching"
+        ]
+      },
+      {
+        "segment_index": 21,
+        "start_index": 1593,
+        "end_index": 1593,
+        "start_time_s": 53.1,
+        "end_time_s": 53.1,
+        "duration_s": 0.0,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1000000.0,
+          "mean_luma_0_1": 0.2319,
+          "mean_saturation_0_1": 0.5647,
+          "mean_rms": 0.18734,
+          "mean_motion_px": 10.583,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0
+          ]
+        },
+        "ai_described_actions_sample": []
+      },
+      {
+        "segment_index": 22,
+        "start_index": 1594,
+        "end_index": 1612,
+        "start_time_s": 53.133333,
+        "end_time_s": 53.733333,
+        "duration_s": 0.6,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1.667,
+          "mean_luma_0_1": 0.3453,
+          "mean_saturation_0_1": 0.6317,
+          "mean_rms": 0.11004,
+          "mean_motion_px": 6.554,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing on tracks",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 23,
+        "start_index": 1613,
+        "end_index": 1641,
+        "start_time_s": 53.766667,
+        "end_time_s": 54.7,
+        "duration_s": 0.9333,
+        "inbound_signals": [
+          "hard_cut",
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1.071,
+          "mean_luma_0_1": 0.2077,
+          "mean_saturation_0_1": 0.5463,
+          "mean_rms": 0.15902,
+          "mean_motion_px": 2.224,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Winking",
+          "Standing",
+          "Standing",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 24,
+        "start_index": 1642,
+        "end_index": 1793,
+        "start_time_s": 54.733333,
+        "end_time_s": 59.766667,
+        "duration_s": 5.0333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.199,
+          "mean_luma_0_1": 0.4362,
+          "mean_saturation_0_1": 0.6435,
+          "mean_rms": 0.13367,
+          "mean_motion_px": 4.616,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Running out of the cave",
+          "Running",
+          "Running",
+          "Running",
+          "Running",
+          "Running",
+          "Leaping away from explosion",
+          "Blown through the air by explosion"
+        ]
+      },
+      {
+        "segment_index": 25,
+        "start_index": 1794,
+        "end_index": 1832,
+        "start_time_s": 59.8,
+        "end_time_s": 61.066667,
+        "duration_s": 1.2667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3046,
+          "mean_saturation_0_1": 0.7042,
+          "mean_rms": 0.1153,
+          "mean_motion_px": 2.435,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing.",
+          "Standing."
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "metadata_ffprobe": "research/metadata/TRUkQ1wbV2E.ffprobe.json",
+    "canonical_timeline": "research/extracted-frames/TRUkQ1wbV2E/canonical-timeline.jsonl",
+    "frame_manifest": "research/extracted-frames/TRUkQ1wbV2E/frames.manifest.jsonl",
+    "frame_metrics": "research/frame-metrics/TRUkQ1wbV2E.metrics.jsonl",
+    "frame_interpretations": "research/frame-interpretations/TRUkQ1wbV2E.interpretations.jsonl",
+    "audio_intervals": "research/extracted-audio/TRUkQ1wbV2E.intervals.jsonl",
+    "motion_pairs": "research/motion-analysis/TRUkQ1wbV2E.pairs.jsonl",
+    "motion_shots": "research/motion-analysis/TRUkQ1wbV2E.shots.json",
+    "story_structure": "research/storytelling/TRUkQ1wbV2E.structure.json"
+  },
+  "limitations": [
+    "Luminance is display-referred, not a photometric measurement.",
+    "Camera-vs-object motion is indeterminate in flat 2-D art.",
+    "Narration/word timings are unavailable without an ASR pass.",
+    "Narrative segment labels are unassigned; boundaries are measured change points."
+  ]
+}

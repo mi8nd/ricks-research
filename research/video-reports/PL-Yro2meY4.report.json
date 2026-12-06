@@ -1,0 +1,507 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-06T17:41:13Z",
+  "video_id": "PL-Yro2meY4",
+  "rank": 5,
+  "status": "complete",
+  "missing": [],
+  "metadata": {
+    "title": "Your Brain's Secret Idea Zone",
+    "url": "https://www.youtube.com/shorts/PL-Yro2meY4",
+    "published_at": "20261011",
+    "view_count": 16726142,
+    "like_count": 437061,
+    "comment_count": 2800,
+    "duration_seconds": 39,
+    "source_resolution": "1080x1920",
+    "original_fps": 30.0,
+    "rank": 5,
+    "original_rank": 5
+  },
+  "coverage": {
+    "source_frames_expected": 1172,
+    "source_frames_extracted": 1172,
+    "canonical_positions_expected": 1173,
+    "canonical_positions_present": 1173,
+    "numeric_metric_records": 1172,
+    "ai_interpretation_records": 1172,
+    "audio_intervals_expected": 1173,
+    "audio_intervals_present": 1173,
+    "motion_pairs_expected": 1171,
+    "motion_pairs_present": 1171,
+    "story_segments": 9,
+    "contact_sheet_pages": 20
+  },
+  "visual": {
+    "evidence_class": "measured",
+    "mean_luma_0_1": 0.2537,
+    "mean_saturation_0_1": 0.5006,
+    "mean_sharpness_laplacian_variance": 4582.8697,
+    "mean_canny_edge_fraction": 0.0181,
+    "mean_warm_fraction": 0.6955,
+    "mean_cool_fraction": 0.2033,
+    "mean_dark_pixel_fraction": 0.6161,
+    "mean_outline_thickness_px": 94.809,
+    "luma_note": "display-referred, not photometric"
+  },
+  "ai_interpretation": {
+    "evidence_class": "ai_interpretation",
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "mean_confidence": 0.9958,
+    "character_count_distribution": {
+      "1": 1062,
+      "0": 101,
+      "2": 9
+    },
+    "samples": [
+      {
+        "frame_id": "PL-Yro2meY4_S000016",
+        "time_seconds": 0.533,
+        "scene_description": "An animated man with brown hair and a blue shirt sits on a stool under a hanging lightbulb, holding shiny round objects above plates on the floor, with the caption 'fall asleep' in the middle.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "PL-Yro2meY4_S000293",
+        "time_seconds": 9.767,
+        "scene_description": "Character sits on the stool, holding the spheres slightly lower as arms extend downward.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "PL-Yro2meY4_S000586",
+        "time_seconds": 19.534,
+        "scene_description": "Character holds skeptical expression with subtitle 'the worst'.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "PL-Yro2meY4_S000878",
+        "time_seconds": 29.266,
+        "scene_description": "Corkboard view highlighting the DUCK note at the bottom left.",
+        "character_count": 0,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "PL-Yro2meY4_S001171",
+        "time_seconds": 39.033,
+        "scene_description": "A cartoon man with brown hair and a blue shirt sits on a wooden stool, holding a notepad showing 'MAGNET CAR!'. His facial expression matches the previous frame with half-closed eyes and smirking mouth. Subtitle text reads 'balls.' at the bottom.",
+        "character_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "narration": {
+      "status": "unavailable",
+      "reason": "no ASR pass has produced word-level transcription for this video"
+    }
+  },
+  "audio": {
+    "evidence_class": "measured",
+    "status": "complete",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "energy": {
+      "mean_rms": 0.101414,
+      "mean_rms_dbfs": -19.878,
+      "peak_amplitude": 0.685134,
+      "peak_dbfs": -3.284,
+      "loudness_range_dbfs": 21.79
+    },
+    "silence": {
+      "silent_intervals": 19,
+      "silent_fraction": 0.0162,
+      "threshold_linear_rms": 0.01,
+      "threshold_dbfs": -40.0
+    },
+    "transients": {
+      "transient_intervals": 81,
+      "transient_rate_per_s": 2.072,
+      "adaptive_threshold": 0.079643
+    },
+    "tempo_bpm": 125.0,
+    "voice": {
+      "status": "unavailable",
+      "reason": "no ASR pass has been run for this video yet; transcription must come from a real speech-recognition model, so it is left explicitly unavailable rather than guessed"
+    }
+  },
+  "motion": {
+    "evidence_class": "measured",
+    "shots_detected": 2,
+    "hard_cuts": 1,
+    "cut_rate_per_s": 0.026,
+    "mean_flow_px": 1.5394,
+    "median_flow_px": 0.894,
+    "mean_local_residual_px": 1.5474,
+    "median_local_residual_px": 0.9093,
+    "camera_vs_scene_verdicts": {
+      "local_motion_dominant": 1154,
+      "static": 15,
+      "global_coherent": 2
+    },
+    "method_note": "flow pixels are display-space at the analysis width; camera-vs-object separation is uncertain for flat 2-D art"
+  },
+  "story": {
+    "evidence_class": "hypothesis",
+    "segmentation_basis": "measured change points only; narrative labels are unassigned",
+    "segmentation_policy": {
+      "min_segment_frames": 150,
+      "min_segment_seconds": 5.0,
+      "raw_boundaries": 195,
+      "boundaries_coalesced": 186,
+      "character_change_min_stable_frames": 10,
+      "audio_energy_shift_threshold_db": 10.0,
+      "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+    },
+    "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_index": 0,
+        "end_index": 157,
+        "start_time_s": 0.0,
+        "end_time_s": 5.233333,
+        "duration_s": 5.2333,
+        "inbound_signals": [
+          "start_of_file"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2441,
+          "mean_saturation_0_1": 0.4044,
+          "mean_rms": 0.1025,
+          "mean_motion_px": 1.797,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Sitting still",
+          "Sitting still",
+          "Sitting still",
+          "Sitting still",
+          "Sitting still",
+          "Sitting still",
+          "Sitting still",
+          "Sitting still"
+        ]
+      },
+      {
+        "segment_index": 1,
+        "start_index": 158,
+        "end_index": 332,
+        "start_time_s": 5.266667,
+        "end_time_s": 11.066667,
+        "duration_s": 5.8,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2503,
+          "mean_saturation_0_1": 0.4054,
+          "mean_rms": 0.09298,
+          "mean_motion_px": 0.777,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing",
+          "Standing",
+          "Standing stationary",
+          "Standing stationary",
+          "Static standing",
+          "Static standing",
+          "Static standing",
+          "Static standing"
+        ]
+      },
+      {
+        "segment_index": 2,
+        "start_index": 333,
+        "end_index": 504,
+        "start_time_s": 11.1,
+        "end_time_s": 16.8,
+        "duration_s": 5.7,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2094,
+          "mean_saturation_0_1": 0.5183,
+          "mean_rms": 0.10344,
+          "mean_motion_px": 0.527,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Sitting still",
+          "Sitting",
+          "Sitting",
+          "Sitting",
+          "Head is translucent showing brain",
+          "Head is translucent showing brain",
+          "Emitting yellow beam from brain through torso",
+          "Sitting, beam connected to sphere"
+        ]
+      },
+      {
+        "segment_index": 3,
+        "start_index": 505,
+        "end_index": 674,
+        "start_time_s": 16.833333,
+        "end_time_s": 22.466667,
+        "duration_s": 5.6333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2421,
+          "mean_saturation_0_1": 0.5275,
+          "mean_rms": 0.10998,
+          "mean_motion_px": 1.516,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting"
+        ]
+      },
+      {
+        "segment_index": 4,
+        "start_index": 675,
+        "end_index": 839,
+        "start_time_s": 22.5,
+        "end_time_s": 27.966667,
+        "duration_s": 5.4667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2637,
+          "mean_saturation_0_1": 0.5971,
+          "mean_rms": 0.08723,
+          "mean_motion_px": 2.348,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding handles",
+          "Holding handles",
+          "Holding handles",
+          "Holding handles",
+          "Holding handles",
+          "Holding handles",
+          "Holding handles",
+          "Holding handles"
+        ]
+      },
+      {
+        "segment_index": 5,
+        "start_index": 840,
+        "end_index": 859,
+        "start_time_s": 28.0,
+        "end_time_s": 28.633333,
+        "duration_s": 0.6333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4638,
+          "mean_saturation_0_1": 0.3564,
+          "mean_rms": 0.07856,
+          "mean_motion_px": 3.834,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Staring forward.",
+          "Staring forward.",
+          "Staring forward.",
+          "Staring forward.",
+          "Staring forward.",
+          "Staring forward.",
+          "Staring forward.",
+          "Staring forward."
+        ]
+      },
+      {
+        "segment_index": 6,
+        "start_index": 860,
+        "end_index": 1009,
+        "start_time_s": 28.666667,
+        "end_time_s": 33.633333,
+        "duration_s": 4.9667,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 0.201,
+          "mean_luma_0_1": 0.3372,
+          "mean_saturation_0_1": 0.6061,
+          "mean_rms": 0.10752,
+          "mean_motion_px": 2.529,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Driving",
+          "Driving",
+          "Driving",
+          "Driving",
+          "Driving",
+          "Driving",
+          "Driving",
+          "Driving"
+        ]
+      },
+      {
+        "segment_index": 7,
+        "start_index": 1010,
+        "end_index": 1163,
+        "start_time_s": 33.666667,
+        "end_time_s": 38.766667,
+        "duration_s": 5.1,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2121,
+          "mean_saturation_0_1": 0.4771,
+          "mean_rms": 0.11539,
+          "mean_motion_px": 1.189,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting, sensing levitation",
+          "sitting",
+          "sitting",
+          "looking down at the orbs"
+        ]
+      },
+      {
+        "segment_index": 8,
+        "start_index": 1164,
+        "end_index": 1172,
+        "start_time_s": 38.8,
+        "end_time_s": 39.066667,
+        "duration_s": 0.2667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2143,
+          "mean_saturation_0_1": 0.3851,
+          "mean_rms": 0.01583,
+          "mean_motion_px": 0.367,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding notepad",
+          "Holding notepad",
+          "Holding notepad",
+          "Holding notepad",
+          "Showing a drawing on a notepad while sitting on a stool",
+          "Showing a drawing on a notepad while sitting on a stool",
+          "Holding notepad, minor facial expression change",
+          "Holding notepad"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "metadata_ffprobe": "research/metadata/PL-Yro2meY4.ffprobe.json",
+    "canonical_timeline": "research/extracted-frames/PL-Yro2meY4/canonical-timeline.jsonl",
+    "frame_manifest": "research/extracted-frames/PL-Yro2meY4/frames.manifest.jsonl",
+    "frame_metrics": "research/frame-metrics/PL-Yro2meY4.metrics.jsonl",
+    "frame_interpretations": "research/frame-interpretations/PL-Yro2meY4.interpretations.jsonl",
+    "audio_intervals": "research/extracted-audio/PL-Yro2meY4.intervals.jsonl",
+    "motion_pairs": "research/motion-analysis/PL-Yro2meY4.pairs.jsonl",
+    "motion_shots": "research/motion-analysis/PL-Yro2meY4.shots.json",
+    "story_structure": "research/storytelling/PL-Yro2meY4.structure.json"
+  },
+  "limitations": [
+    "Luminance is display-referred, not a photometric measurement.",
+    "Camera-vs-object motion is indeterminate in flat 2-D art.",
+    "Narration/word timings are unavailable without an ASR pass.",
+    "Narrative segment labels are unassigned; boundaries are measured change points."
+  ]
+}

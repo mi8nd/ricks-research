@@ -1,0 +1,917 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-06T17:41:18Z",
+  "video_id": "LUGcyIwlcto",
+  "rank": 7,
+  "status": "complete",
+  "missing": [],
+  "metadata": {
+    "title": "He Was A Genius #shorts #movie",
+    "url": "https://www.youtube.com/shorts/LUGcyIwlcto",
+    "published_at": "20260128",
+    "view_count": 15874958,
+    "like_count": 565877,
+    "comment_count": 726,
+    "duration_seconds": 100,
+    "source_resolution": "2160x3840",
+    "original_fps": 60.0,
+    "rank": 7,
+    "original_rank": 7
+  },
+  "coverage": {
+    "source_frames_expected": 6024,
+    "source_frames_extracted": 6024,
+    "canonical_positions_expected": 3013,
+    "canonical_positions_present": 3013,
+    "numeric_metric_records": 6024,
+    "ai_interpretation_records": 6024,
+    "audio_intervals_expected": 3014,
+    "audio_intervals_present": 3014,
+    "motion_pairs_expected": 6023,
+    "motion_pairs_present": 6023,
+    "story_segments": 19,
+    "contact_sheet_pages": 51
+  },
+  "visual": {
+    "evidence_class": "measured",
+    "mean_luma_0_1": 0.3867,
+    "mean_saturation_0_1": 0.3145,
+    "mean_sharpness_laplacian_variance": 492.4529,
+    "mean_canny_edge_fraction": 0.0072,
+    "mean_warm_fraction": 0.5562,
+    "mean_cool_fraction": 0.3601,
+    "mean_dark_pixel_fraction": 0.3104,
+    "mean_outline_thickness_px": 85.5868,
+    "luma_note": "display-referred, not photometric"
+  },
+  "ai_interpretation": {
+    "evidence_class": "ai_interpretation",
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "mean_confidence": 0.9581,
+    "character_count_distribution": {
+      "1": 2060,
+      "3": 1054,
+      "0": 1026,
+      "2": 849,
+      "4": 634,
+      "5": 183,
+      "7": 117,
+      "6": 101
+    },
+    "samples": [
+      {
+        "frame_id": "LUGcyIwlcto_S000032",
+        "time_seconds": 0.533333,
+        "scene_description": "A waiter in a white shirt and black vest places a plate with food in front of a man seated at a restaurant table. Other patrons are visible in the background.",
+        "character_count": 4,
+        "confidence": 0.95
+      },
+      {
+        "frame_id": "LUGcyIwlcto_S001474",
+        "time_seconds": 24.566667,
+        "scene_description": "Same restaurant scene, seated man continues speaking.",
+        "character_count": 3,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "LUGcyIwlcto_S002980",
+        "time_seconds": 49.666667,
+        "scene_description": "A golden-brown baked pastry cut in half on a white plate, continuing the static shot. Subtitle 'But once'.",
+        "character_count": 0,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "LUGcyIwlcto_S004517",
+        "time_seconds": 75.283333,
+        "scene_description": "Hand holding toothpick pressing down on the dough sheet on the metallic tray.",
+        "character_count": 1,
+        "confidence": 0.95
+      },
+      {
+        "frame_id": "LUGcyIwlcto_S006023",
+        "time_seconds": 100.383333,
+        "scene_description": "A man in a grey suit and a man in a black suit stand in front of a row of chefs in white uniforms inside a commercial kitchen.",
+        "character_count": 7,
+        "confidence": 0.95
+      }
+    ],
+    "narration": {
+      "status": "unavailable",
+      "reason": "no ASR pass has produced word-level transcription for this video"
+    }
+  },
+  "audio": {
+    "evidence_class": "measured",
+    "status": "complete",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "energy": {
+      "mean_rms": 0.082784,
+      "mean_rms_dbfs": -21.641,
+      "peak_amplitude": 0.558174,
+      "peak_dbfs": -5.065,
+      "loudness_range_dbfs": 15.952
+    },
+    "silence": {
+      "silent_intervals": 37,
+      "silent_fraction": 0.0123,
+      "threshold_linear_rms": 0.01,
+      "threshold_dbfs": -40.0
+    },
+    "transients": {
+      "transient_intervals": 198,
+      "transient_rate_per_s": 1.971,
+      "adaptive_threshold": 0.046577
+    },
+    "tempo_bpm": 119.68,
+    "voice": {
+      "status": "unavailable",
+      "reason": "no ASR pass has been run for this video yet; transcription must come from a real speech-recognition model, so it is left explicitly unavailable rather than guessed"
+    }
+  },
+  "motion": {
+    "evidence_class": "measured",
+    "shots_detected": 2,
+    "hard_cuts": 1,
+    "cut_rate_per_s": 0.01,
+    "mean_flow_px": 0.4609,
+    "median_flow_px": 0.024,
+    "mean_local_residual_px": 0.4761,
+    "median_local_residual_px": 0.026,
+    "camera_vs_scene_verdicts": {
+      "local_motion_dominant": 2183,
+      "static": 3838,
+      "global_coherent": 2
+    },
+    "method_note": "flow pixels are display-space at the analysis width; camera-vs-object separation is uncertain for flat 2-D art"
+  },
+  "story": {
+    "evidence_class": "hypothesis",
+    "segmentation_basis": "measured change points only; narrative labels are unassigned",
+    "segmentation_policy": {
+      "min_segment_frames": 150,
+      "min_segment_seconds": 5.0,
+      "raw_boundaries": 301,
+      "boundaries_coalesced": 282,
+      "character_change_min_stable_frames": 10,
+      "audio_energy_shift_threshold_db": 10.0,
+      "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+    },
+    "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_index": 0,
+        "end_index": 159,
+        "start_time_s": 0.0,
+        "end_time_s": 5.3,
+        "duration_s": 5.3,
+        "inbound_signals": [
+          "start_of_file"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4335,
+          "mean_saturation_0_1": 0.3299,
+          "mean_rms": 0.08452,
+          "mean_motion_px": 0.164,
+          "character_count_mode": 4,
+          "character_count_distinct": [
+            0,
+            3,
+            4,
+            6
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Serving food",
+          "Sitting quietly at table",
+          "Eating or sitting",
+          "Dining",
+          "Serving food",
+          "Sitting quietly at table",
+          "Sitting",
+          "Dining"
+        ]
+      },
+      {
+        "segment_index": 1,
+        "start_index": 160,
+        "end_index": 317,
+        "start_time_s": 5.333333,
+        "end_time_s": 10.566667,
+        "duration_s": 5.2333,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3824,
+          "mean_saturation_0_1": 0.3863,
+          "mean_rms": 0.08157,
+          "mean_motion_px": 0.275,
+          "character_count_mode": 4,
+          "character_count_distinct": [
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding a menu folder.",
+          "Seated, talking or gesturing.",
+          "Seated dining.",
+          "Interacting at table.",
+          "Seated.",
+          "Seated.",
+          "Seated dining.",
+          "Holding menu."
+        ]
+      },
+      {
+        "segment_index": 2,
+        "start_index": 318,
+        "end_index": 484,
+        "start_time_s": 10.6,
+        "end_time_s": 16.133333,
+        "duration_s": 5.5333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4257,
+          "mean_saturation_0_1": 0.3815,
+          "mean_rms": 0.07597,
+          "mean_motion_px": 0.255,
+          "character_count_mode": 3,
+          "character_count_distinct": [
+            0,
+            1,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding plate",
+          "Sitting",
+          "Sitting",
+          "Holding plate",
+          "Sitting",
+          "Sitting",
+          "Holding plate",
+          "Sitting"
+        ]
+      },
+      {
+        "segment_index": 3,
+        "start_index": 485,
+        "end_index": 643,
+        "start_time_s": 16.166667,
+        "end_time_s": 21.433333,
+        "duration_s": 5.2667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3344,
+          "mean_saturation_0_1": 0.3669,
+          "mean_rms": 0.07384,
+          "mean_motion_px": 0.183,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Looking left",
+          "Looking left",
+          "Looking left",
+          "Looking left",
+          "Looking left",
+          "Looking left",
+          "Looking left",
+          "Looking left"
+        ]
+      },
+      {
+        "segment_index": 4,
+        "start_index": 644,
+        "end_index": 796,
+        "start_time_s": 21.466667,
+        "end_time_s": 26.533333,
+        "duration_s": 5.0667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3582,
+          "mean_saturation_0_1": 0.3129,
+          "mean_rms": 0.07302,
+          "mean_motion_px": 0.303,
+          "character_count_mode": 3,
+          "character_count_distinct": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding position.",
+          "Holding position.",
+          "Holding position.",
+          "Holding position.",
+          "Blinking.",
+          "Blinking / eyes closed.",
+          "Holding position with eyes closed.",
+          "Holding position with eyes closed."
+        ]
+      },
+      {
+        "segment_index": 5,
+        "start_index": 797,
+        "end_index": 946,
+        "start_time_s": 26.566667,
+        "end_time_s": 31.533333,
+        "duration_s": 4.9667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB",
+          "silence_onset"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3764,
+          "mean_saturation_0_1": 0.2957,
+          "mean_rms": 0.08859,
+          "mean_motion_px": 0.535,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Seated",
+          "Serving plate",
+          "Seated",
+          "Seated",
+          "Serving plate",
+          "Seated",
+          "Seated",
+          "Serving plate"
+        ]
+      },
+      {
+        "segment_index": 6,
+        "start_index": 947,
+        "end_index": 1103,
+        "start_time_s": 31.566667,
+        "end_time_s": 36.766667,
+        "duration_s": 5.2,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3707,
+          "mean_saturation_0_1": 0.3468,
+          "mean_rms": 0.089,
+          "mean_motion_px": 0.268,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Speaking",
+          "Speaking",
+          "Speaking",
+          "Speaking",
+          "Speaking",
+          "Speaking",
+          "Speaking",
+          "Speaking"
+        ]
+      },
+      {
+        "segment_index": 7,
+        "start_index": 1104,
+        "end_index": 1263,
+        "start_time_s": 36.8,
+        "end_time_s": 42.1,
+        "duration_s": 5.3,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3753,
+          "mean_saturation_0_1": 0.2781,
+          "mean_rms": 0.07771,
+          "mean_motion_px": 0.434,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "serving a plate",
+          "receiving food",
+          "dining",
+          "dining",
+          "placing plate",
+          "watching food being served",
+          "dining",
+          "dining"
+        ]
+      },
+      {
+        "segment_index": 8,
+        "start_index": 1264,
+        "end_index": 1439,
+        "start_time_s": 42.133333,
+        "end_time_s": 47.966667,
+        "duration_s": 5.8333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB",
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4549,
+          "mean_saturation_0_1": 0.2051,
+          "mean_rms": 0.08897,
+          "mean_motion_px": 0.84,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding a plate with food",
+          "Working in the kitchen",
+          "Holding a plate with food",
+          "Working in the kitchen",
+          "Holding a plate with food",
+          "Working in the kitchen",
+          "Holding a plate with food",
+          "Working in the kitchen"
+        ]
+      },
+      {
+        "segment_index": 9,
+        "start_index": 1440,
+        "end_index": 1611,
+        "start_time_s": 48.0,
+        "end_time_s": 53.7,
+        "duration_s": 5.7,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4392,
+          "mean_saturation_0_1": 0.344,
+          "mean_rms": 0.08929,
+          "mean_motion_px": 0.623,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            5
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Sitting at a restaurant table.",
+          "Serving food.",
+          "Eating or looking at food.",
+          "Sitting in restaurant.",
+          "Sitting in restaurant.",
+          "Receiving food.",
+          "Waiting.",
+          "Waiting."
+        ]
+      },
+      {
+        "segment_index": 10,
+        "start_index": 1612,
+        "end_index": 1783,
+        "start_time_s": 53.733333,
+        "end_time_s": 59.433333,
+        "duration_s": 5.7,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3536,
+          "mean_saturation_0_1": 0.3549,
+          "mean_rms": 0.08412,
+          "mean_motion_px": 0.262,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            4,
+            5
+          ]
+        },
+        "ai_described_actions_sample": [
+          "speaking",
+          "standing",
+          "standing",
+          "seated",
+          "seated",
+          "speaking",
+          "standing",
+          "standing"
+        ]
+      },
+      {
+        "segment_index": 11,
+        "start_index": 1784,
+        "end_index": 1963,
+        "start_time_s": 59.466667,
+        "end_time_s": 65.433333,
+        "duration_s": 5.9667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3566,
+          "mean_saturation_0_1": 0.3258,
+          "mean_rms": 0.08458,
+          "mean_motion_px": 0.193,
+          "character_count_mode": 3,
+          "character_count_distinct": [
+            1,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking.",
+          "Speaking."
+        ]
+      },
+      {
+        "segment_index": 12,
+        "start_index": 1964,
+        "end_index": 2113,
+        "start_time_s": 65.466667,
+        "end_time_s": 70.433333,
+        "duration_s": 4.9667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3547,
+          "mean_saturation_0_1": 0.2881,
+          "mean_rms": 0.07782,
+          "mean_motion_px": 0.532,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Blinking",
+          "Blinking",
+          "Blinking",
+          "Blinking",
+          "Speaking/talking with closed eyes",
+          "Speaking",
+          "Speaking",
+          "Opening eyes and gesturing"
+        ]
+      },
+      {
+        "segment_index": 13,
+        "start_index": 2114,
+        "end_index": 2287,
+        "start_time_s": 70.466667,
+        "end_time_s": 76.233333,
+        "duration_s": 5.7667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3401,
+          "mean_saturation_0_1": 0.2693,
+          "mean_rms": 0.08812,
+          "mean_motion_px": 0.539,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "standing",
+          "standing",
+          "standing",
+          "standing",
+          "standing",
+          "standing",
+          "standing",
+          "standing"
+        ]
+      },
+      {
+        "segment_index": 14,
+        "start_index": 2288,
+        "end_index": 2463,
+        "start_time_s": 76.266667,
+        "end_time_s": 82.1,
+        "duration_s": 5.8333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.365,
+          "mean_saturation_0_1": 0.3613,
+          "mean_rms": 0.08263,
+          "mean_motion_px": 0.48,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "poking pastry",
+          "brushing",
+          "brushing",
+          "brushing",
+          "brushing",
+          "brushing",
+          "brushing",
+          "brushing"
+        ]
+      },
+      {
+        "segment_index": 15,
+        "start_index": 2464,
+        "end_index": 2639,
+        "start_time_s": 82.133333,
+        "end_time_s": 87.966667,
+        "duration_s": 5.8333,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4603,
+          "mean_saturation_0_1": 0.2834,
+          "mean_rms": 0.08102,
+          "mean_motion_px": 1.18,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "pulling cheese or wrapper off food",
+          "pulling cheese or wrapper off food",
+          "pulling cheese or wrapper off food",
+          "preparing food",
+          "preparing food",
+          "preparing food",
+          "holding tongs",
+          "holding tongs"
+        ]
+      },
+      {
+        "segment_index": 16,
+        "start_index": 2640,
+        "end_index": 2809,
+        "start_time_s": 88.0,
+        "end_time_s": 93.633333,
+        "duration_s": 5.6333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB",
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4654,
+          "mean_saturation_0_1": 0.2458,
+          "mean_rms": 0.08572,
+          "mean_motion_px": 0.62,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Preparing food or plating, holding utensils.",
+          "Observing the main chef.",
+          "Watching.",
+          "Watching.",
+          "Assisting or observing.",
+          "Preparing food or plating, holding utensils.",
+          "Observing the main chef.",
+          "Watching."
+        ]
+      },
+      {
+        "segment_index": 17,
+        "start_index": 2810,
+        "end_index": 3007,
+        "start_time_s": 93.666667,
+        "end_time_s": 100.233333,
+        "duration_s": 6.5667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3138,
+          "mean_saturation_0_1": 0.2985,
+          "mean_rms": 0.08435,
+          "mean_motion_px": 0.276,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding fork.",
+          "Observing.",
+          "Holding fork.",
+          "Observing.",
+          "Holding fork.",
+          "Observing.",
+          "Holding fork.",
+          "Observing."
+        ]
+      },
+      {
+        "segment_index": 18,
+        "start_index": 3008,
+        "end_index": 3012,
+        "start_time_s": 100.266667,
+        "end_time_s": 100.4,
+        "duration_s": 0.1333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3932,
+          "mean_saturation_0_1": 0.1936,
+          "mean_rms": 0.00226,
+          "mean_motion_px": 0.008,
+          "character_count_mode": 7,
+          "character_count_distinct": [
+            7
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Listening",
+          "Speaking and pointing",
+          "Standing in formation",
+          "Pointing and speaking",
+          "Adjusting jacket/tie",
+          "Standing at attention",
+          "Watching",
+          "Watching"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "metadata_ffprobe": "research/metadata/LUGcyIwlcto.ffprobe.json",
+    "canonical_timeline": "research/extracted-frames/LUGcyIwlcto/canonical-timeline.jsonl",
+    "frame_manifest": "research/extracted-frames/LUGcyIwlcto/frames.manifest.jsonl",
+    "frame_metrics": "research/frame-metrics/LUGcyIwlcto.metrics.jsonl",
+    "frame_interpretations": "research/frame-interpretations/LUGcyIwlcto.interpretations.jsonl",
+    "audio_intervals": "research/extracted-audio/LUGcyIwlcto.intervals.jsonl",
+    "motion_pairs": "research/motion-analysis/LUGcyIwlcto.pairs.jsonl",
+    "motion_shots": "research/motion-analysis/LUGcyIwlcto.shots.json",
+    "story_structure": "research/storytelling/LUGcyIwlcto.structure.json"
+  },
+  "limitations": [
+    "Luminance is display-referred, not a photometric measurement.",
+    "Camera-vs-object motion is indeterminate in flat 2-D art.",
+    "Narration/word timings are unavailable without an ASR pass.",
+    "Narrative segment labels are unassigned; boundaries are measured change points."
+  ]
+}

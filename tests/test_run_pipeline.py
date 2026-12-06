@@ -109,6 +109,24 @@ class RunPipelineTests(unittest.TestCase):
         metrics.write_text('{"a":1}\n{"a":2}\n', encoding="utf-8")
         self.assertEqual(run_pipeline.stage_units("metrics", "VID"), 2)
 
+    def test_global_stages_are_in_stage_order(self) -> None:
+        # run_global computes STAGE_ORDER.index(stage); a missing global stage
+        # crashed the cross stage with ValueError before any work ran.
+        for stage in ("cross", "master", "reports", "validate"):
+            self.assertIn(stage, run_pipeline.STAGE_ORDER)
+        self.assertEqual(run_pipeline.STAGE_ORDER[-4:], ["cross", "master", "reports", "validate"])
+
+    def test_all_runs_only_per_video_stages(self) -> None:
+        # --stage all must not try to run cross/master/validate once per video.
+        self.assertEqual(list(run_pipeline.PER_VIDEO_STAGES), [
+            "inspect", "frames", "audio_extract", "sheets",
+            "metrics", "interpret", "audio_analyze", "motion", "story",
+        ])
+        for stage in ("cross", "master", "validate"):
+            self.assertNotIn(stage, run_pipeline.PER_VIDEO_STAGES)
+        for stage in run_pipeline.GLOBAL_STAGES:
+            self.assertIn(stage, run_pipeline.STAGE_TIMEOUTS)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -24,11 +24,16 @@ the code is wrong.
 | 4 Media inspection + frame/audio extraction | **complete** (20/20; 38,912 source frames) |
 | 5 Contact sheets | **complete** (35,920 canonical positions) |
 | 6 Computer-vision metrics | **complete** (38,912 frames) |
-| 7 AI frame interpretation | **running on GitHub Actions** (cardless) — 9,460/38,912 (24.3%) at handover 2026-12-04T09:40Z; local runner stopped |
+| 7 AI frame interpretation | **complete** (38,912/38,912 frames, all 20 videos) |
 | 8 Audio analysis | **complete** (20/20) |
 | 9 Motion analysis | **complete** (20/20) |
-| 10–13 Story / cross / master / validate | pending AI completion |
-| 14 Report and delivery | pending |
+| 10 Storytelling segmentation | **complete** (20/20; labels unassigned by design) |
+| 11 Cross-video analysis | **complete** (20 videos, 11 correlations, 16 patterns, 16 rules) |
+| 12 Master JSON + reports | **complete** (24.1 MB, 62,491 artifacts) |
+| 13 Validation | **pass** (447 checks) |
+| 14 Report and delivery | **ready for Final Approval Gate** |
+
+`DEMO_AUTHORIZED=false` · `ANIMATION_PRODUCTION_UNLOCKED=false` · `RESEARCH_COMPLETE=true`
 
 `DEMO_AUTHORIZED=false` · `ANIMATION_PRODUCTION_UNLOCKED=false` · `RESEARCH_COMPLETE=false`
 
@@ -93,9 +98,10 @@ $py = ".\.venv\Scripts\python.exe"
 # Stage 10 - storytelling segmentation
 & $py tools\storytelling-analysis\segment_story.py --video <VIDEO_ID>
 
-# Stages 11-13
+# Stages 11-13 (+ per-video reports)
 & $py tools\json-builder\cross_video.py
 & $py tools\json-builder\build_master.py
+& $py tools\json-builder\build_video_reports.py
 & $py tools\quality-control\validate.py
 ```
 
@@ -108,7 +114,7 @@ powershell -ExecutionPolicy Bypass -File .\run_all.ps1
 ```
 
 It runs inspect → frames → audio_extract → sheets → metrics → interpret →
-audio_analyze → motion → story → cross → master → validate, one video at a time,
+audio_analyze → motion → story → cross → master → reports → validate, one video at a time,
 and stops on the first real error. Every stage is resumable, so re-running the same
 command continues where it stopped. Full transcript: `logs\run_all.log`.
 

@@ -1,0 +1,552 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-06T17:41:43Z",
+  "video_id": "WbRdDyaPuAU",
+  "rank": 20,
+  "status": "complete",
+  "missing": [],
+  "metadata": {
+    "title": "What If Humans Invented Teleportation?",
+    "url": "https://www.youtube.com/shorts/WbRdDyaPuAU",
+    "published_at": "20261007",
+    "view_count": 7343662,
+    "like_count": 201484,
+    "comment_count": 2400,
+    "duration_seconds": 54,
+    "source_resolution": "1080x1920",
+    "original_fps": 30.0,
+    "rank": 20,
+    "original_rank": 21
+  },
+  "coverage": {
+    "source_frames_expected": 1623,
+    "source_frames_extracted": 1623,
+    "canonical_positions_expected": 1624,
+    "canonical_positions_present": 1624,
+    "numeric_metric_records": 1623,
+    "ai_interpretation_records": 1623,
+    "audio_intervals_expected": 1624,
+    "audio_intervals_present": 1624,
+    "motion_pairs_expected": 1622,
+    "motion_pairs_present": 1622,
+    "story_segments": 10,
+    "contact_sheet_pages": 28
+  },
+  "visual": {
+    "evidence_class": "measured",
+    "mean_luma_0_1": 0.4592,
+    "mean_saturation_0_1": 0.3606,
+    "mean_sharpness_laplacian_variance": 6582.9645,
+    "mean_canny_edge_fraction": 0.0198,
+    "mean_warm_fraction": 0.3406,
+    "mean_cool_fraction": 0.5442,
+    "mean_dark_pixel_fraction": 0.2744,
+    "mean_outline_thickness_px": 36.8678,
+    "luma_note": "display-referred, not photometric"
+  },
+  "ai_interpretation": {
+    "evidence_class": "ai_interpretation",
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "mean_confidence": 0.9879,
+    "character_count_distribution": {
+      "1": 839,
+      "2": 416,
+      "0": 276,
+      "3": 36,
+      "5": 35,
+      "7": 17,
+      "4": 4
+    },
+    "samples": [
+      {
+        "frame_id": "WbRdDyaPuAU_S000000",
+        "time_seconds": 0.0,
+        "scene_description": "A cartoon man in a green shirt and blue cap enters a futuristic transparent booth labeled 'NEW YORK' on a city sidewalk next to a street.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "WbRdDyaPuAU_S000406",
+        "time_seconds": 13.533,
+        "scene_description": "Airport scene with character holding sign, text changes to 'And'.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "WbRdDyaPuAU_S000843",
+        "time_seconds": 28.1,
+        "scene_description": "Split screen view with 'two of' text overlay.",
+        "character_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "WbRdDyaPuAU_S001216",
+        "time_seconds": 40.533,
+        "scene_description": "An animated blue blueprint diagram showing a teleport device mechanism with binary numbers and text overlays 'and', 'DATA ONLY', 'SCANNER', 'PRINTER', and a red 'X'.",
+        "character_count": 0,
+        "confidence": 0.95
+      },
+      {
+        "frame_id": "WbRdDyaPuAU_S001599",
+        "time_seconds": 53.3,
+        "scene_description": "Character standing next to portal kiosk, text overlay 'still'",
+        "character_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "narration": {
+      "status": "unavailable",
+      "reason": "no ASR pass has produced word-level transcription for this video"
+    }
+  },
+  "audio": {
+    "evidence_class": "measured",
+    "status": "complete",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "energy": {
+      "mean_rms": 0.136762,
+      "mean_rms_dbfs": -17.281,
+      "peak_amplitude": 0.743303,
+      "peak_dbfs": -2.577,
+      "loudness_range_dbfs": 16.234
+    },
+    "silence": {
+      "silent_intervals": 6,
+      "silent_fraction": 0.0037,
+      "threshold_linear_rms": 0.01,
+      "threshold_dbfs": -40.0
+    },
+    "transients": {
+      "transient_intervals": 96,
+      "transient_rate_per_s": 1.774,
+      "adaptive_threshold": 0.089718
+    },
+    "tempo_bpm": 125.0,
+    "voice": {
+      "status": "unavailable",
+      "reason": "no ASR pass has been run for this video yet; transcription must come from a real speech-recognition model, so it is left explicitly unavailable rather than guessed"
+    }
+  },
+  "motion": {
+    "evidence_class": "measured",
+    "shots_detected": 1,
+    "hard_cuts": 0,
+    "cut_rate_per_s": 0.0,
+    "mean_flow_px": 1.3832,
+    "median_flow_px": 0.754,
+    "mean_local_residual_px": 1.4275,
+    "median_local_residual_px": 0.7925,
+    "camera_vs_scene_verdicts": {
+      "local_motion_dominant": 1513,
+      "static": 109
+    },
+    "method_note": "flow pixels are display-space at the analysis width; camera-vs-object separation is uncertain for flat 2-D art"
+  },
+  "story": {
+    "evidence_class": "hypothesis",
+    "segmentation_basis": "measured change points only; narrative labels are unassigned",
+    "segmentation_policy": {
+      "min_segment_frames": 150,
+      "min_segment_seconds": 5.0,
+      "raw_boundaries": 107,
+      "boundaries_coalesced": 97,
+      "character_change_min_stable_frames": 10,
+      "audio_energy_shift_threshold_db": 10.0,
+      "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+    },
+    "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_index": 0,
+        "end_index": 159,
+        "start_time_s": 0.0,
+        "end_time_s": 5.3,
+        "duration_s": 5.3,
+        "inbound_signals": [
+          "start_of_file"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4855,
+          "mean_saturation_0_1": 0.3236,
+          "mean_rms": 0.13284,
+          "mean_motion_px": 1.282,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        "ai_described_actions_sample": [
+          "entering the teleportation booth",
+          "stepping into the booth",
+          "stepping into the booth",
+          "entering booth",
+          "entering booth",
+          "entering booth",
+          "walking inside booth",
+          "walking inside booth"
+        ]
+      },
+      {
+        "segment_index": 1,
+        "start_index": 160,
+        "end_index": 338,
+        "start_time_s": 5.333333,
+        "end_time_s": 11.266667,
+        "duration_s": 5.9333,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4991,
+          "mean_saturation_0_1": 0.3305,
+          "mean_rms": 0.13986,
+          "mean_motion_px": 2.201,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Stepping inside the pod",
+          "Walking past",
+          "Stepping",
+          "Walking",
+          "Stepping inside pod",
+          "Walking",
+          "Stepping",
+          "Walking"
+        ]
+      },
+      {
+        "segment_index": 2,
+        "start_index": 339,
+        "end_index": 537,
+        "start_time_s": 11.3,
+        "end_time_s": 17.9,
+        "duration_s": 6.6,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5498,
+          "mean_saturation_0_1": 0.2787,
+          "mean_rms": 0.14496,
+          "mean_motion_px": 0.716,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking"
+        ]
+      },
+      {
+        "segment_index": 3,
+        "start_index": 538,
+        "end_index": 717,
+        "start_time_s": 17.933333,
+        "end_time_s": 23.9,
+        "duration_s": 5.9667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4571,
+          "mean_saturation_0_1": 0.3303,
+          "mean_rms": 0.13842,
+          "mean_motion_px": 1.221,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Eating",
+          "Presenting",
+          "Sitting",
+          "Eating",
+          "Presenting",
+          "Sitting",
+          "Sitting at the counter holding chopsticks",
+          "Sitting at the counter"
+        ]
+      },
+      {
+        "segment_index": 4,
+        "start_index": 718,
+        "end_index": 880,
+        "start_time_s": 23.933333,
+        "end_time_s": 29.333333,
+        "duration_s": 5.4,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5346,
+          "mean_saturation_0_1": 0.2633,
+          "mean_rms": 0.12542,
+          "mean_motion_px": 0.236,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Walking",
+          "Waiting",
+          "Walking",
+          "Waiting",
+          "Walking",
+          "Waiting",
+          "Walking",
+          "Waiting"
+        ]
+      },
+      {
+        "segment_index": 5,
+        "start_index": 881,
+        "end_index": 1065,
+        "start_time_s": 29.366667,
+        "end_time_s": 35.5,
+        "duration_s": 6.1333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4309,
+          "mean_saturation_0_1": 0.3171,
+          "mean_rms": 0.13351,
+          "mean_motion_px": 0.778,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 6,
+        "start_index": 1066,
+        "end_index": 1238,
+        "start_time_s": 35.533333,
+        "end_time_s": 41.266667,
+        "duration_s": 5.7333,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3699,
+          "mean_saturation_0_1": 0.5809,
+          "mean_rms": 0.15216,
+          "mean_motion_px": 3.555,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing in teleporter",
+          "Standing",
+          "Standing",
+          "Standing in the scanning chamber",
+          "Standing in the scanning chamber",
+          "Standing in the scanning chamber",
+          "Standing in the scanning chamber",
+          "Standing inside scanner pod"
+        ]
+      },
+      {
+        "segment_index": 7,
+        "start_index": 1239,
+        "end_index": 1407,
+        "start_time_s": 41.3,
+        "end_time_s": 46.9,
+        "duration_s": 5.6,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3161,
+          "mean_saturation_0_1": 0.5386,
+          "mean_rms": 0.1295,
+          "mean_motion_px": 1.226,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing in printing chamber",
+          "Standing in printing chamber",
+          "Standing in printing chamber",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 8,
+        "start_index": 1408,
+        "end_index": 1622,
+        "start_time_s": 46.933333,
+        "end_time_s": 54.066667,
+        "duration_s": 7.1333,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4765,
+          "mean_saturation_0_1": 0.3086,
+          "mean_rms": 0.13343,
+          "mean_motion_px": 1.423,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Floating upward from the grave",
+          "Floating upward from the grave",
+          "Ascending",
+          "Ascending",
+          "Ascending",
+          "Ascending",
+          "Ascending",
+          "Ascending"
+        ]
+      },
+      {
+        "segment_index": 9,
+        "start_index": 1623,
+        "end_index": 1623,
+        "start_time_s": 54.1,
+        "end_time_s": 54.1,
+        "duration_s": 0.0,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB",
+          "silence_onset"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.7854,
+          "mean_saturation_0_1": 0.1861,
+          "mean_rms": 0.00956,
+          "mean_motion_px": 0.241,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "metadata_ffprobe": "research/metadata/WbRdDyaPuAU.ffprobe.json",
+    "canonical_timeline": "research/extracted-frames/WbRdDyaPuAU/canonical-timeline.jsonl",
+    "frame_manifest": "research/extracted-frames/WbRdDyaPuAU/frames.manifest.jsonl",
+    "frame_metrics": "research/frame-metrics/WbRdDyaPuAU.metrics.jsonl",
+    "frame_interpretations": "research/frame-interpretations/WbRdDyaPuAU.interpretations.jsonl",
+    "audio_intervals": "research/extracted-audio/WbRdDyaPuAU.intervals.jsonl",
+    "motion_pairs": "research/motion-analysis/WbRdDyaPuAU.pairs.jsonl",
+    "motion_shots": "research/motion-analysis/WbRdDyaPuAU.shots.json",
+    "story_structure": "research/storytelling/WbRdDyaPuAU.structure.json"
+  },
+  "limitations": [
+    "Luminance is display-referred, not a photometric measurement.",
+    "Camera-vs-object motion is indeterminate in flat 2-D art.",
+    "Narration/word timings are unavailable without an ASR pass.",
+    "Narrative segment labels are unassigned; boundaries are measured change points."
+  ]
+}

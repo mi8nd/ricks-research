@@ -1,93 +1,117 @@
 {
   "report_version": "1.0.0",
-  "generated_at_utc": "2026-12-02T20:13:23Z",
-  "overall_status": "incomplete",
+  "generated_at_utc": "2026-12-06T17:44:31Z",
+  "overall_status": "pass",
   "status_derivation": {
-    "hard_failures": 23,
+    "hard_failures": 0,
     "warnings": 0,
-    "complete_coverage": false,
+    "complete_coverage": true,
     "rule": "pass requires zero failures and complete frame/audio coverage; an unfinished run is 'incomplete', never 'pass'"
   },
   "coverage": {
-    "expected_frames": 1173,
-    "source_frames": 1172,
-    "extracted_frames": 1172,
-    "analyzed_frames": 1172,
-    "interpreted_frames": 464,
-    "audio_intervals_expected": 1173,
-    "audio_intervals_present": 1173,
+    "expected_frames": 35920,
+    "source_frames": 38912,
+    "extracted_frames": 38912,
+    "analyzed_frames": 38912,
+    "interpreted_frames": 38912,
+    "audio_intervals_expected": 35922,
+    "audio_intervals_present": 35922,
     "missing_frames": 0,
     "missing_audio_intervals": 0,
-    "canonical_positions_resolved": 0
+    "canonical_positions_resolved": 20
   },
   "per_video": [
     {
       "video_id": "VS1Z_Q-Klt8",
       "rank": 1,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1946,
+        "source_frames": 1945,
+        "extracted_frames": 1945,
+        "analyzed_frames": 1945,
+        "interpreted_frames": 1945,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1946,
+        "audio_intervals_present": 1946,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1945,
+        "canonical": 1946,
+        "metrics": 1945,
+        "interpretations": 1945
+      }
     },
     {
       "video_id": "7xS87iActkU",
       "rank": 2,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1956,
+        "source_frames": 1955,
+        "extracted_frames": 1955,
+        "analyzed_frames": 1955,
+        "interpreted_frames": 1955,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1956,
+        "audio_intervals_present": 1956,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1955,
+        "canonical": 1956,
+        "metrics": 1955,
+        "interpretations": 1955
+      }
     },
     {
       "video_id": "0m6G8pDtzNs",
       "rank": 3,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1816,
+        "source_frames": 1815,
+        "extracted_frames": 1815,
+        "analyzed_frames": 1815,
+        "interpreted_frames": 1815,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1816,
+        "audio_intervals_present": 1816,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1815,
+        "canonical": 1816,
+        "metrics": 1815,
+        "interpretations": 1815
+      }
     },
     {
       "video_id": "Mz72MuPgnGY",
       "rank": 4,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1938,
+        "source_frames": 1937,
+        "extracted_frames": 1937,
+        "analyzed_frames": 1937,
+        "interpreted_frames": 1937,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1938,
+        "audio_intervals_present": 1938,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1937,
+        "canonical": 1938,
+        "metrics": 1937,
+        "interpretations": 1937
+      }
     },
     {
       "video_id": "PL-Yro2meY4",
@@ -97,279 +121,369 @@
         "source_frames": 1172,
         "extracted_frames": 1172,
         "analyzed_frames": 1172,
-        "interpreted_frames": 464,
+        "interpreted_frames": 1172,
         "missing_frames": 0,
         "audio_intervals_expected": 1173,
         "audio_intervals_present": 1173,
         "missing_audio_intervals": 0
       },
       "present": true,
-      "canonical_resolved": false,
+      "canonical_resolved": true,
       "counts": {
         "frames": 1172,
         "canonical": 1173,
         "metrics": 1172,
-        "interpretations": 464
+        "interpretations": 1172
       }
     },
     {
       "video_id": "eQR3pgMiUF0",
       "rank": 6,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1352,
+        "source_frames": 1351,
+        "extracted_frames": 1351,
+        "analyzed_frames": 1351,
+        "interpreted_frames": 1351,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1352,
+        "audio_intervals_present": 1352,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1351,
+        "canonical": 1352,
+        "metrics": 1351,
+        "interpretations": 1351
+      }
     },
     {
       "video_id": "LUGcyIwlcto",
       "rank": 7,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 3013,
+        "source_frames": 6024,
+        "extracted_frames": 6024,
+        "analyzed_frames": 6024,
+        "interpreted_frames": 6024,
+        "missing_frames": 0,
+        "audio_intervals_expected": 3014,
+        "audio_intervals_present": 3014,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 6024,
+        "canonical": 3013,
+        "metrics": 6024,
+        "interpretations": 6024
+      }
     },
     {
       "video_id": "GM9UKnZ6JFw",
       "rank": 8,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1786,
+        "source_frames": 1785,
+        "extracted_frames": 1785,
+        "analyzed_frames": 1785,
+        "interpreted_frames": 1785,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1787,
+        "audio_intervals_present": 1787,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1785,
+        "canonical": 1786,
+        "metrics": 1785,
+        "interpretations": 1785
+      }
     },
     {
       "video_id": "QlDPMzGmYac",
       "rank": 9,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1896,
+        "source_frames": 1895,
+        "extracted_frames": 1895,
+        "analyzed_frames": 1895,
+        "interpreted_frames": 1895,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1896,
+        "audio_intervals_present": 1896,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1895,
+        "canonical": 1896,
+        "metrics": 1895,
+        "interpretations": 1895
+      }
     },
     {
       "video_id": "aD73kaL_PtY",
       "rank": 10,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1784,
+        "source_frames": 1783,
+        "extracted_frames": 1783,
+        "analyzed_frames": 1783,
+        "interpreted_frames": 1783,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1784,
+        "audio_intervals_present": 1784,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1783,
+        "canonical": 1784,
+        "metrics": 1783,
+        "interpretations": 1783
+      }
     },
     {
       "video_id": "HxqtHI62otM",
       "rank": 11,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1958,
+        "source_frames": 1957,
+        "extracted_frames": 1957,
+        "analyzed_frames": 1957,
+        "interpreted_frames": 1957,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1958,
+        "audio_intervals_present": 1958,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1957,
+        "canonical": 1958,
+        "metrics": 1957,
+        "interpretations": 1957
+      }
     },
     {
       "video_id": "VKsamN3Fk4U",
       "rank": 12,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1733,
+        "source_frames": 1732,
+        "extracted_frames": 1732,
+        "analyzed_frames": 1732,
+        "interpreted_frames": 1732,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1733,
+        "audio_intervals_present": 1733,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1732,
+        "canonical": 1733,
+        "metrics": 1732,
+        "interpretations": 1732
+      }
     },
     {
       "video_id": "nzbkkEZFM8g",
       "rank": 13,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1752,
+        "source_frames": 1751,
+        "extracted_frames": 1751,
+        "analyzed_frames": 1751,
+        "interpreted_frames": 1751,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1752,
+        "audio_intervals_present": 1752,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1751,
+        "canonical": 1752,
+        "metrics": 1751,
+        "interpretations": 1751
+      }
     },
     {
       "video_id": "lnYLIWP2l-I",
       "rank": 14,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1906,
+        "source_frames": 1905,
+        "extracted_frames": 1905,
+        "analyzed_frames": 1905,
+        "interpreted_frames": 1905,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1906,
+        "audio_intervals_present": 1906,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1905,
+        "canonical": 1906,
+        "metrics": 1905,
+        "interpretations": 1905
+      }
     },
     {
       "video_id": "LC8hYwUZ-kU",
       "rank": 15,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1683,
+        "source_frames": 1682,
+        "extracted_frames": 1682,
+        "analyzed_frames": 1682,
+        "interpreted_frames": 1682,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1683,
+        "audio_intervals_present": 1683,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1682,
+        "canonical": 1683,
+        "metrics": 1682,
+        "interpretations": 1682
+      }
     },
     {
       "video_id": "i4hYq1oSXTg",
       "rank": 16,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 2006,
+        "source_frames": 2005,
+        "extracted_frames": 2005,
+        "analyzed_frames": 2005,
+        "interpreted_frames": 2005,
+        "missing_frames": 0,
+        "audio_intervals_expected": 2006,
+        "audio_intervals_present": 2006,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
-    },
-    {
-      "video_id": "RVnC1DSfK30",
-      "rank": 17,
-      "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
-      },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 2005,
+        "canonical": 2006,
+        "metrics": 2005,
+        "interpretations": 2005
+      }
     },
     {
       "video_id": "TgyHSIttwdM",
-      "rank": 18,
+      "rank": 17,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1414,
+        "source_frames": 1413,
+        "extracted_frames": 1413,
+        "analyzed_frames": 1413,
+        "interpreted_frames": 1413,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1414,
+        "audio_intervals_present": 1414,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1413,
+        "canonical": 1414,
+        "metrics": 1413,
+        "interpretations": 1413
+      }
     },
     {
       "video_id": "PLe2Gu3FDuA",
-      "rank": 19,
+      "rank": 18,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1351,
+        "source_frames": 1350,
+        "extracted_frames": 1350,
+        "analyzed_frames": 1350,
+        "interpreted_frames": 1350,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1351,
+        "audio_intervals_present": 1351,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1350,
+        "canonical": 1351,
+        "metrics": 1350,
+        "interpretations": 1350
+      }
     },
     {
       "video_id": "TRUkQ1wbV2E",
+      "rank": 19,
+      "coverage": {
+        "expected_frames": 1833,
+        "source_frames": 1832,
+        "extracted_frames": 1832,
+        "analyzed_frames": 1832,
+        "interpreted_frames": 1832,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1833,
+        "audio_intervals_present": 1833,
+        "missing_audio_intervals": 0
+      },
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1832,
+        "canonical": 1833,
+        "metrics": 1832,
+        "interpretations": 1832
+      }
+    },
+    {
+      "video_id": "WbRdDyaPuAU",
       "rank": 20,
       "coverage": {
-        "expected_frames": 0,
-        "source_frames": 0,
-        "extracted_frames": 0,
-        "analyzed_frames": 0,
-        "interpreted_frames": 0,
-        "missing_frames": null,
-        "audio_intervals_expected": 0,
-        "audio_intervals_present": 0,
-        "missing_audio_intervals": null
+        "expected_frames": 1624,
+        "source_frames": 1623,
+        "extracted_frames": 1623,
+        "analyzed_frames": 1623,
+        "interpreted_frames": 1623,
+        "missing_frames": 0,
+        "audio_intervals_expected": 1624,
+        "audio_intervals_present": 1624,
+        "missing_audio_intervals": 0
       },
-      "present": false,
-      "counts": null
+      "present": true,
+      "canonical_resolved": true,
+      "counts": {
+        "frames": 1623,
+        "canonical": 1624,
+        "metrics": 1623,
+        "interpretations": 1623
+      }
     }
   ],
-  "checks_total": 46,
-  "checks_failed": 23,
+  "checks_total": 447,
+  "checks_failed": 0,
   "checks": [
     {
       "id": "ranking.selected_count",
@@ -396,36 +510,735 @@
       "details": null
     },
     {
-      "id": "VS1Z_Q-Klt8.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
+      "id": "selection.analysed_count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 20,
+      "actual": 20,
+      "details": "analysis-selection.json applies the documented replacement of the unavailable RVnC1DSfK30; the frozen ranking is not modified."
     },
     {
-      "id": "7xS87iActkU.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
+      "id": "VS1Z_Q-Klt8.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
     },
     {
-      "id": "0m6G8pDtzNs.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
+      "id": "VS1Z_Q-Klt8.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1945,
+      "actual": 1945,
+      "details": null
     },
     {
-      "id": "Mz72MuPgnGY.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
+      "id": "VS1Z_Q-Klt8.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1944",
+      "actual": "[0, 1, 2]...[1942, 1943, 1944]",
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1945",
+      "actual": "n=1946",
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "VS1Z_Q-Klt8.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 649,
+        "nearest_source_frame": 862,
+        "reused_source_frame": 435
+      },
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1945,
+      "actual": 1945,
+      "details": []
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1945,
+      "actual": 1945,
+      "details": []
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1511,
+      "actual": 1511,
+      "details": []
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1946,
+      "actual": 1946,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "VS1Z_Q-Klt8.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1944,
+      "actual": 1944,
+      "details": null
+    },
+    {
+      "id": "VS1Z_Q-Klt8.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1955,
+      "actual": 1955,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1954",
+      "actual": "[0, 1, 2]...[1952, 1953, 1954]",
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1955",
+      "actual": "n=1956",
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "7xS87iActkU.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 652,
+        "nearest_source_frame": 1054,
+        "reused_source_frame": 249,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1955,
+      "actual": 1955,
+      "details": []
+    },
+    {
+      "id": "7xS87iActkU.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "7xS87iActkU.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1955,
+      "actual": 1955,
+      "details": []
+    },
+    {
+      "id": "7xS87iActkU.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1707,
+      "actual": 1707,
+      "details": []
+    },
+    {
+      "id": "7xS87iActkU.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "7xS87iActkU.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1956,
+      "actual": 1956,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "7xS87iActkU.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1954,
+      "actual": 1954,
+      "details": null
+    },
+    {
+      "id": "7xS87iActkU.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1815,
+      "actual": 1815,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1814",
+      "actual": "[0, 1, 2]...[1812, 1813, 1814]",
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1815",
+      "actual": "n=1816",
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "0m6G8pDtzNs.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 605,
+        "nearest_source_frame": 891,
+        "reused_source_frame": 319,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1815,
+      "actual": 1815,
+      "details": []
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1815,
+      "actual": 1815,
+      "details": []
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1497,
+      "actual": 1497,
+      "details": []
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1816,
+      "actual": 1816,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "0m6G8pDtzNs.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1814,
+      "actual": 1814,
+      "details": null
+    },
+    {
+      "id": "0m6G8pDtzNs.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1937,
+      "actual": 1937,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1936",
+      "actual": "[0, 1, 2]...[1934, 1935, 1936]",
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1937",
+      "actual": "n=1938",
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "Mz72MuPgnGY.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 646,
+        "nearest_source_frame": 885,
+        "reused_source_frame": 406,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1937,
+      "actual": 1937,
+      "details": []
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1937,
+      "actual": 1937,
+      "details": []
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1532,
+      "actual": 1532,
+      "details": []
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1938,
+      "actual": 1938,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "Mz72MuPgnGY.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1936,
+      "actual": 1936,
+      "details": null
+    },
+    {
+      "id": "Mz72MuPgnGY.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
     },
     {
       "id": "PL-Yro2meY4.extraction.status",
@@ -522,31 +1335,19 @@
     },
     {
       "id": "PL-Yro2meY4.interp.coverage_all_source_frames",
-      "status": "fail",
-      "severity": "error",
+      "status": "pass",
+      "severity": "info",
       "expected": 1172,
-      "actual": 464,
-      "details": [
-        "PL-Yro2meY4_S000464",
-        "PL-Yro2meY4_S000465",
-        "PL-Yro2meY4_S000466",
-        "PL-Yro2meY4_S000467",
-        "PL-Yro2meY4_S000468"
-      ]
+      "actual": 1172,
+      "details": []
     },
     {
       "id": "PL-Yro2meY4.interp.canonical_resolvable",
-      "status": "fail",
-      "severity": "error",
+      "status": "pass",
+      "severity": "info",
       "expected": 872,
-      "actual": 310,
-      "details": [
-        "PL-Yro2meY4_S000968",
-        "PL-Yro2meY4_S000783",
-        "PL-Yro2meY4_S001006",
-        "PL-Yro2meY4_S000687",
-        "PL-Yro2meY4_S000669"
-      ]
+      "actual": 872,
+      "details": []
     },
     {
       "id": "PL-Yro2meY4.interp.provenance",
@@ -621,139 +1422,2736 @@
       "details": null
     },
     {
-      "id": "eQR3pgMiUF0.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "LUGcyIwlcto.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "GM9UKnZ6JFw.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "QlDPMzGmYac.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "aD73kaL_PtY.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "HxqtHI62otM.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "VKsamN3Fk4U.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "nzbkkEZFM8g.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "lnYLIWP2l-I.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "LC8hYwUZ-kU.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "i4hYq1oSXTg.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "RVnC1DSfK30.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "TgyHSIttwdM.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "PLe2Gu3FDuA.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "TRUkQ1wbV2E.extraction",
-      "status": "fail",
-      "severity": "error",
-      "expected": "extraction-report.json",
-      "actual": "absent",
-      "details": "Stage 4b not run for this video"
-    },
-    {
-      "id": "kb.production_rules",
-      "status": "fail",
-      "severity": "error",
-      "expected": "master JSON",
-      "actual": "absent",
+      "id": "eQR3pgMiUF0.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
       "details": null
     },
     {
-      "id": "kb.exists",
-      "status": "fail",
-      "severity": "error",
-      "expected": "ricks_clips_style_bible.json",
-      "actual": "absent",
+      "id": "eQR3pgMiUF0.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1351,
+      "actual": 1351,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1350",
+      "actual": "[0, 1, 2]...[1348, 1349, 1350]",
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1351",
+      "actual": "n=1352",
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "eQR3pgMiUF0.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 451,
+        "nearest_source_frame": 450,
+        "reused_source_frame": 451
+      },
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1351,
+      "actual": 1351,
+      "details": []
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1351,
+      "actual": 1351,
+      "details": []
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 901,
+      "actual": 901,
+      "details": []
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1352,
+      "actual": 1352,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "eQR3pgMiUF0.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1350,
+      "actual": 1350,
+      "details": null
+    },
+    {
+      "id": "eQR3pgMiUF0.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 6024,
+      "actual": 6024,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..6023",
+      "actual": "[0, 1, 2]...[6021, 6022, 6023]",
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..3012",
+      "actual": "n=3013",
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "LUGcyIwlcto.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 2008,
+        "nearest_source_frame": 1004,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 6024,
+      "actual": 6024,
+      "details": []
+    },
+    {
+      "id": "LUGcyIwlcto.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "LUGcyIwlcto.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 6024,
+      "actual": 6024,
+      "details": []
+    },
+    {
+      "id": "LUGcyIwlcto.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 3013,
+      "actual": 3013,
+      "details": []
+    },
+    {
+      "id": "LUGcyIwlcto.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "LUGcyIwlcto.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 3014,
+      "actual": 3014,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "LUGcyIwlcto.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 6023,
+      "actual": 6023,
+      "details": null
+    },
+    {
+      "id": "LUGcyIwlcto.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1785,
+      "actual": 1785,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1784",
+      "actual": "[0, 1, 2]...[1782, 1783, 1784]",
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1785",
+      "actual": "n=1786",
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "GM9UKnZ6JFw.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 595,
+        "nearest_source_frame": 717,
+        "reused_source_frame": 473,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1785,
+      "actual": 1785,
+      "details": []
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1785,
+      "actual": 1785,
+      "details": []
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1313,
+      "actual": 1313,
+      "details": []
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1787,
+      "actual": 1787,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "GM9UKnZ6JFw.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1784,
+      "actual": 1784,
+      "details": null
+    },
+    {
+      "id": "GM9UKnZ6JFw.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1895,
+      "actual": 1895,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1894",
+      "actual": "[0, 1, 2]...[1892, 1893, 1894]",
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1895",
+      "actual": "n=1896",
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "QlDPMzGmYac.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 632,
+        "nearest_source_frame": 874,
+        "reused_source_frame": 389,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1895,
+      "actual": 1895,
+      "details": []
+    },
+    {
+      "id": "QlDPMzGmYac.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "QlDPMzGmYac.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1895,
+      "actual": 1895,
+      "details": []
+    },
+    {
+      "id": "QlDPMzGmYac.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1507,
+      "actual": 1507,
+      "details": []
+    },
+    {
+      "id": "QlDPMzGmYac.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "QlDPMzGmYac.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1896,
+      "actual": 1896,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "QlDPMzGmYac.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1894,
+      "actual": 1894,
+      "details": null
+    },
+    {
+      "id": "QlDPMzGmYac.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1783,
+      "actual": 1783,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1782",
+      "actual": "[0, 1, 2]...[1780, 1781, 1782]",
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1783",
+      "actual": "n=1784",
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "aD73kaL_PtY.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 595,
+        "nearest_source_frame": 763,
+        "reused_source_frame": 426
+      },
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1783,
+      "actual": 1783,
+      "details": []
+    },
+    {
+      "id": "aD73kaL_PtY.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "aD73kaL_PtY.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1783,
+      "actual": 1783,
+      "details": []
+    },
+    {
+      "id": "aD73kaL_PtY.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1358,
+      "actual": 1358,
+      "details": []
+    },
+    {
+      "id": "aD73kaL_PtY.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "aD73kaL_PtY.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1784,
+      "actual": 1784,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "aD73kaL_PtY.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1782,
+      "actual": 1782,
+      "details": null
+    },
+    {
+      "id": "aD73kaL_PtY.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1957,
+      "actual": 1957,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1956",
+      "actual": "[0, 1, 2]...[1954, 1955, 1956]",
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1957",
+      "actual": "n=1958",
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "HxqtHI62otM.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 653,
+        "nearest_source_frame": 686,
+        "reused_source_frame": 619
+      },
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1957,
+      "actual": 1957,
+      "details": []
+    },
+    {
+      "id": "HxqtHI62otM.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "HxqtHI62otM.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1957,
+      "actual": 1957,
+      "details": []
+    },
+    {
+      "id": "HxqtHI62otM.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1339,
+      "actual": 1339,
+      "details": []
+    },
+    {
+      "id": "HxqtHI62otM.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "HxqtHI62otM.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1958,
+      "actual": 1958,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "HxqtHI62otM.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1956,
+      "actual": 1956,
+      "details": null
+    },
+    {
+      "id": "HxqtHI62otM.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1732,
+      "actual": 1732,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1731",
+      "actual": "[0, 1, 2]...[1729, 1730, 1731]",
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1732",
+      "actual": "n=1733",
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "VKsamN3Fk4U.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 578,
+        "nearest_source_frame": 685,
+        "reused_source_frame": 470
+      },
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1732,
+      "actual": 1732,
+      "details": []
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1732,
+      "actual": 1732,
+      "details": []
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1263,
+      "actual": 1263,
+      "details": []
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1733,
+      "actual": 1733,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "VKsamN3Fk4U.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1731,
+      "actual": 1731,
+      "details": null
+    },
+    {
+      "id": "VKsamN3Fk4U.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1751,
+      "actual": 1751,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1750",
+      "actual": "[0, 1, 2]...[1748, 1749, 1750]",
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1751",
+      "actual": "n=1752",
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "nzbkkEZFM8g.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 584,
+        "nearest_source_frame": 627,
+        "reused_source_frame": 540,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1751,
+      "actual": 1751,
+      "details": []
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1751,
+      "actual": 1751,
+      "details": []
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1212,
+      "actual": 1212,
+      "details": []
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1752,
+      "actual": 1752,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "nzbkkEZFM8g.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1750,
+      "actual": 1750,
+      "details": null
+    },
+    {
+      "id": "nzbkkEZFM8g.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1905,
+      "actual": 1905,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1904",
+      "actual": "[0, 1, 2]...[1902, 1903, 1904]",
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1905",
+      "actual": "n=1906",
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "lnYLIWP2l-I.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 635,
+        "nearest_source_frame": 635,
+        "reused_source_frame": 635,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1905,
+      "actual": 1905,
+      "details": []
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1905,
+      "actual": 1905,
+      "details": []
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1271,
+      "actual": 1271,
+      "details": []
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1906,
+      "actual": 1906,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "lnYLIWP2l-I.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1904,
+      "actual": 1904,
+      "details": null
+    },
+    {
+      "id": "lnYLIWP2l-I.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1682,
+      "actual": 1682,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1681",
+      "actual": "[0, 1, 2]...[1679, 1680, 1681]",
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1682",
+      "actual": "n=1683",
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "LC8hYwUZ-kU.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 561,
+        "nearest_source_frame": 660,
+        "reused_source_frame": 461,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1682,
+      "actual": 1682,
+      "details": []
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1682,
+      "actual": 1682,
+      "details": []
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1222,
+      "actual": 1222,
+      "details": []
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1683,
+      "actual": 1683,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "LC8hYwUZ-kU.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1681,
+      "actual": 1681,
+      "details": null
+    },
+    {
+      "id": "LC8hYwUZ-kU.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 2005,
+      "actual": 2005,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..2004",
+      "actual": "[0, 1, 2]...[2002, 2003, 2004]",
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..2005",
+      "actual": "n=2006",
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "i4hYq1oSXTg.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 669,
+        "nearest_source_frame": 810,
+        "reused_source_frame": 527
+      },
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 2005,
+      "actual": 2005,
+      "details": []
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 2005,
+      "actual": 2005,
+      "details": []
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1479,
+      "actual": 1479,
+      "details": []
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 2006,
+      "actual": 2006,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "i4hYq1oSXTg.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 2004,
+      "actual": 2004,
+      "details": null
+    },
+    {
+      "id": "i4hYq1oSXTg.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1413,
+      "actual": 1413,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1412",
+      "actual": "[0, 1, 2]...[1410, 1411, 1412]",
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1413",
+      "actual": "n=1414",
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "TgyHSIttwdM.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 471,
+        "nearest_source_frame": 534,
+        "reused_source_frame": 408,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1413,
+      "actual": 1413,
+      "details": []
+    },
+    {
+      "id": "TgyHSIttwdM.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "TgyHSIttwdM.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1413,
+      "actual": 1413,
+      "details": []
+    },
+    {
+      "id": "TgyHSIttwdM.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1006,
+      "actual": 1006,
+      "details": []
+    },
+    {
+      "id": "TgyHSIttwdM.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "TgyHSIttwdM.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1414,
+      "actual": 1414,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "TgyHSIttwdM.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1412,
+      "actual": 1412,
+      "details": null
+    },
+    {
+      "id": "TgyHSIttwdM.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1350,
+      "actual": 1350,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1349",
+      "actual": "[0, 1, 2]...[1347, 1348, 1349]",
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1350",
+      "actual": "n=1351",
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "PLe2Gu3FDuA.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 450,
+        "nearest_source_frame": 550,
+        "reused_source_frame": 350,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1350,
+      "actual": 1350,
+      "details": []
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1350,
+      "actual": 1350,
+      "details": []
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1001,
+      "actual": 1001,
+      "details": []
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1351,
+      "actual": 1351,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "PLe2Gu3FDuA.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1349,
+      "actual": 1349,
+      "details": null
+    },
+    {
+      "id": "PLe2Gu3FDuA.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1832,
+      "actual": 1832,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1831",
+      "actual": "[0, 1, 2]...[1829, 1830, 1831]",
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1832",
+      "actual": "n=1833",
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "TRUkQ1wbV2E.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 611,
+        "nearest_source_frame": 827,
+        "reused_source_frame": 394,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1832,
+      "actual": 1832,
+      "details": []
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1832,
+      "actual": 1832,
+      "details": []
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1439,
+      "actual": 1439,
+      "details": []
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1833,
+      "actual": 1833,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "TRUkQ1wbV2E.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1831,
+      "actual": 1831,
+      "details": null
+    },
+    {
+      "id": "TRUkQ1wbV2E.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.extraction.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.extraction.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1623,
+      "actual": 1623,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.frame_ids.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.frame_index.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1622",
+      "actual": "[0, 1, 2]...[1620, 1621, 1622]",
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.canonical.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": "0..1623",
+      "actual": "n=1624",
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.canonical.links",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "WbRdDyaPuAU.canonical.sample_kinds",
+      "status": "pass",
+      "severity": "info",
+      "expected": null,
+      "actual": {
+        "exact": 541,
+        "nearest_source_frame": 666,
+        "reused_source_frame": 416,
+        "held_last_frame": 1
+      },
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.metrics.json_parse",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.metrics.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1623,
+      "actual": 1623,
+      "details": []
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.unique",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.frame_ids_exist",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.coverage_all_source_frames",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1623,
+      "actual": 1623,
+      "details": []
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.canonical_resolvable",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1208,
+      "actual": 1208,
+      "details": []
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.provenance",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": "every interpretation must name provider and model"
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.source_class",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.confidence",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.interp.description_quality",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.audio.status",
+      "status": "pass",
+      "severity": "info",
+      "expected": "complete",
+      "actual": "complete",
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.audio.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1624,
+      "actual": 1624,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.audio.contiguous",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "WbRdDyaPuAU.motion.coverage",
+      "status": "pass",
+      "severity": "info",
+      "expected": 1622,
+      "actual": 1622,
+      "details": null
+    },
+    {
+      "id": "WbRdDyaPuAU.motion.failures",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": null
+    },
+    {
+      "id": "kb.production_rules.count",
+      "status": "pass",
+      "severity": "info",
+      "expected": ">=1",
+      "actual": 16,
+      "details": null
+    },
+    {
+      "id": "kb.production_rules.support_resolves",
+      "status": "pass",
+      "severity": "info",
+      "expected": 0,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "kb.schema",
+      "status": "pass",
+      "severity": "info",
+      "expected": "schema valid",
+      "actual": "schema valid",
       "details": null
     }
   ],

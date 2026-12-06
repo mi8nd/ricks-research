@@ -69,7 +69,7 @@
         "original_fps": { "type": ["number", "null"] },
         "original_audio": { "type": ["object", "null"] },
         "rank": { "type": "integer", "minimum": 1 },
-        "metadata_collected_at_utc": { "type": "string" }
+        "metadata_collected_at_utc": { "type": ["string", "null"] }
       }
     },
     "frameMetricRecord": {

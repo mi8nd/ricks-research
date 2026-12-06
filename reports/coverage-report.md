@@ -1,68 +1,46 @@
 # Coverage report
 
-Generated: 2026-12-02T20:13:23Z
-**Overall status: `incomplete`**
+Generated: 2026-12-06T17:44:31Z
+**Overall status: `pass`**
 
 ## Aggregate coverage
 
 | Metric | Value |
 |---|---|
-| Expected canonical frames | 1,173 |
-| Extracted source frames | 1,172 |
-| Numerically analyzed frames | 1,172 |
-| AI-interpreted canonical frames | 464 |
+| Expected canonical frames | 35,920 |
+| Extracted source frames | 38,912 |
+| Numerically analyzed frames | 38,912 |
+| AI-interpreted canonical frames | 38,912 |
 | Missing frames | 0 |
-| Audio intervals expected | 1,173 |
-| Audio intervals present | 1,173 |
+| Audio intervals expected | 35,922 |
+| Audio intervals present | 35,922 |
 | Missing audio intervals | 0 |
 
 ## Per video
 
 | # | Video | Frames | Canonical | Metrics | Interpreted | Audio | Status |
 |---|---|---|---|---|---|---|---|
-| 1 | `VS1Z_Q-Klt8` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 2 | `7xS87iActkU` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 3 | `0m6G8pDtzNs` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 4 | `Mz72MuPgnGY` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 5 | `PL-Yro2meY4` | 1,172 | 1,173 | 1,172 | 464 | 1,173 | present |
-| 6 | `eQR3pgMiUF0` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 7 | `LUGcyIwlcto` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 8 | `GM9UKnZ6JFw` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 9 | `QlDPMzGmYac` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 10 | `aD73kaL_PtY` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 11 | `HxqtHI62otM` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 12 | `VKsamN3Fk4U` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 13 | `nzbkkEZFM8g` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 14 | `lnYLIWP2l-I` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 15 | `LC8hYwUZ-kU` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 16 | `i4hYq1oSXTg` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 17 | `RVnC1DSfK30` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 18 | `TgyHSIttwdM` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 19 | `PLe2Gu3FDuA` | 0 | 0 | 0 | 0 | 0 | not extracted |
-| 20 | `TRUkQ1wbV2E` | 0 | 0 | 0 | 0 | 0 | not extracted |
+| 1 | `VS1Z_Q-Klt8` | 1,945 | 1,946 | 1,945 | 1,945 | 1,946 | present |
+| 2 | `7xS87iActkU` | 1,955 | 1,956 | 1,955 | 1,955 | 1,956 | present |
+| 3 | `0m6G8pDtzNs` | 1,815 | 1,816 | 1,815 | 1,815 | 1,816 | present |
+| 4 | `Mz72MuPgnGY` | 1,937 | 1,938 | 1,937 | 1,937 | 1,938 | present |
+| 5 | `PL-Yro2meY4` | 1,172 | 1,173 | 1,172 | 1,172 | 1,173 | present |
+| 6 | `eQR3pgMiUF0` | 1,351 | 1,352 | 1,351 | 1,351 | 1,352 | present |
+| 7 | `LUGcyIwlcto` | 6,024 | 3,013 | 6,024 | 6,024 | 3,014 | present |
+| 8 | `GM9UKnZ6JFw` | 1,785 | 1,786 | 1,785 | 1,785 | 1,787 | present |
+| 9 | `QlDPMzGmYac` | 1,895 | 1,896 | 1,895 | 1,895 | 1,896 | present |
+| 10 | `aD73kaL_PtY` | 1,783 | 1,784 | 1,783 | 1,783 | 1,784 | present |
+| 11 | `HxqtHI62otM` | 1,957 | 1,958 | 1,957 | 1,957 | 1,958 | present |
+| 12 | `VKsamN3Fk4U` | 1,732 | 1,733 | 1,732 | 1,732 | 1,733 | present |
+| 13 | `nzbkkEZFM8g` | 1,751 | 1,752 | 1,751 | 1,751 | 1,752 | present |
+| 14 | `lnYLIWP2l-I` | 1,905 | 1,906 | 1,905 | 1,905 | 1,906 | present |
+| 15 | `LC8hYwUZ-kU` | 1,682 | 1,683 | 1,682 | 1,682 | 1,683 | present |
+| 16 | `i4hYq1oSXTg` | 2,005 | 2,006 | 2,005 | 2,005 | 2,006 | present |
+| 17 | `TgyHSIttwdM` | 1,413 | 1,414 | 1,413 | 1,413 | 1,414 | present |
+| 18 | `PLe2Gu3FDuA` | 1,350 | 1,351 | 1,350 | 1,350 | 1,351 | present |
+| 19 | `TRUkQ1wbV2E` | 1,832 | 1,833 | 1,832 | 1,832 | 1,833 | present |
+| 20 | `WbRdDyaPuAU` | 1,623 | 1,624 | 1,623 | 1,623 | 1,624 | present |
 
 ## Failed checks
 
-- `VS1Z_Q-Klt8.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `7xS87iActkU.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `0m6G8pDtzNs.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `Mz72MuPgnGY.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `PL-Yro2meY4.interp.coverage_all_source_frames` (error): expected `1172`, actual `464` — ['PL-Yro2meY4_S000464', 'PL-Yro2meY4_S000465', 'PL-Yro2meY4_S000466', 'PL-Yro2meY4_S000467', 'PL-Yro2meY4_S000468']
-- `PL-Yro2meY4.interp.canonical_resolvable` (error): expected `872`, actual `310` — ['PL-Yro2meY4_S000968', 'PL-Yro2meY4_S000783', 'PL-Yro2meY4_S001006', 'PL-Yro2meY4_S000687', 'PL-Yro2meY4_S000669']
-- `eQR3pgMiUF0.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `LUGcyIwlcto.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `GM9UKnZ6JFw.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `QlDPMzGmYac.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `aD73kaL_PtY.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `HxqtHI62otM.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `VKsamN3Fk4U.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `nzbkkEZFM8g.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `lnYLIWP2l-I.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `LC8hYwUZ-kU.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `i4hYq1oSXTg.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `RVnC1DSfK30.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `TgyHSIttwdM.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `PLe2Gu3FDuA.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `TRUkQ1wbV2E.extraction` (error): expected `extraction-report.json`, actual `absent` — Stage 4b not run for this video
-- `kb.production_rules` (error): expected `master JSON`, actual `absent`
-- `kb.exists` (error): expected `ricks_clips_style_bible.json`, actual `absent`
+None.

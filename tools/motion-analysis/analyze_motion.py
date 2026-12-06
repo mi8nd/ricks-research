@@ -175,6 +175,42 @@ def pair_analysis(prev_gray, curr_gray, prev_hist, curr_hist) -> dict:
     }
 
 
+def summarize_pairs(out_path: Path) -> tuple[list[dict], list[float]]:
+    """Rebuild cut list and flow magnitudes from the complete pairs file.
+
+    The in-memory accumulators only cover the current attempt. Reading the file
+    makes the summary correct after a resume or when the checkpoint says the
+    pairs are already complete.
+    """
+    cuts: list[dict] = []
+    mags: list[float] = []
+    if not out_path.exists():
+        return cuts, mags
+    with out_path.open(encoding="utf-8") as fh:
+        for line in fh:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if rec.get("status") == "failed":
+                continue
+            m = (rec.get("flow") or {}).get("mean_magnitude_px")
+            if isinstance(m, (int, float)):
+                mags.append(m)
+            ce = rec.get("cut_evidence") or {}
+            if ce.get("is_hard_cut"):
+                cuts.append({
+                    "index": rec.get("to_index"),
+                    "time_s": rec.get("time_end_s"),
+                    "hist_distance": (ce.get("signals") or {}).get("histogram_distance"),
+                })
+    cuts.sort(key=lambda c: c["index"] if c["index"] is not None else -1)
+    return cuts, mags
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Stage 9 motion analysis")
     ap.add_argument("--video", required=True)
@@ -211,8 +247,6 @@ def main() -> None:
         prev_hist = hsv_hist(cv2.resize(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), (96, 170)))
 
     mode = "a" if start_i > 0 else "w"
-    cuts = []
-    mags = []
     with out_path.open(mode, encoding="utf-8") as fh:
         for i in range(max(start_i, 1), len(entries)):
             prev_e, curr_e = entries[i - 1], entries[i]
@@ -242,10 +276,6 @@ def main() -> None:
                     **res,
                 }
                 fh.write(json.dumps(rec, separators=(",", ":")) + "\n")
-                mags.append(res["flow"]["mean_magnitude_px"])
-                if res["cut_evidence"]["is_hard_cut"]:
-                    cuts.append({"index": curr_e["source_frame_index"], "time_s": curr_e.get("pts_time"),
-                                 "hist_distance": res["cut_evidence"]["signals"]["histogram_distance"]})
                 prev_gray, prev_hist = curr_gray, curr_hist
             except Exception as exc:
                 fh.write(json.dumps({
@@ -265,15 +295,26 @@ def main() -> None:
     ckpt.write_text(json.dumps({"next_pair": len(entries), "complete": True,
                                 "updated_at_utc": now_utc()}), encoding="utf-8")
 
-    # shot list from the cut indices
+    # Rebuild the summary from the complete pairs file. The in-memory lists above
+    # only contain this attempt's records, so a resumed or already-complete run
+    # would otherwise publish an empty summary (0 cuts, no flow).
+    cuts, mags = summarize_pairs(out_path)
+
+    # shot list from the cut indices. `inbound` describes how the shot starts,
+    # so the first shot starts the file and each later shot starts on a hard cut.
     shots = []
-    prev = 0
-    for c in cuts:
-        shots.append({"start_index": prev, "end_index": c["index"] - 1,
-                      "end_time_s": c["time_s"], "inbound": "hard_cut"})
-        prev = c["index"]
-    shots.append({"start_index": prev, "end_index": len(entries) - 1,
-                  "end_time_s": entries[-1].get("pts_time"), "inbound": "start_of_file"})
+    starts = [(0, "start_of_file")] + [(c["index"], "hard_cut") for c in cuts]
+    for j, (start, inbound) in enumerate(starts):
+        end = cuts[j]["index"] - 1 if j < len(cuts) else len(entries) - 1
+        if start is None or end < start:
+            continue
+        shots.append({
+            "start_index": start,
+            "end_index": end,
+            "start_time_s": entries[start].get("pts_time"),
+            "end_time_s": entries[end].get("pts_time"),
+            "inbound": inbound,
+        })
     shot_doc = {
         "video_id": vid,
         "generated_at_utc": now_utc(),

@@ -26,6 +26,9 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 R = PROJECT_ROOT / "research"
 FPS = 30
+MIN_SEGMENT_FRAMES = 150       # 5.0 s: coarse candidate stage, not a micro-beat
+CHARACTER_STABLE_FRAMES = 10   # ignore transient per-frame vision-model flicker
+AUDIO_SHIFT_DB = 10.0          # vs a 1 s local median
 
 
 def now_utc() -> str:
@@ -59,10 +62,17 @@ def build(vid: str) -> dict:
                 "generated_at_utc": now_utc()}
 
     duration = canonical[-1]["time_seconds"]
+    n_canon = len(canonical)
     boundaries = {0}
     signals: dict[int, list[str]] = {}
 
-    def mark(idx: int, why: str):
+    def mark(idx, why: str):
+        try:
+            idx = int(idx)
+        except (TypeError, ValueError):
+            return
+        if not 0 <= idx < n_canon:
+            return
         boundaries.add(idx)
         signals.setdefault(idx, []).append(why)
 
@@ -71,46 +81,86 @@ def build(vid: str) -> dict:
         if (p.get("cut_evidence") or {}).get("is_hard_cut"):
             mark(p.get("to_index", 0), "hard_cut")
 
-    # audio energy shifts: drop or rise of >= 8 dB versus a 15-interval local median
+    # audio energy shifts: drop or rise of >= 10 dB versus a 30-interval (1 s) local median
     if audio:
         rms_db = [a.get("rms_dbfs") for a in audio]
-        for i in range(15, len(rms_db)):
-            window = [x for x in rms_db[max(0, i - 15):i] if isinstance(x, (int, float))]
+        for i in range(30, len(rms_db)):
+            window = [x for x in rms_db[max(0, i - 30):i] if isinstance(x, (int, float))]
             if not window or not isinstance(rms_db[i], (int, float)):
                 continue
-            if abs(rms_db[i] - statistics.median(window)) >= 8.0:
-                mark(i, "audio_energy_shift_>=8dB")
+            if abs(rms_db[i] - statistics.median(window)) >= AUDIO_SHIFT_DB:
+                mark(audio[i].get("canonical_index", i), "audio_energy_shift_>=10dB")
 
     # silence onsets (speech/music stops)
     if audio:
         for i in range(1, len(audio)):
+            idx = audio[i].get("canonical_index", i)
             if audio[i].get("silence") and not audio[i - 1].get("silence"):
-                mark(i, "silence_onset")
+                mark(idx, "silence_onset")
             if not audio[i].get("silence") and audio[i - 1].get("silence"):
-                mark(i, "silence_offset")
+                mark(idx, "silence_offset")
 
-    # character-count changes reported by the vision model
+    # character-count changes reported by the vision model. Per-frame labels are
+    # noisy (1->2->1 flicker), so a change is only a boundary when the new count
+    # persists for >= 10 source frames and differs from the last stable count.
     if interp:
-        prev = None
+        runs = []
+        cur_count = None
+        cur_first = None
+        cur_len = 0
         for rec in interp:
             cc = rec.get("character_count")
-            if prev is not None and cc is not None and cc != prev:
-                mark(rec.get("canonical_index", 0), "character_count_change")
-            if cc is not None:
-                prev = cc
+            if cc is None:
+                continue
+            if cc != cur_count:
+                if cur_count is not None:
+                    runs.append((cur_count, cur_first, cur_len))
+                cidxs = rec.get("canonical_indices")
+                cur_first = cidxs[0] if isinstance(cidxs, list) and cidxs else rec.get("canonical_index")
+                cur_count = cc
+                cur_len = 0
+            cur_len += 1
+        if cur_count is not None:
+            runs.append((cur_count, cur_first, cur_len))
+        last_stable = None
+        for count, first, length in runs:
+            if length < CHARACTER_STABLE_FRAMES:
+                continue
+            if last_stable is not None and count != last_stable:
+                mark(first, "character_count_change")
+            last_stable = count
 
     # speech begins (narration start) is unknown without ASR; recorded as unavailable
+    raw_bound_count = len(boundaries)
+    kept: list[int] = []
+    for b in sorted(boundaries):
+        if not kept:
+            kept.append(b)
+            continue
+        if b - kept[-1] < MIN_SEGMENT_FRAMES and "hard_cut" not in signals.get(b, []):
+            continue
+        kept.append(b)
+    boundaries = set(kept)
+    dropped = raw_bound_count - len(boundaries)
     bounds = sorted(boundaries)
 
     # measured features per segment
     m_by_i = {m.get("source_frame_index"): m for m in metrics}
-    ip_by_i = {i.get("canonical_index"): i for i in interp}
+    ip_by_i: dict[int, dict] = {}
+    for rec in interp:
+        cidxs = rec.get("canonical_indices")
+        if not isinstance(cidxs, list) or not cidxs:
+            cidxs = [rec.get("canonical_index")]
+        for ci in cidxs:
+            if isinstance(ci, int):
+                ip_by_i[ci] = rec
     a_by_i = {a.get("canonical_index"): a for a in audio}
     mo_by_to = {p.get("to_index"): p for p in pairs}
 
     segments = []
     for k, start in enumerate(bounds):
-        end = bounds[k + 1] - 1 if k + 1 < len(bounds) else len(canonical) - 1
+        end = bounds[k + 1] - 1 if k + 1 < len(bounds) else n_canon - 1
+        end = min(end, n_canon - 1)
         if end < start:
             continue
         lumas, sats, rmss, motions, ccs, cuts = [], [], [], [], [], 0
@@ -176,6 +226,16 @@ def build(vid: str) -> dict:
         "canonical_frames": len(canonical),
         "segments": segments,
         "segmentation_basis": "measured change points only; narrative labels are unassigned",
+        "segmentation_policy": {
+            "min_segment_frames": MIN_SEGMENT_FRAMES,
+            "min_segment_seconds": round(MIN_SEGMENT_FRAMES / FPS, 2),
+            "raw_boundaries": raw_bound_count,
+            "boundaries_coalesced": dropped,
+            "character_change_min_stable_frames": CHARACTER_STABLE_FRAMES,
+            "audio_energy_shift_threshold_db": AUDIO_SHIFT_DB,
+            "note": "hard cuts are never coalesced; other change points closer than 5.0 s "
+                    "to the previous kept boundary are merged into the preceding segment",
+        },
         "labeling_note": "Segment labels must be supplied by a story pass that reads the narration "
                          "and frame interpretations. Until then every segment is evidence_class "
                          "'hypothesis' and no structural rule may be derived from it.",

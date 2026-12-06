@@ -1,0 +1,639 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-06T17:41:28Z",
+  "video_id": "VKsamN3Fk4U",
+  "rank": 12,
+  "status": "complete",
+  "missing": [],
+  "metadata": {
+    "title": "Why Cashiers Keep Winning The Lottery",
+    "url": "https://www.youtube.com/shorts/VKsamN3Fk4U",
+    "published_at": "20261023",
+    "view_count": 10917347,
+    "like_count": 280433,
+    "comment_count": 754,
+    "duration_seconds": 58,
+    "source_resolution": "1080x1920",
+    "original_fps": 30.0,
+    "rank": 12,
+    "original_rank": 12
+  },
+  "coverage": {
+    "source_frames_expected": 1732,
+    "source_frames_extracted": 1732,
+    "canonical_positions_expected": 1733,
+    "canonical_positions_present": 1733,
+    "numeric_metric_records": 1732,
+    "ai_interpretation_records": 1732,
+    "audio_intervals_expected": 1733,
+    "audio_intervals_present": 1733,
+    "motion_pairs_expected": 1731,
+    "motion_pairs_present": 1731,
+    "story_segments": 13,
+    "contact_sheet_pages": 29
+  },
+  "visual": {
+    "evidence_class": "measured",
+    "mean_luma_0_1": 0.5117,
+    "mean_saturation_0_1": 0.4553,
+    "mean_sharpness_laplacian_variance": 10650.395,
+    "mean_canny_edge_fraction": 0.0272,
+    "mean_warm_fraction": 0.4724,
+    "mean_cool_fraction": 0.4196,
+    "mean_dark_pixel_fraction": 0.1782,
+    "mean_outline_thickness_px": 25.7203,
+    "luma_note": "display-referred, not photometric"
+  },
+  "ai_interpretation": {
+    "evidence_class": "ai_interpretation",
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "mean_confidence": 0.9818,
+    "character_count_distribution": {
+      "1": 824,
+      "2": 427,
+      "0": 319,
+      "4": 137,
+      "3": 23,
+      "5": 2
+    },
+    "samples": [
+      {
+        "frame_id": "VKsamN3Fk4U_S000032",
+        "time_seconds": 1.067,
+        "scene_description": "An animated store clerk named Kyle scans a lottery ticket on the counter with a handheld scanner.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "VKsamN3Fk4U_S000433",
+        "time_seconds": 14.433,
+        "scene_description": "Clerk's hand on the lottery ticket.",
+        "character_count": 1,
+        "confidence": 0.95
+      },
+      {
+        "frame_id": "VKsamN3Fk4U_S000898",
+        "time_seconds": 29.933,
+        "scene_description": "Animated teller holding up a lottery ticket with mouth slightly wider open, text overlay 'Wow,'",
+        "character_count": 1,
+        "confidence": 0.95
+      },
+      {
+        "frame_id": "VKsamN3Fk4U_S001330",
+        "time_seconds": 44.333,
+        "scene_description": "A polaroid photo pinned to a corkboard with a red pushpin, wider shot showing measuring scale on right.",
+        "character_count": 4,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "VKsamN3Fk4U_S001727",
+        "time_seconds": 57.567,
+        "scene_description": "Final frame of the sequence. Bait shop scene with employee scanning lottery ticket, terminal showing 'READY', and subtitle 'customers.'.",
+        "character_count": 2,
+        "confidence": 0.95
+      }
+    ],
+    "narration": {
+      "status": "unavailable",
+      "reason": "no ASR pass has produced word-level transcription for this video"
+    }
+  },
+  "audio": {
+    "evidence_class": "measured",
+    "status": "complete",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "energy": {
+      "mean_rms": 0.113195,
+      "mean_rms_dbfs": -18.923,
+      "peak_amplitude": 0.649937,
+      "peak_dbfs": -3.743,
+      "loudness_range_dbfs": 21.087
+    },
+    "silence": {
+      "silent_intervals": 17,
+      "silent_fraction": 0.0098,
+      "threshold_linear_rms": 0.01,
+      "threshold_dbfs": -40.0
+    },
+    "transients": {
+      "transient_intervals": 111,
+      "transient_rate_per_s": 1.922,
+      "adaptive_threshold": 0.081553
+    },
+    "tempo_bpm": 117.19,
+    "voice": {
+      "status": "unavailable",
+      "reason": "no ASR pass has been run for this video yet; transcription must come from a real speech-recognition model, so it is left explicitly unavailable rather than guessed"
+    }
+  },
+  "motion": {
+    "evidence_class": "measured",
+    "shots_detected": 3,
+    "hard_cuts": 2,
+    "cut_rate_per_s": 0.035,
+    "mean_flow_px": 2.547,
+    "median_flow_px": 0.906,
+    "mean_local_residual_px": 2.2771,
+    "median_local_residual_px": 0.8126,
+    "camera_vs_scene_verdicts": {
+      "local_motion_dominant": 1588,
+      "static": 67,
+      "mixed": 45,
+      "global_coherent": 31
+    },
+    "method_note": "flow pixels are display-space at the analysis width; camera-vs-object separation is uncertain for flat 2-D art"
+  },
+  "story": {
+    "evidence_class": "hypothesis",
+    "segmentation_basis": "measured change points only; narrative labels are unassigned",
+    "segmentation_policy": {
+      "min_segment_frames": 150,
+      "min_segment_seconds": 5.0,
+      "raw_boundaries": 240,
+      "boundaries_coalesced": 227,
+      "character_change_min_stable_frames": 10,
+      "audio_energy_shift_threshold_db": 10.0,
+      "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+    },
+    "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_index": 0,
+        "end_index": 149,
+        "start_time_s": 0.0,
+        "end_time_s": 4.966667,
+        "duration_s": 4.9667,
+        "inbound_signals": [
+          "start_of_file"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5278,
+          "mean_saturation_0_1": 0.3841,
+          "mean_rms": 0.12691,
+          "mean_motion_px": 3.586,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Scanning a lottery ticket",
+          "Scanning lottery ticket",
+          "Scanning lottery ticket",
+          "Scanning ticket",
+          "Scanning ticket",
+          "Scanning ticket",
+          "Scanning ticket",
+          "Scanning ticket"
+        ]
+      },
+      {
+        "segment_index": 1,
+        "start_index": 150,
+        "end_index": 302,
+        "start_time_s": 5.0,
+        "end_time_s": 10.066667,
+        "duration_s": 5.0667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5217,
+          "mean_saturation_0_1": 0.4311,
+          "mean_rms": 0.10742,
+          "mean_motion_px": 0.693,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding ticket.",
+          "Talking.",
+          "Talking.",
+          "Talking.",
+          "Moving ticket aside.",
+          "Moving ticket.",
+          "Holding ticket aside.",
+          "Holding ticket aside."
+        ]
+      },
+      {
+        "segment_index": 2,
+        "start_index": 303,
+        "end_index": 466,
+        "start_time_s": 10.1,
+        "end_time_s": 15.533333,
+        "duration_s": 5.4333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3843,
+          "mean_saturation_0_1": 0.4081,
+          "mean_rms": 0.11938,
+          "mean_motion_px": 1.685,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing",
+          "Standing outside",
+          "Standing",
+          "Standing outside",
+          "Standing",
+          "Standing outside",
+          "Standing",
+          "Standing outside"
+        ]
+      },
+      {
+        "segment_index": 3,
+        "start_index": 467,
+        "end_index": 618,
+        "start_time_s": 15.566667,
+        "end_time_s": 20.6,
+        "duration_s": 5.0333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4342,
+          "mean_saturation_0_1": 0.5629,
+          "mean_rms": 0.13149,
+          "mean_motion_px": 2.755,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Resting hands.",
+          "Resting hands.",
+          "Resting hands.",
+          "Resting hands.",
+          "Resting hands.",
+          "Resting hands.",
+          "Resting hands.",
+          "Resting hands."
+        ]
+      },
+      {
+        "segment_index": 4,
+        "start_index": 619,
+        "end_index": 768,
+        "start_time_s": 20.633333,
+        "end_time_s": 25.6,
+        "duration_s": 4.9667,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4594,
+          "mean_saturation_0_1": 0.5204,
+          "mean_rms": 0.1095,
+          "mean_motion_px": 2.796,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Steering",
+          "Holding glass",
+          "Holding glass and tag",
+          "Appearing in hot tub",
+          "Steering",
+          "Holding glass",
+          "Holding glass and tag",
+          "Appearing in hot tub"
+        ]
+      },
+      {
+        "segment_index": 5,
+        "start_index": 769,
+        "end_index": 935,
+        "start_time_s": 25.633333,
+        "end_time_s": 31.166667,
+        "duration_s": 5.5333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5578,
+          "mean_saturation_0_1": 0.4978,
+          "mean_rms": 0.11116,
+          "mean_motion_px": 1.021,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Sitting in office",
+          "Standing",
+          "Sitting in office",
+          "Standing",
+          "At desk",
+          "At counter",
+          "Attending window",
+          "Presenting lottery ticket"
+        ]
+      },
+      {
+        "segment_index": 6,
+        "start_index": 936,
+        "end_index": 1090,
+        "start_time_s": 31.2,
+        "end_time_s": 36.333333,
+        "duration_s": 5.1333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.6453,
+          "mean_saturation_0_1": 0.4215,
+          "mean_rms": 0.10261,
+          "mean_motion_px": 0.89,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding up lottery ticket",
+          "Holding up lottery ticket",
+          "Holding up lottery ticket",
+          "Holding up lottery ticket",
+          "Holding up lottery ticket",
+          "Holding up lottery ticket",
+          "Holding up lottery ticket",
+          "Holding up lottery ticket"
+        ]
+      },
+      {
+        "segment_index": 7,
+        "start_index": 1091,
+        "end_index": 1242,
+        "start_time_s": 36.366667,
+        "end_time_s": 41.4,
+        "duration_s": 5.0333,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.7061,
+          "mean_saturation_0_1": 0.3686,
+          "mean_rms": 0.12352,
+          "mean_motion_px": 0.522,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Celebrating",
+          "Celebrating",
+          "Celebrating",
+          "Celebrating",
+          "Celebrating",
+          "Standing in doorway",
+          "Celebrating",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 8,
+        "start_index": 1243,
+        "end_index": 1396,
+        "start_time_s": 41.433333,
+        "end_time_s": 46.533333,
+        "duration_s": 5.1,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB",
+          "silence_onset"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.5769,
+          "mean_saturation_0_1": 0.3858,
+          "mean_rms": 0.10501,
+          "mean_motion_px": 3.647,
+          "character_count_mode": 4,
+          "character_count_distinct": [
+            0,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Cheering",
+          "Standing",
+          "Standing",
+          "Standing",
+          "Cheering",
+          "Standing",
+          "Standing",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 9,
+        "start_index": 1397,
+        "end_index": 1562,
+        "start_time_s": 46.566667,
+        "end_time_s": 52.066667,
+        "duration_s": 5.5,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4504,
+          "mean_saturation_0_1": 0.4852,
+          "mean_rms": 0.09881,
+          "mean_motion_px": 6.657,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0
+          ]
+        },
+        "ai_described_actions_sample": []
+      },
+      {
+        "segment_index": 10,
+        "start_index": 1563,
+        "end_index": 1614,
+        "start_time_s": 52.1,
+        "end_time_s": 53.8,
+        "duration_s": 1.7,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3196,
+          "mean_saturation_0_1": 0.4948,
+          "mean_rms": 0.12055,
+          "mean_motion_px": 4.493,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0
+          ]
+        },
+        "ai_described_actions_sample": []
+      },
+      {
+        "segment_index": 11,
+        "start_index": 1615,
+        "end_index": 1640,
+        "start_time_s": 53.833333,
+        "end_time_s": 54.666667,
+        "duration_s": 0.8333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 1.2,
+          "mean_luma_0_1": 0.3284,
+          "mean_saturation_0_1": 0.4797,
+          "mean_rms": 0.12085,
+          "mean_motion_px": 3.954,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0
+          ]
+        },
+        "ai_described_actions_sample": []
+      },
+      {
+        "segment_index": 12,
+        "start_index": 1641,
+        "end_index": 1732,
+        "start_time_s": 54.7,
+        "end_time_s": 57.733333,
+        "duration_s": 3.0333,
+        "inbound_signals": [
+          "hard_cut",
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 2,
+          "cut_rate_per_s": 0.659,
+          "mean_luma_0_1": 0.4411,
+          "mean_saturation_0_1": 0.5693,
+          "mean_rms": 0.103,
+          "mean_motion_px": 3.029,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "standing or walking",
+          "standing or walking",
+          "standing",
+          "standing with tackle box",
+          "standing with tackle box",
+          "standing",
+          "standing",
+          "standing"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "metadata_ffprobe": "research/metadata/VKsamN3Fk4U.ffprobe.json",
+    "canonical_timeline": "research/extracted-frames/VKsamN3Fk4U/canonical-timeline.jsonl",
+    "frame_manifest": "research/extracted-frames/VKsamN3Fk4U/frames.manifest.jsonl",
+    "frame_metrics": "research/frame-metrics/VKsamN3Fk4U.metrics.jsonl",
+    "frame_interpretations": "research/frame-interpretations/VKsamN3Fk4U.interpretations.jsonl",
+    "audio_intervals": "research/extracted-audio/VKsamN3Fk4U.intervals.jsonl",
+    "motion_pairs": "research/motion-analysis/VKsamN3Fk4U.pairs.jsonl",
+    "motion_shots": "research/motion-analysis/VKsamN3Fk4U.shots.json",
+    "story_structure": "research/storytelling/VKsamN3Fk4U.structure.json"
+  },
+  "limitations": [
+    "Luminance is display-referred, not a photometric measurement.",
+    "Camera-vs-object motion is indeterminate in flat 2-D art.",
+    "Narration/word timings are unavailable without an ASR pass.",
+    "Narrative segment labels are unassigned; boundaries are measured change points."
+  ]
+}

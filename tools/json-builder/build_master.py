@@ -289,10 +289,13 @@ def main() -> None:
     ranking = read_json(R / "selected-videos" / "top20-ranking.json")
     if not ranking:
         raise SystemExit("missing top20-ranking.json; run Stage 3 build first")
+    selection = read_json(R / "selected-videos" / "analysis-selection.json") or {}
+    # The analysed set applies the documented replacement of the unavailable
+    # RVnC1DSfK30 with WbRdDyaPuAU, without rewriting the frozen ranking.
+    entries = selection.get("ranking") or ranking.get("ranking", [])
     channel_info = read_json(R / "channel-inventory" / "channel-info.json") or {}
     inventory = read_json(R / "channel-inventory" / "full-inventory.json") or {}
 
-    entries = ranking.get("ranking", [])
     project = {
         "name": "Ricks Clips exhaustive video research",
         "version": "1.0.0",
@@ -342,9 +345,10 @@ def main() -> None:
         "method": ranking.get("method"),
         "metric": ranking.get("metric"),
         "snapshot_at_utc": ranking.get("generated_at_utc"),
-        "selected_count": ranking.get("selected_count"),
+        "selected_count": selection.get("analysed_count") or ranking.get("selected_count"),
         "entries": entries,
         "completeness_note": ranking.get("snapshot_note"),
+        "analysed_selection_note": selection.get("reason"),
     }
 
     out_path = KB / "ricks_clips_style_bible.json"
@@ -411,6 +415,12 @@ def main() -> None:
                             "attempt number is a validation failure.",
     }
     (KB / "analysis-manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
+    # Publish the formal schema alongside the master JSON (required deliverable).
+    (KB / "schema.json").write_text(
+        (PROJECT_ROOT / "config" / "analysis-schema.json").read_text(encoding="utf-8"),
+        encoding="utf-8",
+    )
     print(f"[master] wrote {out_path.name} ({out_path.stat().st_size/1e6:.1f} MB), "
           f"{len(artifacts)} artifacts hashed")
 

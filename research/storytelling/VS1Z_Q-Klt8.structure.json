@@ -1,0 +1,527 @@
+{
+  "video_id": "VS1Z_Q-Klt8",
+  "status": "complete",
+  "generated_at_utc": "2026-12-06T16:09:07Z",
+  "duration_s": 64.833333,
+  "canonical_frames": 1946,
+  "segments": [
+    {
+      "segment_index": 0,
+      "start_index": 0,
+      "end_index": 91,
+      "start_time_s": 0.0,
+      "end_time_s": 3.033333,
+      "duration_s": 3.0333,
+      "inbound_signals": [
+        "start_of_file"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.4563,
+        "mean_saturation_0_1": 0.3275,
+        "mean_rms": 0.13895,
+        "mean_motion_px": 3.223,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Holding a golden ball near the golden dragon sculpture's mouth.",
+        "Holding a golden ball near the dragon sculpture's mouth.",
+        "Holding a golden ball near the dragon sculpture's mouth.",
+        "Holding golden ball near dragon mouth.",
+        "Holding golden ball near dragon mouth.",
+        "Holding golden ball near dragon mouth.",
+        "Holding golden ball near dragon mouth.",
+        "Holding golden ball near dragon mouth."
+      ]
+    },
+    {
+      "segment_index": 1,
+      "start_index": 92,
+      "end_index": 247,
+      "start_time_s": 3.066667,
+      "end_time_s": 8.233333,
+      "duration_s": 5.1667,
+      "inbound_signals": [
+        "hard_cut"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.361,
+        "mean_saturation_0_1": 0.3703,
+        "mean_rms": 0.10459,
+        "mean_motion_px": 2.895,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          0,
+          1,
+          3
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Sitting",
+        "Guarding",
+        "Guarding",
+        "Pointing and explaining",
+        "Pointing and explaining",
+        "Pointing and explaining",
+        "Pointing at the golden dragon head on the urn.",
+        "Pointing at the golden dragon head on the urn."
+      ]
+    },
+    {
+      "segment_index": 2,
+      "start_index": 248,
+      "end_index": 398,
+      "start_time_s": 8.266667,
+      "end_time_s": 13.266667,
+      "duration_s": 5.0,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.3037,
+        "mean_saturation_0_1": 0.3548,
+        "mean_rms": 0.12771,
+        "mean_motion_px": 2.701,
+        "character_count_mode": 0,
+        "character_count_distinct": [
+          0,
+          1
+        ]
+      },
+      "ai_described_actions_sample": [
+        "holding mouth open",
+        "holding mouth open",
+        "holding mouth open",
+        "holding mouth open",
+        "holding mouth open",
+        "holding mouth open",
+        "holding mouth open",
+        "holding mouth open"
+      ]
+    },
+    {
+      "segment_index": 3,
+      "start_index": 399,
+      "end_index": 551,
+      "start_time_s": 13.3,
+      "end_time_s": 18.366667,
+      "duration_s": 5.0667,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.5732,
+        "mean_saturation_0_1": 0.253,
+        "mean_rms": 0.12876,
+        "mean_motion_px": 2.597,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          1,
+          2
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Holding mouth open",
+        "Holding mouth open",
+        "Standing in place with open mouth",
+        "Holding pose",
+        "Holding pose",
+        "Standing on balcony during transition",
+        "Standing on balcony",
+        "Standing on balcony"
+      ]
+    },
+    {
+      "segment_index": 4,
+      "start_index": 552,
+      "end_index": 716,
+      "start_time_s": 18.4,
+      "end_time_s": 23.866667,
+      "duration_s": 5.4667,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.3522,
+        "mean_saturation_0_1": 0.4102,
+        "mean_rms": 0.13181,
+        "mean_motion_px": 3.205,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Kneeling on carpet",
+        "Kneeling on carpet",
+        "Kneeling on carpet",
+        "Kneeling on carpet",
+        "Peeking out",
+        "Kneeling on carpet",
+        "Peeking out",
+        "Kneeling on carpet"
+      ]
+    },
+    {
+      "segment_index": 5,
+      "start_index": 717,
+      "end_index": 877,
+      "start_time_s": 23.9,
+      "end_time_s": 29.233333,
+      "duration_s": 5.3333,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.4319,
+        "mean_saturation_0_1": 0.4651,
+        "mean_rms": 0.12419,
+        "mean_motion_px": 1.361,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "ai_described_actions_sample": [
+        "laughing hysterically, leaning backwards",
+        "standing near throne",
+        "sitting at banquet",
+        "sitting at banquet",
+        "sitting at banquet",
+        "crouching",
+        "laughing hysterically, leaning backwards",
+        "standing near throne"
+      ]
+    },
+    {
+      "segment_index": 6,
+      "start_index": 878,
+      "end_index": 1039,
+      "start_time_s": 29.266667,
+      "end_time_s": 34.633333,
+      "duration_s": 5.3667,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.4698,
+        "mean_saturation_0_1": 0.4978,
+        "mean_rms": 0.11414,
+        "mean_motion_px": 1.283,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          1,
+          2,
+          3
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Kneeling",
+        "Standing",
+        "Standing",
+        "Kneeling",
+        "Standing",
+        "Standing",
+        "Kneeling in the courtyard",
+        "Standing and smiling"
+      ]
+    },
+    {
+      "segment_index": 7,
+      "start_index": 1040,
+      "end_index": 1190,
+      "start_time_s": 34.666667,
+      "end_time_s": 39.666667,
+      "duration_s": 5.0,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.3236,
+        "mean_saturation_0_1": 0.5511,
+        "mean_rms": 0.14307,
+        "mean_motion_px": 1.614,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          1
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Looking sideways.",
+        "Standing still.",
+        "Standing still.",
+        "Standing still.",
+        "Standing still.",
+        "Standing still.",
+        "Standing still.",
+        "Standing still, reacting with sweat."
+      ]
+    },
+    {
+      "segment_index": 8,
+      "start_index": 1191,
+      "end_index": 1354,
+      "start_time_s": 39.7,
+      "end_time_s": 45.133333,
+      "duration_s": 5.4333,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.3571,
+        "mean_saturation_0_1": 0.5244,
+        "mean_rms": 0.12342,
+        "mean_motion_px": 1.117,
+        "character_count_mode": 1,
+        "character_count_distinct": [
+          1,
+          2,
+          3
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Standing behind bars.",
+        "Standing behind bars.",
+        "Standing behind bars.",
+        "Standing behind bars.",
+        "Standing behind bars.",
+        "Standing behind bars.",
+        "Standing behind bars.",
+        "Standing behind bars."
+      ]
+    },
+    {
+      "segment_index": 9,
+      "start_index": 1355,
+      "end_index": 1510,
+      "start_time_s": 45.166667,
+      "end_time_s": 50.333333,
+      "duration_s": 5.1667,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.5504,
+        "mean_saturation_0_1": 0.4329,
+        "mean_rms": 0.12882,
+        "mean_motion_px": 2.603,
+        "character_count_mode": 0,
+        "character_count_distinct": [
+          0,
+          1,
+          3
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Holding lantern.",
+        "Watching.",
+        "Watching.",
+        "Holding lantern.",
+        "Watching.",
+        "Watching.",
+        "Holding lantern.",
+        "Watching."
+      ]
+    },
+    {
+      "segment_index": 10,
+      "start_index": 1511,
+      "end_index": 1676,
+      "start_time_s": 50.366667,
+      "end_time_s": 55.866667,
+      "duration_s": 5.5,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.4188,
+        "mean_saturation_0_1": 0.337,
+        "mean_rms": 0.12976,
+        "mean_motion_px": 3.472,
+        "character_count_mode": 0,
+        "character_count_distinct": [
+          0,
+          1
+        ]
+      },
+      "ai_described_actions_sample": [
+        "hanging on a web thread",
+        "hanging on a web thread",
+        "hanging on a web thread",
+        "hanging on a web thread",
+        "hanging on a web thread",
+        "Resting or positioning itself on the bell",
+        "Stationary",
+        "Stationary"
+      ]
+    },
+    {
+      "segment_index": 11,
+      "start_index": 1677,
+      "end_index": 1827,
+      "start_time_s": 55.9,
+      "end_time_s": 60.9,
+      "duration_s": 5.0,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.5476,
+        "mean_saturation_0_1": 0.4278,
+        "mean_rms": 0.1363,
+        "mean_motion_px": 2.81,
+        "character_count_mode": 0,
+        "character_count_distinct": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Looking up",
+        "Looking up",
+        "Looking up",
+        "holding a golden sphere in its mouth",
+        "looking up at the dragon",
+        "holding a golden sphere in its mouth",
+        "looking up at the dragon",
+        "holding golden sphere"
+      ]
+    },
+    {
+      "segment_index": 12,
+      "start_index": 1828,
+      "end_index": 1945,
+      "start_time_s": 60.933333,
+      "end_time_s": 64.833333,
+      "duration_s": 3.9,
+      "inbound_signals": [
+        "audio_energy_shift_>=10dB"
+      ],
+      "label": null,
+      "label_status": "unassigned",
+      "evidence_class": "hypothesis",
+      "measured": {
+        "cuts": 0,
+        "cut_rate_per_s": 0.0,
+        "mean_luma_0_1": 0.5262,
+        "mean_saturation_0_1": 0.4555,
+        "mean_rms": 0.15517,
+        "mean_motion_px": 1.608,
+        "character_count_mode": 0,
+        "character_count_distinct": [
+          0,
+          8
+        ]
+      },
+      "ai_described_actions_sample": [
+        "Holding golden sphere in mouth",
+        "Holding golden sphere in mouth",
+        "Holding sphere",
+        "Holding sphere",
+        "Holding sphere",
+        "Holding sphere",
+        "Holding sphere",
+        "Holding sphere"
+      ]
+    }
+  ],
+  "segmentation_basis": "measured change points only; narrative labels are unassigned",
+  "segmentation_policy": {
+    "min_segment_frames": 150,
+    "min_segment_seconds": 5.0,
+    "raw_boundaries": 333,
+    "boundaries_coalesced": 320,
+    "character_change_min_stable_frames": 10,
+    "audio_energy_shift_threshold_db": 10.0,
+    "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+  },
+  "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+  "narration": {
+    "status": "unavailable",
+    "reason": "no ASR pass has produced word-level transcription for this video"
+  },
+  "coverage": {
+    "interpretations_available": 1945,
+    "canonical_frames": 1946,
+    "audio_intervals_available": 1946,
+    "motion_pairs_available": 1944
+  }
+}

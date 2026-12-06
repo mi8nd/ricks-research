@@ -278,7 +278,26 @@ def main() -> int:
         checks.append(check("ranking.sorted_desc", "pass" if order_ok else "fail",
                             "descending view_count", "descending" if order_ok else "not descending"))
 
-    for entry in ranking.get("ranking", []):
+    selection_p = R / "selected-videos" / "analysis-selection.json"
+    analysed_entries = ranking.get("ranking", [])
+    if selection_p.exists():
+        try:
+            selection = json.loads(selection_p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            selection = {}
+        if selection.get("ranking"):
+            analysed_entries = selection["ranking"]
+            checks.append(check(
+                "selection.analysed_count",
+                "pass" if len(analysed_entries) == 20 else "fail",
+                20, len(analysed_entries),
+                "analysis-selection.json applies the documented replacement of the "
+                "unavailable RVnC1DSfK30; the frozen ranking is not modified."))
+    else:
+        checks.append(check("selection.exists", "fail", "analysis-selection.json",
+                            "absent", "Falling back to the frozen top-20 list."))
+
+    for entry in analysed_entries:
         rep, vchecks = validate_video(entry["video_id"], entry["rank"])
         per_video.append(rep)
         checks.extend(vchecks)

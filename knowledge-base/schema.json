@@ -1,0 +1,332 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ricksclips.research/schema/analysis-schema.json",
+  "title": "Ricks Clips Research Knowledge Base",
+  "description": "Canonical schema for ricks_clips_style_bible.json. Distinguishes measured values, statistical aggregates, AI interpretations, hypotheses and production rules.",
+  "type": "object",
+  "required": ["project", "channel", "ranking", "videos", "cross_video", "production_specification", "validation"],
+  "additionalProperties": true,
+  "$defs": {
+    "unavailable": {
+      "type": "object",
+      "required": ["status", "reason"],
+      "properties": {
+        "status": { "const": "unavailable" },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "measuredNumber": {
+      "type": "object",
+      "required": ["value", "method"],
+      "properties": {
+        "value": { "type": "number" },
+        "units": { "type": "string" },
+        "method": { "type": "string", "minLength": 3 },
+        "confidence": { "$ref": "#/$defs/confidence" },
+        "caveat": { "type": "string" }
+      }
+    },
+    "evidenceClass": {
+      "enum": ["measured", "statistical", "ai_interpretation", "hypothesis", "production_rule"]
+    },
+    "frameRef": {
+      "type": "object",
+      "required": ["video_id", "frame_id", "time_seconds"],
+      "properties": {
+        "video_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
+        "frame_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}_[SC][0-9]{6}$" },
+        "time_seconds": { "type": "number", "minimum": 0 }
+      }
+    },
+    "videoId": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "sourceProvenance": {
+      "type": "object",
+      "required": ["method", "collected_at_utc"],
+      "properties": {
+        "method": { "type": "string" },
+        "collected_at_utc": { "type": "string" },
+        "tool": { "type": "string" },
+        "tool_version": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "videoMetadata": {
+      "type": "object",
+      "required": ["video_id", "url", "title", "view_count", "duration_seconds", "published_at"],
+      "properties": {
+        "video_id": { "$ref": "#/$defs/videoId" },
+        "url": { "type": "string" },
+        "title": { "type": ["string", "null"] },
+        "description": { "type": ["string", "null"] },
+        "published_at": { "type": ["string", "null"] },
+        "duration_seconds": { "type": ["number", "null"] },
+        "view_count": { "type": ["integer", "null"] },
+        "like_count": { "type": ["integer", "null"] },
+        "comment_count": { "type": ["integer", "null"] },
+        "source_resolution": { "type": ["string", "null"] },
+        "original_fps": { "type": ["number", "null"] },
+        "original_audio": { "type": ["object", "null"] },
+        "rank": { "type": "integer", "minimum": 1 },
+        "metadata_collected_at_utc": { "type": ["string", "null"] }
+      }
+    },
+    "frameMetricRecord": {
+      "type": "object",
+      "required": ["source_frame_id", "source_frame_index", "source", "color", "brightness", "quality", "outlines", "scene"],
+      "properties": {
+        "source_frame_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}_S[0-9]{6}$" },
+        "source_frame_index": { "type": "integer", "minimum": 0 },
+        "source": { "const": "measured" },
+        "color": { "type": "object" },
+        "brightness": { "type": "object" },
+        "quality": { "type": "object" },
+        "outlines": { "type": "object" },
+        "scene": { "type": "object" }
+      }
+    },
+    "interpretationRecord": {
+      "type": "object",
+      "required": ["frame_id", "source_frame_index", "time_seconds", "source", "provider", "model", "scene_description", "confidence"],
+      "properties": {
+        "frame_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}_S[0-9]{6}$" },
+        "source_frame_index": { "type": "integer", "minimum": 0 },
+        "time_seconds": { "type": "number", "minimum": 0 },
+        "canonical_indices": { "type": "array", "items": { "type": "integer", "minimum": 0 } },
+        "source": { "const": "ai_interpretation" },
+        "provider": { "type": "string", "minLength": 1 },
+        "model": { "type": "string", "minLength": 1 },
+        "scene_description": { "type": "string", "minLength": 20 },
+        "character_count": { "type": "integer", "minimum": 0 },
+        "confidence": { "$ref": "#/$defs/confidence" }
+      }
+    },
+    "audioIntervalRecord": {
+      "type": "object",
+      "required": ["audio_interval_id", "canonical_index", "time_start_s", "time_end_s", "rms", "peak"],
+      "properties": {
+        "audio_interval_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}_A[0-9]{6}$" },
+        "canonical_index": { "type": "integer", "minimum": 0 },
+        "time_start_s": { "type": "number", "minimum": 0 },
+        "time_end_s": { "type": "number", "minimum": 0 },
+        "rms": { "type": "number", "minimum": 0 },
+        "rms_dbfs": { "type": "number" },
+        "peak": { "type": "number", "minimum": 0 },
+        "peak_dbfs": { "type": "number" },
+        "spectral_centroid_hz": { "type": "number", "minimum": 0 },
+        "spectral_rolloff85_hz": { "type": "number", "minimum": 0 },
+        "transient": { "type": "boolean" },
+        "silence": { "type": "boolean" },
+        "method": { "type": "string" }
+      }
+    },
+    "motionPairRecord": {
+      "type": "object",
+      "required": ["pair_id", "from_source_frame_id", "to_source_frame_id", "flow", "global_motion", "camera_vs_scene"],
+      "properties": {
+        "pair_id": { "type": "string" },
+        "from_source_frame_id": { "type": "string" },
+        "to_source_frame_id": { "type": "string" },
+        "flow": { "type": "object" },
+        "global_motion": { "type": "object" },
+        "local_motion": { "type": "object" },
+        "cut_evidence": { "type": "object" },
+        "camera_vs_scene": {
+          "type": "object",
+          "required": ["verdict", "uncertainty_reason"],
+          "properties": {
+            "verdict": { "enum": ["static", "global_coherent", "local_motion_dominant", "mixed", "indeterminate"] },
+            "uncertainty_reason": { "type": "string", "minLength": 5 },
+            "confidence": { "$ref": "#/$defs/confidence" }
+          }
+        }
+      }
+    },
+    "storyStage": {
+      "type": "object",
+      "required": ["stage_id", "label", "present", "start_time_s", "end_time_s"],
+      "properties": {
+        "stage_id": { "type": "string" },
+        "label": { "type": "string" },
+        "present": { "type": "boolean" },
+        "start_time_s": { "type": ["number", "null"] },
+        "end_time_s": { "type": ["number", "null"] },
+        "start_frame_id": { "type": ["string", "null"] },
+        "end_frame_id": { "type": ["string", "null"] },
+        "narration": { "type": ["string", "null"] },
+        "visual_composition": { "type": ["string", "null"] },
+        "camera_behaviour": { "type": ["string", "null"] },
+        "narrative_purpose": { "type": ["string", "null"] },
+        "transition": { "type": ["string", "null"] },
+        "evidence_class": { "$ref": "#/$defs/evidenceClass" }
+      }
+    },
+    "productionRule": {
+      "type": "object",
+      "required": ["rule_id", "category", "statement", "evidence_class", "support"],
+      "properties": {
+        "rule_id": { "type": "string" },
+        "category": {
+          "enum": ["character_proportions", "character_design", "character_animation", "environment",
+                   "materials", "textures", "lighting", "shadows", "outlines", "camera",
+                   "colour_grading", "sound_design", "narration", "story_structure",
+                   "transitions", "timing"]
+        },
+        "statement": { "type": "string", "minLength": 10 },
+        "evidence_class": { "$ref": "#/$defs/evidenceClass" },
+        "support": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/frameRef" }
+        },
+        "observed_in_videos": { "type": "integer", "minimum": 1 },
+        "mandatory": { "type": "boolean" },
+        "counter_examples": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["expected_frames", "extracted_frames", "analyzed_frames", "interpreted_frames", "missing_frames"],
+      "properties": {
+        "expected_frames": { "type": "integer", "minimum": 0 },
+        "extracted_frames": { "type": "integer", "minimum": 0 },
+        "analyzed_frames": { "type": "integer", "minimum": 0 },
+        "interpreted_frames": { "type": "integer", "minimum": 0 },
+        "missing_frames": { "type": "integer", "minimum": 0 },
+        "audio_intervals_expected": { "type": "integer", "minimum": 0 },
+        "audio_intervals_present": { "type": "integer", "minimum": 0 },
+        "missing_audio_intervals": { "type": "integer", "minimum": 0 }
+      }
+    }
+  },
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["name", "version", "generated_at_utc", "authorization"],
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "generated_at_utc": { "type": "string" },
+        "authorization": {
+          "type": "object",
+          "required": ["DEMO_AUTHORIZED", "ANIMATION_PRODUCTION_UNLOCKED", "RESEARCH_COMPLETE"],
+          "properties": {
+            "DEMO_AUTHORIZED": { "const": false },
+            "ANIMATION_PRODUCTION_UNLOCKED": { "type": "boolean" },
+            "RESEARCH_COMPLETE": { "type": "boolean" },
+            "PAID_SERVICES_AUTHORIZED": { "type": "boolean" }
+          }
+        },
+        "tool_versions": { "type": "object" },
+        "processing_dates": { "type": "object" },
+        "source_provenance": { "$ref": "#/$defs/sourceProvenance" }
+      }
+    },
+    "channel": {
+      "type": "object",
+      "required": ["handle", "url", "channel_id"],
+      "properties": {
+        "handle": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] },
+        "channel_id": { "type": ["string", "null"] },
+        "inventory_snapshot": { "type": "object" }
+      }
+    },
+    "ranking": {
+      "type": "object",
+      "required": ["method", "snapshot_at_utc", "selected_count", "entries"],
+      "properties": {
+        "method": { "type": "object" },
+        "snapshot_at_utc": { "type": "string" },
+        "selected_count": { "type": "integer", "minimum": 1 },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/videoMetadata" }
+        },
+        "completeness_note": { "type": "string" }
+      }
+    },
+    "videos": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["metadata", "coverage", "analysis_status"],
+        "properties": {
+          "metadata": { "$ref": "#/$defs/videoMetadata" },
+          "media_inspection": { "type": "object" },
+          "story_structure": { "type": ["object", "null"] },
+          "audio_analysis": { "type": ["object", "null"] },
+          "visual_analysis": { "type": ["object", "null"] },
+          "motion_analysis": { "type": ["object", "null"] },
+          "frame_data": {
+            "type": "object",
+            "properties": {
+              "metrics_file": { "type": ["string", "null"] },
+              "interpretations_file": { "type": ["string", "null"] },
+              "canonical_timeline_file": { "type": ["string", "null"] },
+              "audio_intervals_file": { "type": ["string", "null"] },
+              "motion_pairs_file": { "type": ["string", "null"] },
+              "counts": { "$ref": "#/$defs/coverage" }
+            }
+          },
+          "coverage": { "$ref": "#/$defs/coverage" },
+          "analysis_status": {
+            "type": "object",
+            "required": ["stage_states"],
+            "properties": {
+              "stage_states": {
+                "type": "object",
+                "additionalProperties": { "enum": ["complete", "partial", "pending", "blocked", "failed", "unavailable"] }
+              },
+              "limitations": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "cross_video": {
+      "type": "object",
+      "required": ["method", "sample_size"],
+      "properties": {
+        "method": { "type": "string" },
+        "sample_size": { "type": "integer", "minimum": 1 },
+        "descriptive_statistics": { "type": "object" },
+        "shared_patterns": { "type": "array", "items": { "type": "object" } },
+        "outliers": { "type": "array", "items": { "type": "object" } },
+        "correlations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "feature": { "type": "string" },
+              "metric": { "type": "string" },
+              "coefficient": { "type": "number" },
+              "n": { "type": "integer" },
+              "causation_claimed": { "const": false }
+            }
+          }
+        },
+        "causation_note": { "type": "string" }
+      }
+    },
+    "production_specification": {
+      "type": "object",
+      "properties": {
+        "rules": { "type": "array", "items": { "$ref": "#/$defs/productionRule" } },
+        "unvalidated_assumptions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": ["overall_status", "coverage"],
+      "properties": {
+        "overall_status": { "enum": ["pass", "fail", "incomplete"] },
+        "coverage": { "$ref": "#/$defs/coverage" },
+        "checks": { "type": "array", "items": { "type": "object" } }
+      }
+    }
+  }
+}

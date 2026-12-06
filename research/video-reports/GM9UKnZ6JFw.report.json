@@ -1,0 +1,672 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-06T17:41:20Z",
+  "video_id": "GM9UKnZ6JFw",
+  "rank": 8,
+  "status": "complete",
+  "missing": [],
+  "metadata": {
+    "title": "What the Grave Bell Really Meant",
+    "url": "https://www.youtube.com/shorts/GM9UKnZ6JFw",
+    "published_at": "20261024",
+    "view_count": 14129954,
+    "like_count": 297983,
+    "comment_count": 686,
+    "duration_seconds": 60,
+    "source_resolution": "1080x1920",
+    "original_fps": 30.0,
+    "rank": 8,
+    "original_rank": 8
+  },
+  "coverage": {
+    "source_frames_expected": 1785,
+    "source_frames_extracted": 1785,
+    "canonical_positions_expected": 1786,
+    "canonical_positions_present": 1786,
+    "numeric_metric_records": 1785,
+    "ai_interpretation_records": 1785,
+    "audio_intervals_expected": 1787,
+    "audio_intervals_present": 1787,
+    "motion_pairs_expected": 1784,
+    "motion_pairs_present": 1784,
+    "story_segments": 13,
+    "contact_sheet_pages": 30
+  },
+  "visual": {
+    "evidence_class": "measured",
+    "mean_luma_0_1": 0.4081,
+    "mean_saturation_0_1": 0.5246,
+    "mean_sharpness_laplacian_variance": 10536.9694,
+    "mean_canny_edge_fraction": 0.0306,
+    "mean_warm_fraction": 0.4511,
+    "mean_cool_fraction": 0.4275,
+    "mean_dark_pixel_fraction": 0.3129,
+    "mean_outline_thickness_px": 41.5268,
+    "luma_note": "display-referred, not photometric"
+  },
+  "ai_interpretation": {
+    "evidence_class": "ai_interpretation",
+    "provider": "google",
+    "model": "google/gemini-3.5-flash-lite",
+    "mean_confidence": 0.9957,
+    "character_count_distribution": {
+      "1": 932,
+      "0": 377,
+      "2": 207,
+      "3": 193,
+      "4": 41,
+      "14": 23,
+      "12": 6,
+      "9": 3,
+      "8": 1,
+      "10": 1,
+      "11": 1
+    },
+    "samples": [
+      {
+        "frame_id": "GM9UKnZ6JFw_S000000",
+        "time_seconds": 0.0,
+        "scene_description": "An animated scene in a graveyard at sunset. Two cartoon men stand near an open grave and a dirt mound. One man is inside or near the grave holding a string attached to a bell on a wooden post.",
+        "character_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "GM9UKnZ6JFw_S000446",
+        "time_seconds": 14.867,
+        "scene_description": "Character sitting in bed with text overlay 'the wind.'.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "GM9UKnZ6JFw_S000924",
+        "time_seconds": 30.8,
+        "scene_description": "Camera pan settles completely on the door and shovel.",
+        "character_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "GM9UKnZ6JFw_S001338",
+        "time_seconds": 44.6,
+        "scene_description": "Continuation of celebration.",
+        "character_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "frame_id": "GM9UKnZ6JFw_S001727",
+        "time_seconds": 57.567,
+        "scene_description": "Character holding shovel, mound in foreground, text overlay 'him.'",
+        "character_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "narration": {
+      "status": "unavailable",
+      "reason": "no ASR pass has produced word-level transcription for this video"
+    }
+  },
+  "audio": {
+    "evidence_class": "measured",
+    "status": "complete",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "energy": {
+      "mean_rms": 0.124224,
+      "mean_rms_dbfs": -18.116,
+      "peak_amplitude": 0.782329,
+      "peak_dbfs": -2.132,
+      "loudness_range_dbfs": 23.001
+    },
+    "silence": {
+      "silent_intervals": 9,
+      "silent_fraction": 0.005,
+      "threshold_linear_rms": 0.01,
+      "threshold_dbfs": -40.0
+    },
+    "transients": {
+      "transient_intervals": 107,
+      "transient_rate_per_s": 1.797,
+      "adaptive_threshold": 0.094028
+    },
+    "tempo_bpm": 119.68,
+    "voice": {
+      "status": "unavailable",
+      "reason": "no ASR pass has been run for this video yet; transcription must come from a real speech-recognition model, so it is left explicitly unavailable rather than guessed"
+    }
+  },
+  "motion": {
+    "evidence_class": "measured",
+    "shots_detected": 3,
+    "hard_cuts": 2,
+    "cut_rate_per_s": 0.034,
+    "mean_flow_px": 2.7979,
+    "median_flow_px": 1.556,
+    "mean_local_residual_px": 2.7417,
+    "median_local_residual_px": 1.4973,
+    "camera_vs_scene_verdicts": {
+      "local_motion_dominant": 1742,
+      "mixed": 10,
+      "global_coherent": 2,
+      "static": 30
+    },
+    "method_note": "flow pixels are display-space at the analysis width; camera-vs-object separation is uncertain for flat 2-D art"
+  },
+  "story": {
+    "evidence_class": "hypothesis",
+    "segmentation_basis": "measured change points only; narrative labels are unassigned",
+    "segmentation_policy": {
+      "min_segment_frames": 150,
+      "min_segment_seconds": 5.0,
+      "raw_boundaries": 294,
+      "boundaries_coalesced": 281,
+      "character_change_min_stable_frames": 10,
+      "audio_energy_shift_threshold_db": 10.0,
+      "note": "hard cuts are never coalesced; other change points closer than 5.0 s to the previous kept boundary are merged into the preceding segment"
+    },
+    "labeling_note": "Segment labels must be supplied by a story pass that reads the narration and frame interpretations. Until then every segment is evidence_class 'hypothesis' and no structural rule may be derived from it.",
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_index": 0,
+        "end_index": 151,
+        "start_time_s": 0.0,
+        "end_time_s": 5.033333,
+        "duration_s": 5.0333,
+        "inbound_signals": [
+          "start_of_file"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3929,
+          "mean_saturation_0_1": 0.6037,
+          "mean_rms": 0.13336,
+          "mean_motion_px": 6.691,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding a bell pull string.",
+          "Resting hand on the other man's shoulder.",
+          "Holding bell string.",
+          "Standing beside grave.",
+          "Holding bell string.",
+          "Standing beside grave.",
+          "Holding bell string",
+          "Hand on shoulder"
+        ]
+      },
+      {
+        "segment_index": 1,
+        "start_index": 152,
+        "end_index": 311,
+        "start_time_s": 5.066667,
+        "end_time_s": 10.366667,
+        "duration_s": 5.3,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3954,
+          "mean_saturation_0_1": 0.528,
+          "mean_rms": 0.10672,
+          "mean_motion_px": 1.039,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Waking up",
+          "Observing",
+          "Waking up",
+          "Observing",
+          "Realizing situation",
+          "Observing",
+          "Realizing situation",
+          "Observing"
+        ]
+      },
+      {
+        "segment_index": 2,
+        "start_index": 312,
+        "end_index": 467,
+        "start_time_s": 10.4,
+        "end_time_s": 15.566667,
+        "duration_s": 5.1667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3396,
+          "mean_saturation_0_1": 0.5869,
+          "mean_rms": 0.1304,
+          "mean_motion_px": 2.618,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "sitting up",
+          "sitting up in bed",
+          "sitting up in bed",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting",
+          "sitting"
+        ]
+      },
+      {
+        "segment_index": 3,
+        "start_index": 468,
+        "end_index": 639,
+        "start_time_s": 15.6,
+        "end_time_s": 21.3,
+        "duration_s": 5.7,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.437,
+          "mean_saturation_0_1": 0.499,
+          "mean_rms": 0.12522,
+          "mean_motion_px": 2.631,
+          "character_count_mode": 3,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Resting.",
+          "Resting.",
+          "Resting.",
+          "Resting.",
+          "Resting.",
+          "Resting.",
+          "Resting.",
+          "Resting."
+        ]
+      },
+      {
+        "segment_index": 4,
+        "start_index": 640,
+        "end_index": 799,
+        "start_time_s": 21.333333,
+        "end_time_s": 26.633333,
+        "duration_s": 5.3,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4646,
+          "mean_saturation_0_1": 0.5016,
+          "mean_rms": 0.11761,
+          "mean_motion_px": 1.142,
+          "character_count_mode": 3,
+          "character_count_distinct": [
+            2,
+            3,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Standing on porch near shovel",
+          "Holding lantern on porch",
+          "Standing observing in background",
+          "Standing on porch near shovel",
+          "Holding lantern on porch",
+          "Standing observing in background",
+          "Standing",
+          "Holding lantern"
+        ]
+      },
+      {
+        "segment_index": 5,
+        "start_index": 800,
+        "end_index": 965,
+        "start_time_s": 26.666667,
+        "end_time_s": 32.166667,
+        "duration_s": 5.5,
+        "inbound_signals": [
+          "character_count_change"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.2556,
+          "mean_saturation_0_1": 0.6335,
+          "mean_rms": 0.13875,
+          "mean_motion_px": 3.1,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Sitting and holding money",
+          "Standing in doorway",
+          "Holding lantern",
+          "Standing",
+          "Sitting",
+          "Standing",
+          "Holding lantern",
+          "Standing"
+        ]
+      },
+      {
+        "segment_index": 6,
+        "start_index": 966,
+        "end_index": 1115,
+        "start_time_s": 32.2,
+        "end_time_s": 37.166667,
+        "duration_s": 4.9667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3127,
+          "mean_saturation_0_1": 0.5181,
+          "mean_rms": 0.10666,
+          "mean_motion_px": 2.452,
+          "character_count_mode": 0,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding teacup and speaking.",
+          "Holding teacup and speaking.",
+          "Holding teacup.",
+          "Holding teacup.",
+          "Holding teacup.",
+          "Holding teacup.",
+          "Holding teacup.",
+          "Holding teacup."
+        ]
+      },
+      {
+        "segment_index": 7,
+        "start_index": 1116,
+        "end_index": 1176,
+        "start_time_s": 37.2,
+        "end_time_s": 39.2,
+        "duration_s": 2.0,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4213,
+          "mean_saturation_0_1": 0.3794,
+          "mean_rms": 0.14019,
+          "mean_motion_px": 5.482,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            9,
+            10
+          ]
+        },
+        "ai_described_actions_sample": [
+          "holding a bell",
+          "holding a bell",
+          "ringing a bell",
+          "holding bell",
+          "holding bell",
+          "holding bell",
+          "holding bell",
+          "holding bell"
+        ]
+      },
+      {
+        "segment_index": 8,
+        "start_index": 1177,
+        "end_index": 1181,
+        "start_time_s": 39.233333,
+        "end_time_s": 39.366667,
+        "duration_s": 0.1333,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 1,
+          "cut_rate_per_s": 7.5,
+          "mean_luma_0_1": 0.5606,
+          "mean_saturation_0_1": 0.4837,
+          "mean_rms": 0.08029,
+          "mean_motion_px": 11.983,
+          "character_count_mode": 12,
+          "character_count_distinct": [
+            10,
+            11,
+            12
+          ]
+        },
+        "ai_described_actions_sample": []
+      },
+      {
+        "segment_index": 9,
+        "start_index": 1182,
+        "end_index": 1340,
+        "start_time_s": 39.4,
+        "end_time_s": 44.666667,
+        "duration_s": 5.2667,
+        "inbound_signals": [
+          "hard_cut"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 2,
+          "cut_rate_per_s": 0.38,
+          "mean_luma_0_1": 0.4911,
+          "mean_saturation_0_1": 0.5576,
+          "mean_rms": 0.13181,
+          "mean_motion_px": 5.243,
+          "character_count_mode": 2,
+          "character_count_distinct": [
+            0,
+            1,
+            2,
+            12,
+            14
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding certificate of death",
+          "Holding certificate",
+          "Holding certificate",
+          "Holding certificate",
+          "Pointing",
+          "Pointing",
+          "Holding bribe",
+          "Holding documents"
+        ]
+      },
+      {
+        "segment_index": 10,
+        "start_index": 1341,
+        "end_index": 1505,
+        "start_time_s": 44.7,
+        "end_time_s": 50.166667,
+        "duration_s": 5.4667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.3091,
+          "mean_saturation_0_1": 0.5781,
+          "mean_rms": 0.1195,
+          "mean_motion_px": 1.761,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1,
+            2
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Idle",
+          "Celebrating",
+          "Idle",
+          "Celebrating",
+          "Idle",
+          "Celebrating",
+          "Holding a teacup and saucer while standing still.",
+          "Bouncing/jumping across the garden bed."
+        ]
+      },
+      {
+        "segment_index": 11,
+        "start_index": 1506,
+        "end_index": 1661,
+        "start_time_s": 50.2,
+        "end_time_s": 55.366667,
+        "duration_s": 5.1667,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.4635,
+          "mean_saturation_0_1": 0.4538,
+          "mean_rms": 0.1327,
+          "mean_motion_px": 1.162,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            0,
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Sitting.",
+          "Sitting.",
+          "Sitting.",
+          "Sitting quietly.",
+          "Sitting quietly.",
+          "Sitting.",
+          "Sitting.",
+          "Sitting."
+        ]
+      },
+      {
+        "segment_index": 12,
+        "start_index": 1662,
+        "end_index": 1785,
+        "start_time_s": 55.4,
+        "end_time_s": 59.5,
+        "duration_s": 4.1,
+        "inbound_signals": [
+          "audio_energy_shift_>=10dB"
+        ],
+        "label": null,
+        "label_status": "unassigned",
+        "evidence_class": "hypothesis",
+        "measured": {
+          "cuts": 0,
+          "cut_rate_per_s": 0.0,
+          "mean_luma_0_1": 0.6767,
+          "mean_saturation_0_1": 0.3215,
+          "mean_rms": 0.11762,
+          "mean_motion_px": 1.455,
+          "character_count_mode": 1,
+          "character_count_distinct": [
+            1
+          ]
+        },
+        "ai_described_actions_sample": [
+          "Holding position.",
+          "Holding position.",
+          "Holding position.",
+          "Holding papers.",
+          "Holding papers.",
+          "Holding papers.",
+          "Holding papers.",
+          "Holding papers."
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "metadata_ffprobe": "research/metadata/GM9UKnZ6JFw.ffprobe.json",
+    "canonical_timeline": "research/extracted-frames/GM9UKnZ6JFw/canonical-timeline.jsonl",
+    "frame_manifest": "research/extracted-frames/GM9UKnZ6JFw/frames.manifest.jsonl",
+    "frame_metrics": "research/frame-metrics/GM9UKnZ6JFw.metrics.jsonl",
+    "frame_interpretations": "research/frame-interpretations/GM9UKnZ6JFw.interpretations.jsonl",
+    "audio_intervals": "research/extracted-audio/GM9UKnZ6JFw.intervals.jsonl",
+    "motion_pairs": "research/motion-analysis/GM9UKnZ6JFw.pairs.jsonl",
+    "motion_shots": "research/motion-analysis/GM9UKnZ6JFw.shots.json",
+    "story_structure": "research/storytelling/GM9UKnZ6JFw.structure.json"
+  },
+  "limitations": [
+    "Luminance is display-referred, not a photometric measurement.",
+    "Camera-vs-object motion is indeterminate in flat 2-D art.",
+    "Narration/word timings are unavailable without an ASR pass.",
+    "Narrative segment labels are unassigned; boundaries are measured change points."
+  ]
+}

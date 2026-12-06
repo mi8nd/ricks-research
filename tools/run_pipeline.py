@@ -37,10 +37,12 @@ LOGS = PROJECT_ROOT / "logs"
 R = PROJECT_ROOT / "research"
 STATE = LOGS / "pipeline-state.json"
 
-STAGE_ORDER = [
+PER_VIDEO_STAGES = [
     "inspect", "frames", "audio_extract", "sheets",
     "metrics", "interpret", "audio_analyze", "motion", "story",
 ]
+GLOBAL_STAGES = ["cross", "master", "reports", "validate"]
+STAGE_ORDER = PER_VIDEO_STAGES + GLOBAL_STAGES
 
 # Hard ceiling per stage so a wedged decoder or provider can never run forever.
 STAGE_TIMEOUTS = {
@@ -53,6 +55,10 @@ STAGE_TIMEOUTS = {
     "audio_analyze": 1800,
     "motion": 3 * 3600,
     "story": 1800,
+    "cross": 3600,
+    "master": 6 * 3600,
+    "reports": 3600,
+    "validate": 3600,
 }
 
 
@@ -301,6 +307,8 @@ def run_global(stage: str) -> int:
         rc, _ = run(["tools/json-builder/cross_video.py"], "stage11-cross.log")
     elif stage == "master":
         rc, _ = run(["tools/json-builder/build_master.py"], "stage12-master.log")
+    elif stage == "reports":
+        rc, _ = run(["tools/json-builder/build_video_reports.py"], "stage12b-reports.log")
     elif stage == "validate":
         rc, _ = run(["tools/quality-control/validate.py"], "stage13-validate.log")
     elif stage == "ranking":
@@ -321,7 +329,7 @@ def _run_progress_tool(health: bool = False) -> int:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", default="all",
-                    choices=["all", "ranking", *STAGE_ORDER, "cross", "master", "validate",
+                    choices=["all", "ranking", *STAGE_ORDER,
                              "status", "progress", "health"])
     ap.add_argument("--video", nargs="*")
     args = ap.parse_args()
@@ -360,7 +368,7 @@ def main() -> None:
                   error=None if rc == 0 else f"rc={rc}")
         sys.exit(rc)
 
-    if args.stage in ("cross", "master", "validate"):
+    if args.stage in ("cross", "master", "reports", "validate"):
         set_state(status="running", pid=os.getpid(), run_started_at_utc=now_utc(),
                   stage=args.stage, stage_index=STAGE_ORDER.index(args.stage) + 1,
                   stage_total=len(STAGE_ORDER), video_id=None, child_pid=None)
@@ -371,7 +379,7 @@ def main() -> None:
         sys.exit(rc)
 
     vids = args.video or video_ids()
-    stages = STAGE_ORDER if args.stage == "all" else [args.stage]
+    stages = PER_VIDEO_STAGES if args.stage == "all" else [args.stage]
     failures = []
     set_state(status="running", pid=os.getpid(), run_started_at_utc=now_utc(),
               stage=None, stage_index=None, stage_total=len(stages),

@@ -1,0 +1,795 @@
+{
+  "generated_at_utc": "2026-12-06T16:09:46Z",
+  "rules": [
+    {
+      "rule_id": "PR-001",
+      "category": "timing",
+      "statement": "Typical duration is about one minute: median 60.5s, p10 45.0s, p90 65.2s, range 39.0-100.0s.",
+      "evidence_class": "statistical",
+      "confidence": 0.9,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "eQR3pgMiUF0",
+          "frame_id": "eQR3pgMiUF0_S000000",
+          "canonical_frame_id": "eQR3pgMiUF0_C000000",
+          "time_seconds": 0.0,
+          "note": "duration 45s (target 45.0s)"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000000",
+          "canonical_frame_id": "0m6G8pDtzNs_C000000",
+          "time_seconds": 0.0,
+          "note": "duration 61s (target 60.5s)"
+        },
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S000000",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C000000",
+          "time_seconds": 0.0,
+          "note": "duration 65s (target 65.2s)"
+        }
+      ],
+      "measurement": {
+        "n": 20,
+        "mean": 59.85,
+        "median": 60.5,
+        "stdev": 12.03443,
+        "p10": 45.0,
+        "p90": 65.2,
+        "min": 39,
+        "max": 100
+      },
+      "caveat": "Descriptive observation across the analysed sample; not a causal claim."
+    },
+    {
+      "rule_id": "PR-002",
+      "category": "transitions",
+      "statement": "Editing is sparse: median 2.5 shots per Short (p10 1.0, p90 4.7); median hard-cut rate 0.0285/s; 5/20 videos contain no hard cut.",
+      "evidence_class": "measured",
+      "confidence": 0.85,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S001518",
+          "canonical_frame_id": "7xS87iActkU_C001518",
+          "time_seconds": 50.6,
+          "note": "hard cut at 50.6s (hist distance 0.3516729169218229)"
+        },
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S001519",
+          "canonical_frame_id": "7xS87iActkU_C001520",
+          "time_seconds": 50.666667,
+          "note": "hard cut at 50.634s (hist distance 0.3536871650126105)"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000238",
+          "canonical_frame_id": "0m6G8pDtzNs_C000238",
+          "time_seconds": 7.933333,
+          "note": "hard cut at 7.933s (hist distance 0.46654398349793513)"
+        }
+      ],
+      "measurement": {
+        "shots": {
+          "n": 20,
+          "mean": 3.6,
+          "median": 2.5,
+          "stdev": 4.50999,
+          "p10": 1.0,
+          "p90": 4.7,
+          "min": 1,
+          "max": 21
+        },
+        "cut_rate_per_s": {
+          "n": 20,
+          "mean": 0.0427,
+          "median": 0.0285,
+          "stdev": 0.07302,
+          "p10": 0.0,
+          "p90": 0.0612,
+          "min": 0.0,
+          "max": 0.328
+        },
+        "videos_without_hard_cut": 5
+      },
+      "caveat": "Descriptive observation across the analysed sample; not a causal claim."
+    },
+    {
+      "rule_id": "PR-003",
+      "category": "camera",
+      "statement": "Camera/scene motion is mostly small: median optical-flow magnitude 2.656 px per source-frame interval (p10 1.432, p90 4.076) at 480 px analysis width. Motion vectors combine camera and object movement; the split is indeterminate in flat 2-D art.",
+      "evidence_class": "measured",
+      "confidence": 0.75,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S001803",
+          "canonical_frame_id": "7xS87iActkU_C001803",
+          "time_seconds": 60.1,
+          "note": "flow mean 3.064 px per frame interval"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000105",
+          "canonical_frame_id": "0m6G8pDtzNs_C000105",
+          "time_seconds": 3.5,
+          "note": "flow mean 1.736 px per frame interval"
+        },
+        {
+          "video_id": "Mz72MuPgnGY",
+          "frame_id": "Mz72MuPgnGY_S000517",
+          "canonical_frame_id": "Mz72MuPgnGY_C000517",
+          "time_seconds": 17.233333,
+          "note": "flow mean 1.721 px per frame interval"
+        }
+      ],
+      "measurement": {
+        "n": 20,
+        "mean": 2.71757,
+        "median": 2.6558,
+        "stdev": 1.01959,
+        "p10": 1.43216,
+        "p90": 4.07554,
+        "min": 0.4609,
+        "max": 4.698
+      },
+      "caveat": "Flow is measured in display pixels at a reduced analysis width, not in physical camera units; camera-vs-object separation is low confidence."
+    },
+    {
+      "rule_id": "PR-004",
+      "category": "lighting",
+      "statement": "Display-referred mean luma is centred at 0.435 (p10 0.380, p90 0.524); warm-hue fraction median 0.511. Key and fill are typically bright and warm, not low-key.",
+      "evidence_class": "statistical",
+      "confidence": 0.8,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "LUGcyIwlcto",
+          "frame_id": "LUGcyIwlcto_S001640",
+          "canonical_frame_id": "LUGcyIwlcto_C000820",
+          "time_seconds": 27.333333,
+          "note": "luma=0.4353 (target 0.4353)"
+        },
+        {
+          "video_id": "QlDPMzGmYac",
+          "frame_id": "QlDPMzGmYac_S001093",
+          "canonical_frame_id": "QlDPMzGmYac_C001093",
+          "time_seconds": 36.433333,
+          "note": "luma=0.4353 (target 0.4353)"
+        },
+        {
+          "video_id": "LC8hYwUZ-kU",
+          "frame_id": "LC8hYwUZ-kU_S000641",
+          "canonical_frame_id": "LC8hYwUZ-kU_C000641",
+          "time_seconds": 21.366667,
+          "note": "luma=0.4353 (target 0.4353)"
+        }
+      ],
+      "measurement": {
+        "luma_0_1": {
+          "n": 20,
+          "mean": 0.44415,
+          "median": 0.4353,
+          "stdev": 0.07511,
+          "p10": 0.38049,
+          "p90": 0.52357,
+          "min": 0.2537,
+          "max": 0.5935
+        },
+        "warm_fraction": {
+          "n": 20,
+          "mean": 0.52628,
+          "median": 0.5115,
+          "stdev": 0.16812,
+          "p10": 0.33354,
+          "p90": 0.70442,
+          "min": 0.2177,
+          "max": 0.9381
+        }
+      },
+      "caveat": "Luma is computed from rendered sRGB pixels; it is not a photometric light measurement."
+    },
+    {
+      "rule_id": "PR-005",
+      "category": "lighting",
+      "statement": "AI descriptions corroborate warm lighting in 11572/38912 source frames (20 videos) and daylight in 10328/38912 frames.",
+      "evidence_class": "ai_interpretation",
+      "confidence": 0.65,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S000000",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C000000",
+          "time_seconds": 0.0,
+          "note": "AI description hit 'lighting_warm' (confidence 1.00)"
+        },
+        {
+          "video_id": "TgyHSIttwdM",
+          "frame_id": "TgyHSIttwdM_S000192",
+          "canonical_frame_id": "TgyHSIttwdM_C000192",
+          "time_seconds": 6.4,
+          "note": "AI description hit 'lighting_warm' (confidence 1.00)"
+        }
+      ],
+      "measurement": {
+        "warm_frames": 11572,
+        "daylight_frames": 10328,
+        "total_frames": 38912
+      },
+      "caveat": "AI interpretation of appearance, not a measurement of light sources."
+    },
+    {
+      "rule_id": "PR-006",
+      "category": "colour_grading",
+      "statement": "Mean saturation is moderate and tightly grouped: median 0.455 (p10 0.356, p90 0.527). Grading avoids both fully desaturated and neon-pushed looks.",
+      "evidence_class": "statistical",
+      "confidence": 0.8,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "HxqtHI62otM",
+          "frame_id": "HxqtHI62otM_S000028",
+          "canonical_frame_id": "HxqtHI62otM_C000028",
+          "time_seconds": 0.933333,
+          "note": "sat=0.4548 (target 0.4548)"
+        },
+        {
+          "video_id": "lnYLIWP2l-I",
+          "frame_id": "lnYLIWP2l-I_S001360",
+          "canonical_frame_id": "lnYLIWP2l-I_C001361",
+          "time_seconds": 45.366667,
+          "note": "sat=0.4548 (target 0.4548)"
+        },
+        {
+          "video_id": "LC8hYwUZ-kU",
+          "frame_id": "LC8hYwUZ-kU_S000744",
+          "canonical_frame_id": "LC8hYwUZ-kU_C000744",
+          "time_seconds": 24.8,
+          "note": "sat=0.4548 (target 0.4548)"
+        }
+      ],
+      "measurement": {
+        "n": 20,
+        "mean": 0.45376,
+        "median": 0.4548,
+        "stdev": 0.08237,
+        "p10": 0.35599,
+        "p90": 0.52715,
+        "min": 0.2864,
+        "max": 0.6525
+      },
+      "caveat": "Descriptive observation across the analysed sample; not a causal claim."
+    },
+    {
+      "rule_id": "PR-007",
+      "category": "outlines",
+      "statement": "Outlined 2-D rendering: median Canny edge fraction 0.0309 (p10 0.0179, p90 0.0500); median dark-pixel fraction 0.262; median dark-outline thickness 26.7 px at source resolution.",
+      "evidence_class": "measured",
+      "confidence": 0.75,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "VKsamN3Fk4U",
+          "frame_id": "VKsamN3Fk4U_S000874",
+          "canonical_frame_id": "VKsamN3Fk4U_C000874",
+          "time_seconds": 29.133333,
+          "note": "edge=0.0309 (target 0.0309)"
+        },
+        {
+          "video_id": "nzbkkEZFM8g",
+          "frame_id": "nzbkkEZFM8g_S001695",
+          "canonical_frame_id": "nzbkkEZFM8g_C001695",
+          "time_seconds": 56.5,
+          "note": "edge=0.0309 (target 0.0309)"
+        },
+        {
+          "video_id": "lnYLIWP2l-I",
+          "frame_id": "lnYLIWP2l-I_S001011",
+          "canonical_frame_id": "lnYLIWP2l-I_C001011",
+          "time_seconds": 33.7,
+          "note": "edge=0.0309 (target 0.0309)"
+        }
+      ],
+      "measurement": {
+        "edge_fraction": {
+          "n": 20,
+          "mean": 0.03399,
+          "median": 0.0309,
+          "stdev": 0.01537,
+          "p10": 0.01786,
+          "p90": 0.05002,
+          "min": 0.0072,
+          "max": 0.0738
+        },
+        "dark_pixel_fraction": {
+          "n": 20,
+          "mean": 0.26735,
+          "median": 0.2618,
+          "stdev": 0.12052,
+          "p10": 0.15603,
+          "p90": 0.33438,
+          "min": 0.0825,
+          "max": 0.6161
+        },
+        "outline_thickness_px": {
+          "n": 20,
+          "mean": 34.17733,
+          "median": 26.67305,
+          "stdev": 22.28855,
+          "p10": 14.44273,
+          "p90": 67.64278,
+          "min": 9.1148,
+          "max": 94.809
+        }
+      },
+      "caveat": "Canny edge fraction and dark-pixel fraction are proxy measures of line weight, not a vector-stroke specification."
+    },
+    {
+      "rule_id": "PR-008",
+      "category": "textures",
+      "statement": "Rendered detail is high: median Laplacian variance 9148.8 (p10 4662.2, p90 10911.6) at source resolution. Use this as a rendering-detail proxy, not a material specification.",
+      "evidence_class": "statistical",
+      "confidence": 0.7,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S001553",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C001553",
+          "time_seconds": 51.766667,
+          "note": "sharp=9148.7100 (target 9148.8417)"
+        },
+        {
+          "video_id": "nzbkkEZFM8g",
+          "frame_id": "nzbkkEZFM8g_S001665",
+          "canonical_frame_id": "nzbkkEZFM8g_C001665",
+          "time_seconds": 55.5,
+          "note": "sharp=9149.2100 (target 9148.8417)"
+        },
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S000042",
+          "canonical_frame_id": "7xS87iActkU_C000042",
+          "time_seconds": 1.4,
+          "note": "sharp=9148.3300 (target 9148.8417)"
+        }
+      ],
+      "measurement": {
+        "n": 20,
+        "mean": 8610.20762,
+        "median": 9148.84175,
+        "stdev": 3083.9023,
+        "p10": 4662.24016,
+        "p90": 10911.59244,
+        "min": 492.4529,
+        "max": 15010.1708
+      },
+      "caveat": "Laplacian variance mixes texture, edge weight and compression; it is not a physical material measurement."
+    },
+    {
+      "rule_id": "PR-009",
+      "category": "character_design",
+      "statement": "AI frame descriptions report 1 character(s) in 16310/38912 source frames (41.9%); characters are present in 80.9% of frames. Design a small cast with a clear single-character default.",
+      "evidence_class": "ai_interpretation",
+      "confidence": 0.8,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S000000",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C000000",
+          "time_seconds": 0.0,
+          "note": "AI character_count=1 (confidence 1.00)"
+        },
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S000016",
+          "canonical_frame_id": "7xS87iActkU_C000016",
+          "time_seconds": 0.533333,
+          "note": "AI character_count=1 (confidence 1.00)"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000048",
+          "canonical_frame_id": "0m6G8pDtzNs_C000048",
+          "time_seconds": 1.6,
+          "note": "AI character_count=1 (confidence 1.00)"
+        }
+      ],
+      "measurement": {
+        "character_count_distribution": {
+          "1": 16310,
+          "2": 8445,
+          "0": 7445,
+          "3": 3392,
+          "4": 1679,
+          "5": 618,
+          "6": 328,
+          "7": 214
+        },
+        "total_frames": 38912
+      },
+      "caveat": "Character counts come from the vision model, not from object detection."
+    },
+    {
+      "rule_id": "PR-010",
+      "category": "camera",
+      "statement": "Vertical framing favours a medium shot (16838/38912 source frames, 43.3%) and a centred subject (9354/38912, 24.0%) as described by the vision model.",
+      "evidence_class": "ai_interpretation",
+      "confidence": 0.7,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "TRUkQ1wbV2E",
+          "frame_id": "TRUkQ1wbV2E_S000000",
+          "canonical_frame_id": "TRUkQ1wbV2E_C000000",
+          "time_seconds": 0.0,
+          "note": "AI description hit 'composition_medium' (confidence 1.00)"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000048",
+          "canonical_frame_id": "0m6G8pDtzNs_C000048",
+          "time_seconds": 1.6,
+          "note": "AI description hit 'composition_medium' (confidence 1.00)"
+        },
+        {
+          "video_id": "PL-Yro2meY4",
+          "frame_id": "PL-Yro2meY4_S000016",
+          "canonical_frame_id": "PL-Yro2meY4_C000016",
+          "time_seconds": 0.533333,
+          "note": "AI description hit 'composition_centered' (confidence 1.00)"
+        }
+      ],
+      "measurement": {
+        "medium_shot_frames": 16838,
+        "centered_frames": 9354,
+        "total_frames": 38912
+      },
+      "caveat": "Framing labels are model interpretations of the rendered image."
+    },
+    {
+      "rule_id": "PR-011",
+      "category": "shadows",
+      "statement": "AI descriptions report soft shadows in 18696/38912 source frames (48.0%), subtle in 5851, minimal in 3766. Shadows are present but not hard-edged.",
+      "evidence_class": "ai_interpretation",
+      "confidence": 0.65,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "LUGcyIwlcto",
+          "frame_id": "LUGcyIwlcto_S000192",
+          "canonical_frame_id": "LUGcyIwlcto_C000096",
+          "time_seconds": 3.2,
+          "note": "AI description hit 'shadow_soft' (confidence 1.00)"
+        },
+        {
+          "video_id": "GM9UKnZ6JFw",
+          "frame_id": "GM9UKnZ6JFw_S000000",
+          "canonical_frame_id": "GM9UKnZ6JFw_C000000",
+          "time_seconds": 0.0,
+          "note": "AI description hit 'shadow_soft' (confidence 1.00)"
+        },
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S000000",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C000000",
+          "time_seconds": 0.0,
+          "note": "AI description hit 'shadow_soft' (confidence 1.00)"
+        }
+      ],
+      "measurement": {
+        "soft_frames": 18696,
+        "subtle_frames": 5851,
+        "minimal_frames": 3766,
+        "total_frames": 38912
+      },
+      "caveat": "Shadow descriptions are AI interpretations, not measured shadow maps."
+    },
+    {
+      "rule_id": "PR-012",
+      "category": "environment",
+      "statement": "Settings vary across the sample rather than repeating one world: kitchen (2483 frames), restaurant (2258 frames), ship (2024 frames), street (1990 frames), office (1968 frames), castle (1550 frames). Interior keywords appear in 8174 frames across 19 videos.",
+      "evidence_class": "ai_interpretation",
+      "confidence": 0.65,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "LUGcyIwlcto",
+          "frame_id": "LUGcyIwlcto_S000768",
+          "canonical_frame_id": "LUGcyIwlcto_C000384",
+          "time_seconds": 12.8,
+          "note": "AI description hit 'env_term_kitchen' (confidence 1.00)"
+        },
+        {
+          "video_id": "WbRdDyaPuAU",
+          "frame_id": "WbRdDyaPuAU_S000492",
+          "canonical_frame_id": "WbRdDyaPuAU_C000492",
+          "time_seconds": 16.4,
+          "note": "AI description hit 'env_term_restaurant' (confidence 1.00)"
+        }
+      ],
+      "measurement": {
+        "top_settings": [
+          {
+            "term": "kitchen",
+            "frames": 2483
+          },
+          {
+            "term": "restaurant",
+            "frames": 2258
+          },
+          {
+            "term": "ship",
+            "frames": 2024
+          },
+          {
+            "term": "street",
+            "frames": 1990
+          },
+          {
+            "term": "office",
+            "frames": 1968
+          },
+          {
+            "term": "castle",
+            "frames": 1550
+          },
+          {
+            "term": "ocean",
+            "frames": 1497
+          },
+          {
+            "term": "prison",
+            "frames": 1396
+          },
+          {
+            "term": "desert",
+            "frames": 1245
+          },
+          {
+            "term": "cave",
+            "frames": 728
+          }
+        ],
+        "interior_frames": 8174,
+        "outdoor_frames": 1590,
+        "total_frames": 38912
+      },
+      "caveat": "Setting labels are AI interpretations; they are not scene-classifier outputs."
+    },
+    {
+      "rule_id": "PR-013",
+      "category": "character_animation",
+      "statement": "Local residual motion after fitting a global affine transform has median 1.364 px (p10 0.811, p90 2.588), alongside median flow 2.656 px. Character/object motion is present but small per frame; animate with restrained, continuous movement.",
+      "evidence_class": "measured",
+      "confidence": 0.6,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S001803",
+          "canonical_frame_id": "7xS87iActkU_C001803",
+          "time_seconds": 60.1,
+          "note": "flow mean 3.064 px per frame interval"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000105",
+          "canonical_frame_id": "0m6G8pDtzNs_C000105",
+          "time_seconds": 3.5,
+          "note": "flow mean 1.736 px per frame interval"
+        },
+        {
+          "video_id": "Mz72MuPgnGY",
+          "frame_id": "Mz72MuPgnGY_S000517",
+          "canonical_frame_id": "Mz72MuPgnGY_C000517",
+          "time_seconds": 17.233333,
+          "note": "flow mean 1.721 px per frame interval"
+        }
+      ],
+      "measurement": {
+        "local_residual_px": {
+          "n": 20,
+          "mean": 1.46719,
+          "median": 1.36395,
+          "stdev": 0.71657,
+          "p10": 0.81059,
+          "p90": 2.58766,
+          "min": 0.026,
+          "max": 2.9558
+        },
+        "flow_px": {
+          "n": 20,
+          "mean": 2.71757,
+          "median": 2.6558,
+          "stdev": 1.01959,
+          "p10": 1.43216,
+          "p90": 4.07554,
+          "min": 0.4609,
+          "max": 4.698
+        }
+      },
+      "caveat": "Residual motion mixes object deformation, parallax and flow noise; the camera-vs-object split remains indeterminate."
+    },
+    {
+      "rule_id": "PR-014",
+      "category": "sound_design",
+      "statement": "Audio is continuously present: median mean RMS -18.05 dBFS (p10 -19.25, p90 -17.80) and median silent fraction 0.0079 of 33.3 ms intervals. Do not leave long silent gaps.",
+      "evidence_class": "measured",
+      "confidence": 0.8,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S000142",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C000143",
+          "time_seconds": 4.766667,
+          "note": "loudest audio interval at canonical index 143"
+        },
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S000261",
+          "canonical_frame_id": "7xS87iActkU_C000261",
+          "time_seconds": 8.7,
+          "note": "loudest audio interval at canonical index 261"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000133",
+          "canonical_frame_id": "0m6G8pDtzNs_C000134",
+          "time_seconds": 4.466667,
+          "note": "loudest audio interval at canonical index 134"
+        }
+      ],
+      "measurement": {
+        "rms_dbfs": {
+          "n": 20,
+          "mean": -18.4025,
+          "median": -18.049,
+          "stdev": 0.94643,
+          "p10": -19.2516,
+          "p90": -17.7991,
+          "min": -21.641,
+          "max": -17.281
+        },
+        "silent_fraction": {
+          "n": 20,
+          "mean": 0.01017,
+          "median": 0.0079,
+          "stdev": 0.00785,
+          "p10": 0.00369,
+          "p90": 0.01643,
+          "min": 0.0022,
+          "max": 0.0375
+        }
+      },
+      "caveat": "RMS dBFS is relative to full scale, not a loudness-normalised LUFS value."
+    },
+    {
+      "rule_id": "PR-015",
+      "category": "sound_design",
+      "statement": "Rhythm is dense: median 1.88 transients/s (p10 1.75, p90 1.98) and median tempo 125.0 BPM (p10 112.5, p90 134.6).",
+      "evidence_class": "measured",
+      "confidence": 0.75,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "VS1Z_Q-Klt8",
+          "frame_id": "VS1Z_Q-Klt8_S000003",
+          "canonical_frame_id": "VS1Z_Q-Klt8_C000003",
+          "time_seconds": 0.1,
+          "note": "transient audio interval at canonical index 3"
+        },
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S000001",
+          "canonical_frame_id": "7xS87iActkU_C000002",
+          "time_seconds": 0.066667,
+          "note": "transient audio interval at canonical index 2"
+        },
+        {
+          "video_id": "0m6G8pDtzNs",
+          "frame_id": "0m6G8pDtzNs_S000004",
+          "canonical_frame_id": "0m6G8pDtzNs_C000005",
+          "time_seconds": 0.166667,
+          "note": "transient audio interval at canonical index 5"
+        }
+      ],
+      "measurement": {
+        "transient_rate_per_s": {
+          "n": 20,
+          "mean": 1.86295,
+          "median": 1.876,
+          "stdev": 0.11453,
+          "p10": 1.7537,
+          "p90": 1.9811,
+          "min": 1.634,
+          "max": 2.074
+        },
+        "tempo_bpm": {
+          "n": 20,
+          "mean": 124.147,
+          "median": 125.0,
+          "stdev": 9.2518,
+          "p10": 112.5,
+          "p90": 134.599,
+          "min": 110.29,
+          "max": 148.03
+        }
+      },
+      "caveat": "Tempo/beat estimates come from librosa onset tracking and can lock to a harmonic or half-time pulse."
+    },
+    {
+      "rule_id": "PR-016",
+      "category": "story_structure",
+      "statement": "Measured segmentation yields a median 13.0 segments per Short (range 9-26). Segment labels are intentionally unassigned; boundaries mark measured changes in cuts, character count, motion, light or audio.",
+      "evidence_class": "hypothesis",
+      "confidence": 0.6,
+      "mandatory": false,
+      "observed_in_videos": 20,
+      "support": [
+        {
+          "video_id": "7xS87iActkU",
+          "frame_id": "7xS87iActkU_S000992",
+          "canonical_frame_id": "7xS87iActkU_C000992",
+          "time_seconds": 33.066667,
+          "note": "median-length measured segment (5.1s); label unassigned"
+        },
+        {
+          "video_id": "Mz72MuPgnGY",
+          "frame_id": "Mz72MuPgnGY_S000486",
+          "canonical_frame_id": "Mz72MuPgnGY_C000486",
+          "time_seconds": 16.2,
+          "note": "median-length measured segment (5.1s); label unassigned"
+        },
+        {
+          "video_id": "eQR3pgMiUF0",
+          "frame_id": "eQR3pgMiUF0_S000153",
+          "canonical_frame_id": "eQR3pgMiUF0_C000153",
+          "time_seconds": 5.1,
+          "note": "median-length measured segment (5.1s); label unassigned"
+        }
+      ],
+      "measurement": {
+        "n": 20,
+        "mean": 13.6,
+        "median": 13.0,
+        "stdev": 4.10366,
+        "p10": 9.0,
+        "p90": 19.2,
+        "min": 9,
+        "max": 26
+      },
+      "caveat": "Segment boundaries are hypotheses derived from measured change signals, not ground-truth narrative labels."
+    }
+  ],
+  "unvalidated_assumptions": [
+    "character_proportions: no calibrated measurement of body-part ratios exists in the dataset; pixel-space proxies would be confounded by pose, lens and crop.",
+    "materials: rendered pixels do not identify physical materials; no material labels were measured.",
+    "narration: no ASR/transcription pass was run (voice status is explicitly 'unavailable'), so no narration or word-timing rule is emitted.",
+    "text/typography: on-screen text is reported descriptively in cross_video.shared_patterns but has no dedicated category in the schema, so it is not emitted as a mandatory rule."
+  ],
+  "gate": "Every rule cites video_id + timestamp + frame_id records that resolve to the canonical timeline. Rules are descriptive, not causal, and none is mandatory."
+}
