@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-06T12:42:18Z",
-  "done": 27326,
+  "updated_at_utc": "2026-12-06T14:51:13Z",
+  "done": 37891,
   "total": 38912,
-  "percent": 70.2,
-  "remaining_frames": 11586,
-  "remaining_requests_at_32_per_request": 363,
+  "percent": 97.4,
+  "remaining_frames": 1021,
+  "remaining_requests_at_32_per_request": 32,
   "complete": false,
   "run_id": "",
   "run_url": "",
@@ -89,43 +89,43 @@
     },
     {
       "video_id": "lnYLIWP2l-I",
-      "done": 224,
+      "done": 1905,
       "total": 1905,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "LC8hYwUZ-kU",
-      "done": 0,
+      "done": 1677,
       "total": 1682,
       "complete": false
     },
     {
       "video_id": "i4hYq1oSXTg",
-      "done": 0,
+      "done": 2004,
       "total": 2005,
       "complete": false
     },
     {
       "video_id": "TgyHSIttwdM",
-      "done": 0,
+      "done": 1413,
       "total": 1413,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "PLe2Gu3FDuA",
-      "done": 0,
+      "done": 1350,
       "total": 1350,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "TRUkQ1wbV2E",
-      "done": 0,
+      "done": 1832,
       "total": 1832,
-      "complete": false
+      "complete": true
     },
     {
       "video_id": "WbRdDyaPuAU",
-      "done": 0,
+      "done": 608,
       "total": 1623,
       "complete": false
     }
