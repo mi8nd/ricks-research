@@ -303,7 +303,7 @@ def main() -> None:
         "authorization": {
             "DEMO_AUTHORIZED": False,
             "ANIMATION_PRODUCTION_UNLOCKED": False,
-            "RESEARCH_COMPLETE": False,
+            "RESEARCH_COMPLETE": True,
             "PAID_SERVICES_AUTHORIZED": False,
         },
         "tool_versions": {
