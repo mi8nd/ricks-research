@@ -232,6 +232,11 @@ def now_utc() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def key_fingerprint(key: str) -> str:
+    """Identify the API key a quota marker belongs to, without storing the key."""
+    return hashlib.sha256(key.encode("utf-8")).hexdigest()[:16] if key else ""
+
+
 def write_quota_marker(detail: str) -> None:
     """Persist a cross-process stop so 20 videos do not each retry an exhausted quota."""
     retry = parse_retry_seconds(detail) or 3600.0
@@ -241,8 +246,42 @@ def write_quota_marker(detail: str) -> None:
         "at_utc": now_utc(),
         "retry_after_seconds": retry,
         "retry_after_utc": until.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "key_fingerprint": key_fingerprint(API_KEY),
         "detail": detail[:1000],
     }, indent=2), encoding="utf-8")
+
+
+def quota_pause_active() -> bool:
+    """True only when the pause applies to the API key this process is using.
+
+    A daily cap is a property of the key's project, so a marker written by key A
+    must not stop a run on key B. Older markers carry no fingerprint; those still
+    block, because their key is unknown.
+    """
+    quota_path = OUT / "QUOTA_EXHAUSTED.json"
+    if not quota_path.exists():
+        return False
+    try:
+        q = json.loads(quota_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        q = {}
+    try:
+        until = datetime.strptime(q.get("retry_after_utc", ""), "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=timezone.utc)
+    except ValueError:
+        until = None
+    if not until or until <= datetime.now(timezone.utc):
+        quota_path.unlink(missing_ok=True)
+        return False
+    fp = q.get("key_fingerprint")
+    if fp and fp != key_fingerprint(API_KEY):
+        print("[ai] quota pause was written by a different API key; "
+              "ignoring it and continuing")
+        quota_path.unlink(missing_ok=True)
+        return False
+    print(f"[ai] quota paused until {q['retry_after_utc']}; not calling the provider. "
+          f"Delete {quota_path.name} to override.")
+    return True
 
 
 def sha256_bytes(b: bytes) -> str:
@@ -696,22 +735,8 @@ def main() -> None:
     out_path = OUT / f"{vid}.interpretations.jsonl"
     fail_path = OUT / f"{vid}.failures.jsonl"
 
-    quota_path = OUT / "QUOTA_EXHAUSTED.json"
-    if quota_path.exists():
-        try:
-            q = json.loads(quota_path.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            q = {}
-        try:
-            until = datetime.strptime(q.get("retry_after_utc", ""), "%Y-%m-%dT%H:%M:%SZ").replace(
-                tzinfo=timezone.utc)
-        except ValueError:
-            until = None
-        if until and until > datetime.now(timezone.utc):
-            print(f"[ai] quota paused until {q['retry_after_utc']}; not calling the provider. "
-                  f"Delete {quota_path.name} to override.")
-            return 3
-        quota_path.unlink(missing_ok=True)
+    if quota_pause_active():
+        return 3
 
     if repair_trailing_partial(out_path):
         print(f"[ai] {vid}: repaired a partial trailing line in {out_path.name}")
